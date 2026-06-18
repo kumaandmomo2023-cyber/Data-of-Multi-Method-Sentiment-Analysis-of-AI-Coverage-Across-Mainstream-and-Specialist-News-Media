@@ -1,0 +1,5 @@
+Source,df,SS,MS,F,p
+Primary Topic,4,0.43,0.11,5.49,< .001
+Outlet,1,0.09,0.09,4.44,.036
+Primary Topic by Outlet,4,0.12,0.03,1.59,.175
+Residuals,586,11.39,0.02,,

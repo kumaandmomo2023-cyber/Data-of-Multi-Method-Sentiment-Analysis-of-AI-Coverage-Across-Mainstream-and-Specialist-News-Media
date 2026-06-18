@@ -1,0 +1,5 @@
+Source,Df,Sum Sq,Mean Sq,F value,Pr(>F)
+outlet       ,1,15.1,15.1,0.09,0.7642
+period       ,2,2452.4,1226.2,7.29,7e-4
+outlet:period,2,1731.7,865.8,5.15,0.0061
+Residuals    ,589,99007.7,168.1,NA,NA

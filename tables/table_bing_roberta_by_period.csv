@@ -1,0 +1,7 @@
+outlet,period,n,bing_mean,roberta_mean,bing_sd,roberta_sd
+AP,normalization,259,0.059,0.031,0.997,0.983
+AP,peak_hype,119,-0.09,-0.144,0.782,0.955
+AP,pre_chatgpt,12,-0.265,0.046,0.591,1.111
+Wired,normalization,77,0.214,0.199,1.044,1.082
+Wired,peak_hype,123,-0.097,-0.04,0.979,1.017
+Wired,pre_chatgpt,5,-1.814,-0.459,2.695,0.7

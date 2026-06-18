@@ -1,0 +1,5 @@
+Source,df,F,p,partial_eta2
+Outlet,1,0.09,.764,< .001
+Period,2,7.30,< .001,.024
+Outlet by Period,2,5.15,.006,.017
+Residuals,589,,,

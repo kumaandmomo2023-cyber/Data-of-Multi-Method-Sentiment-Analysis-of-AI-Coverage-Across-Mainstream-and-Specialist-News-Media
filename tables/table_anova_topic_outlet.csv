@@ -1,0 +1,5 @@
+Source,df,SS,MS,F,p,partial_eta_squared
+Primary Topic,4,7528,1881.9,11.42,< .001,.070
+Outlet,1,175,174.8,1.06,.303,.002
+Primary Topic by Outlet,4,633,158.3,0.96,.429,.006
+Residuals,586,96581,164.8,,,

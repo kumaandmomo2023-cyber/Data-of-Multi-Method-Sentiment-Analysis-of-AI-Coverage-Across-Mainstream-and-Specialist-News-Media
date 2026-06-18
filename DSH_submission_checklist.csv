@@ -1,0 +1,36 @@
+Category,Item,Status,Notes
+Abstract,Structured format with 5 mandatory subheadings,NOT DONE,One paragraph needs splitting
+Abstract,Optional subheadings,NOT DONE,"Research limitations/Practical implications/Social implications"
+Abstract,250 words max,OK,~248 words after restructure
+Keywords,Up to 12 keywords,OK,7 listed
+Length,Full paper ≤9000 words excl notes refs,VERIFY,Check in Word
+Article count,596 throughout,NOT DONE,One line in Introduction says 591
+File format,.doc,OK,.docx
+Title page,Separate for double-blind,VERIFY,Check
+Paragraphs,No line spaces first not indented rest indented,VERIFY,Format in Word
+Headings,Bold main italic subheadings,VERIFY,Format in Word
+Section numbers,Full point after section number,VERIFY,Check
+Spelling,Oxford -ize or consistent,VERIFY,Check
+Quotations,Single short double nested,VERIFY,Check
+Numbers,Spell <100 digits ≥100,VERIFY,Check
+Percent sign,Use %,OK
+et al.,Italic,NOT DONE,All instances
+e.g. i.e.,Never capitalized no comma after,VERIFY,Check
+Oxford comma,A B and C,VERIFY,Check lists
+Cross references,see Section X see Fig. X,NOT DONE,Figure → Fig. throughout
+Tables/figures,Table full Figure→Fig.,NOT DONE,Inconsistent
+Captions,No period single sentence,VERIFY,Check
+Captions list,Separate from figures,VERIFY,Check
+Alt text,All figures need,NOT DONE,11 figures
+References,Oxford HUMSOC style,NOT DONE,Entirely APA now
+DOIs,No HYPERLINK tags,NOT DONE,Strip Word hyperlinks from refs
+Notes,Before references,OK,None
+Document order,Text Notes References Appendices,OK
+Data availability,Statement required,NOT DONE,Add with GitHub link
+AI disclosure,Statement required,NOT DONE,Declare Claude use
+Funding,Statement required,NOT DONE,Add or state none
+CRediT,Author contribution taxonomy,VERIFY,Add
+Table 2 N counts,112 → 191 mismatch,NOT DONE,Reconcile
+Appendices,A B C attached to manuscript,NOT DONE,Not included in docx
+Colour figures,£350/ea print,OK,Online only free
+Resolution,300 dpi minimum,VERIFY,Check figure files

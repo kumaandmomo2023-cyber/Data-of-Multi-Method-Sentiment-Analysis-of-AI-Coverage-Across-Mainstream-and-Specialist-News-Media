@@ -1,0 +1,608 @@
+text_id,outlet,date,period,word_count,headline,url
+AP_20210501_001,AP,2021/5/1,pre_chatgpt,353,NA,https://apnews.com/article/ap-top-news-artificial-intelligence-environment-wa-state-wire-us-news-c84ba59a7d7629cc6e1a7b7f3e626574
+AP_20210422_002,AP,2021/4/22,pre_chatgpt,320,NA,https://apnews.com/article/virus-outbreak-race-and-ethnicity-berlin-anti-semitism-artificial-intelligence-6a32ba033dc7b6b7111cd5ae32cee694
+AP_20210421_003,AP,2021/4/21,pre_chatgpt,320,NA,https://apnews.com/article/technology-fires-california-wildfires-artificial-intelligence-bf220a3dd2704815138d40dd3aa37db2
+AP_20210421_004,AP,2021/4/21,pre_chatgpt,895,NA,https://apnews.com/article/technology-business-government-and-politics-artificial-intelligence-data-privacy-5226382bb316f8aad4cbc5637f03a44c
+AP_20210615_005,AP,2021/6/15,pre_chatgpt,1337,NA,https://apnews.com/article/job-seekers-artificial-intelligence-hiring-decisions-784ccec7ac6175aadc573465ab604fb9
+AP_20210915_006,AP,2021/9/15,pre_chatgpt,798,NA,https://apnews.com/article/technology-business-laws-united-nations-artificial-intelligence-efafd7b1a5bf47afb1376e198842e69d
+AP_20211117_007,AP,2021/11/17,pre_chatgpt,491,NA,https://apnews.com/article/technology-business-arts-and-entertainment-sculpture-artificial-intelligence-de82df3baf9c8376fc0c9958c7454543
+AP_20220124_008,AP,2022/1/24,pre_chatgpt,363,NA,https://apnews.com/article/technology-business-artificial-intelligence-bfc917f3f9f7b74f8fd1a2b78f4f27ad
+AP_20220326_009,AP,2022/3/26,pre_chatgpt,1241,NA,https://apnews.com/article/technology-business-artificial-intelligence-79cd13b50b51452d29963490b96815bd
+AP_20220512_010,AP,2022/5/12,pre_chatgpt,592,NA,https://apnews.com/article/technology-discrimination-artificial-intelligence-e1bcf4a2e7f1b671cbf3a44bc99b3656
+AP_20230816_011,AP,2023/8/16,peak_hype,780,NA,https://apnews.com/article/technology-artificial-intelligence-e7a5583ccfe7e1b284081db40cb2ea7c
+AP_20220717_012,AP,2022/7/17,pre_chatgpt,1287,NA,https://apnews.com/article/technology-artificial-intelligence-1a652de47c2d0e502c2896748d9d1d5f
+AP_20220722_013,AP,2022/7/22,pre_chatgpt,356,NA,https://apnews.com/article/technology-china-electric-vehicles-artificial-intelligence-aa40645d1aac6f8348d1208a659d6c25
+AP_20230822_014,AP,2023/8/22,peak_hype,739,NA,https://apnews.com/article/technology-business-artificial-intelligence-7a39848340d210592aeea2478225f489
+AP_20230822_015,AP,2023/8/22,peak_hype,1329,NA,https://apnews.com/article/shotspotter-artificial-intelligence-investigation-9cb47bbfb565dc3ef110f92ac7f83862
+AP_20230123_016,AP,2023/1/23,peak_hype,542,NA,https://apnews.com/article/technology-science-microsoft-corp-business-artificial-intelligence-03f157ddc482ef76f4999b929eaac7bf
+AP_20230124_017,AP,2023/1/24,peak_hype,536,NA,https://apnews.com/article/technology-science-business-artificial-intelligence-afb4618ff593db9e3e51ecbd91dc3eef
+AP_20230130_018,AP,2023/1/30,peak_hype,798,NA,https://apnews.com/article/science-weather-artificial-intelligence-pollution-climate-and-environment-552dfe3cca346a5714b78ba491867ccc
+AP_20250522_019,AP,2025/5/22,normalization,4585,NA,https://apnews.com/article/if-chatgpt-wrote-state-of-the-union-8b4dc4774acd0f4ba4ad2fb1ea768d47
+AP_20230210_020,AP,2023/2/10,peak_hype,775,NA,https://apnews.com/article/technology-science-fires-artificial-intelligence-misinformation-26cabd20dcacbd68c8f38610fec39f5b
+AP_20230216_021,AP,2023/2/16,peak_hype,1069,NA,https://apnews.com/article/chatgpt-ai-use-school-essay-7bc171932ff9b994e04f6eaefc09319f
+AP_20230219_022,AP,2023/2/19,peak_hype,1051,NA,https://apnews.com/article/technology-artificial-intelligence-kentucky-religion-65822bf1c46de7630d3441e9ff4ff41a
+AP_20230216_023,AP,2023/2/16,peak_hype,623,NA,https://apnews.com/article/russia-ukraine-technology-china-the-hague-artificial-intelligence-d49c5fb442fa825e0a7a7419d6f04469
+AP_20230302_024,AP,2023/3/2,peak_hype,1059,NA,https://apnews.com/article/mwc-metaverse-chatgpt-ai-mobile-world-congress-1f170f2a911e37a0353384b99bb6accc
+AP_20230308_025,AP,2023/3/8,peak_hype,1005,NA,https://apnews.com/article/chatgpt-dalle-artificial-intelligence-openai-generative-ai-amazon-a4cc87c35b4e906538b889de978201f9
+AP_20241220_026,AP,2024/12/20,normalization,799,NA,https://apnews.com/article/chatgpt-gpt4-artificial-intelligence-chatbots-307e867e3fe4464be9c4f884909f3977
+AP_20230316_027,AP,2023/3/16,peak_hype,306,NA,https://apnews.com/article/microsoft-office-generative-ai-word-email-chatgpt-5a399068c29272b6841047535d9fd1c2
+AP_20241220_028,AP,2024/12/20,normalization,476,NA,https://apnews.com/article/google-artificial-intelligence-bard-microsoft-chatgpt-5517734a1e135ee5d38b968840663236
+AP_20230430_029,AP,2023/4/30,peak_hype,623,NA,https://apnews.com/article/artificial-intelligence-chatgpt-risks-petition-elon-musk-steve-wozniak-534f0298d6304687ed080a5119a69962
+AP_20230428_030,AP,2023/4/28,peak_hype,807,NA,https://apnews.com/article/chatgpt-ai-data-privacy-italy-66634e4d9ade3c0eb63edab62915066f
+AP_20231002_031,AP,2023/10/2,peak_hype,520,NA,https://apnews.com/article/joe-biden-artificial-intelligence-science-technology-chatgpt-6948df344041ef1e794d199595bf69e9
+AP_20230428_032,AP,2023/4/28,peak_hype,456,NA,https://apnews.com/article/chatgpt-openai-data-privacy-italy-1e3f070ca86ec234cae4d08ac8443879
+AP_20230406_033,AP,2023/4/6,peak_hype,1115,NA,https://apnews.com/article/irs-robots-waiters-chatgpt-14c4548cb91de5a406310debeaa762f7
+AP_20230411_034,AP,2023/4/11,peak_hype,327,NA,https://apnews.com/article/artificial-intelligence-safeguards-chatgpt-biden-2a515baa7cafd8804337e5f0c9787602
+AP_20230428_035,AP,2023/4/28,peak_hype,419,NA,https://apnews.com/article/chatgpt-openai-data-privacy-italy-c0764f0e77273c429564fdb0c475a707
+AP_20230418_036,AP,2023/4/18,peak_hype,670,NA,https://apnews.com/article/elon-musk-tucker-carlson-ai-twitter-chatgpt-24119e28f10e495cf45494318d509096
+AP_20230424_037,AP,2023/4/24,peak_hype,1246,NA,https://apnews.com/article/openai-cto-mira-murati-chatgpt-gpt4-dalle-0e701dd406b4a1a2d625e779de0c5164
+AP_20230427_038,AP,2023/4/27,peak_hype,783,NA,https://apnews.com/article/switzerland-radio-gpt-artificial-intelligence-9270ef1359130ceec8a0c1ffaa340206
+AP_20230428_039,AP,2023/4/28,peak_hype,488,NA,https://apnews.com/article/chatgpt-openai-data-privacy-italy-b9ab3d12f2b2cfe493237fd2b9675e21
+AP_20230428_040,AP,2023/4/28,peak_hype,488,NA,https://apnews.com/article/chatgpt-openai-data-privacy-italy-B9AB3D12F2B2CFE493237FD2B9675E21
+AP_20230503_041,AP,2023/5/3,peak_hype,347,NA,https://apnews.com/article/chegg-stock-shares-chatgpt-ai-a877423bd4a8f67b1494363fc81cf52a
+AP_20230821_042,AP,2023/8/21,peak_hype,650,NA,https://apnews.com/article/ai-danger-superintelligent-chatgpt-hinton-google-6e4992e7a87d5bcae787ad45545757db
+AP_20230504_043,AP,2023/5/4,peak_hype,1109,NA,https://apnews.com/article/ai-godfather-google-geoffrey-hinton-yoshua-bengio-chatgpt-5f7dc295a576833dfc3378071b5716f2
+AP_20230821_044,AP,2023/8/21,peak_hype,1162,NA,https://apnews.com/article/ai-hollywood-writers-strike-artificial-intelligence-dc71c4cabcca0ee1b1afe0050d392a36
+AP_20230509_045,AP,2023/5/9,peak_hype,1210,NA,https://apnews.com/article/artificial-intelligence-chatgpt-europe-rules-906fc89d2561b200fa6eb40a06b946a5
+AP_20230510_046,AP,2023/5/10,peak_hype,967,NA,https://apnews.com/article/hacking-jailbreaking-chatgpt-bing-defcon-biden-ai-97b963db084800f11b26b8a023b1713f
+AP_20230511_047,AP,2023/5/11,peak_hype,1005,NA,https://apnews.com/article/google-artificial-intelligence-search-engine-chatgpt-microsoft-fd0538018df958388991772ced6e693d
+AP_20230821_048,AP,2023/8/21,peak_hype,338,NA,https://apnews.com/article/chatgpt-china-deepfakes-criminal-detention-7985cf38ffa33b09d3ad4f8ea5299967
+AP_20230511_049,AP,2023/5/11,peak_hype,808,NA,https://apnews.com/article/tech-ai-artificial-intelligence-europe-eu-15ac394679519084478e15217c156abc
+AP_20230621_050,AP,2023/6/21,peak_hype,1122,NA,https://apnews.com/article/artificial-intelligence-misinformation-deepfakes-2024-election-trump-59fb51002661ac5290089060b3ae39a0
+AP_20250129_051,AP,2025/1/29,normalization,950,NA,https://apnews.com/article/chatgpt-openai-ceo-sam-altman-congress-73ff96c6571f38ad5fd68b3072722790
+AP_20230621_052,AP,2023/6/21,peak_hype,693,NA,https://apnews.com/article/bossware-eeoc-artificial-intelligence-job-discrimination-48f2da9321a023aa102e636026667bb4
+AP_20230621_053,AP,2023/6/21,peak_hype,392,NA,https://apnews.com/article/artificial-intelligence-ai-chatgpt-regulations-schumer-7c2fe089fc72a05fe0176bc8459e91cf
+AP_20230518_054,AP,2023/5/18,peak_hype,566,NA,https://apnews.com/article/chatgpt-new-free-app-iphones-app-store-android-7577d705b2a606287edd132f7dc51777
+AP_20230621_055,AP,2023/6/21,peak_hype,379,NA,https://apnews.com/article/artificial-intelligence-ai-biden-white-house-research-70c2d9ae487a9a752840c039d27ea74b
+AP_20230526_056,AP,2023/5/26,peak_hype,879,NA,https://apnews.com/article/artificial-intelligence-ai-consumer-finance-rules-8f5a450bd05e6079c742a9ce00b5c576
+AP_20230526_057,AP,2023/5/26,peak_hype,618,NA,https://apnews.com/article/chatgpt-openai-artificial-intelligence-rules-europe-1a249ab94593356940d8f56d15e8a019
+AP_20230925_058,AP,2023/9/25,peak_hype,777,NA,https://apnews.com/article/artificial-intelligence-risk-of-extinction-ai-54ea8aadc60d1503e5a65878219aad43
+AP_20230530_059,AP,2023/5/30,peak_hype,532,NA,https://apnews.com/article/robot-show-artificial-intelligence-chatgpt-0d0b4e0bfeec1860f16298bc70322e99
+AP_20230531_060,AP,2023/5/31,peak_hype,772,NA,https://apnews.com/article/china-artificial-intelligence-national-security-00a38e550ef6b4ac12cd1fd418363d2b
+AP_20230821_061,AP,2023/8/21,peak_hype,579,NA,https://apnews.com/article/nvidia-chatgpt-ai-chips-stock-jump-9eee108170a799986c066f70829a7215
+AP_20230606_062,AP,2023/6/6,peak_hype,566,NA,https://apnews.com/article/chatgpt-openai-altman-artificial-intelligence-0687c5645c191bceeb6c481deb985177
+AP_20230612_063,AP,2023/6/12,peak_hype,797,NA,https://apnews.com/article/disinformation-hate-artificial-intelligence-united-nations-6f3081ae39bfabc362588c5518df2793
+AP_20230621_064,AP,2023/6/21,peak_hype,1278,NA,https://apnews.com/article/china-surveillance-ai-hackers-chatgpt-ef1bc69a66d27727c744eca6bd4909ec
+AP_20230612_065,AP,2023/6/12,peak_hype,1058,NA,https://apnews.com/article/germany-church-protestants-chatgpt-ai-sermon-651f21c24cfb47e3122e987a7263d348
+AP_20230622_066,AP,2023/6/22,peak_hype,503,NA,https://apnews.com/article/artificial-intelligence-chatgpt-fake-case-lawyers-d6ae9fa79d0542db9e1455397aef381c
+AP_20230614_067,AP,2023/6/14,peak_hype,307,NA,https://apnews.com/article/amd-generative-ai-chip-mi300x-nvidia-13e81c67d6ca5dea0c1ccc147feb6487
+AP_20230614_068,AP,2023/6/14,peak_hype,1105,NA,https://apnews.com/article/ai-act-artificial-intelligence-europe-regulation-94e2b38703b38fdbfabc9580f845ef9a
+AP_20230609_069,AP,2023/6/9,peak_hype,792,NA,https://apnews.com/article/artificial-intelligence-chatgpt-courts-e15023d7e6fdf4f099aa122437dbb59b
+AP_20230630_070,AP,2023/6/30,peak_hype,468,NA,https://apnews.com/article/artificial-intelligence-europe-regulations-chatgpt-c2f08ee87d82cea63cfcbfa166709d52
+AP_20230620_071,AP,2023/6/20,peak_hype,324,NA,https://apnews.com/article/artificial-intelligence-regulation-europe-e05a51e888ee24190f0d17fc41d13895
+AP_20230620_072,AP,2023/6/20,peak_hype,507,NA,https://apnews.com/article/biden-ai-artificial-intelligence-518ec2a9190cfb10db9dbcc1eaab3c4c
+AP_20230621_073,AP,2023/6/21,peak_hype,827,NA,https://apnews.com/article/schumer-artificial-intelligence-technology-congress-dfb764590b43873bd385a4536aa0ba60
+AP_20230712_074,AP,2023/7/12,peak_hype,924,NA,https://apnews.com/article/sarah-silverman-suing-chatgpt-openai-ai-8927025139a8151e26053249d1aeec20
+AP_20230713_075,AP,2023/7/13,peak_hype,735,NA,https://apnews.com/article/openai-chatgpt-associated-press-ap-f86f84c5bcc2f3b98074b38521f5f75a
+AP_20230703_076,AP,2023/7/3,peak_hype,535,NA,https://apnews.com/article/artificial-intelligence-un-security-council-meeting-uk-f7fb6d8f8a261a9d9b23ca463ee29d3d
+AP_20230721_077,AP,2023/7/21,peak_hype,1069,NA,https://apnews.com/article/artificial-intelligence-safeguards-joe-biden-kamala-harris-4caf02b94275429f764b06840897436c
+AP_20230712_078,AP,2023/7/12,peak_hype,309,NA,https://apnews.com/article/elon-musk-artificial-intelligence-ai-xai-2e626553cf6333f642fb02fe247707ca
+AP_20230720_079,AP,2023/7/20,peak_hype,935,NA,https://apnews.com/article/google-reporting-artificial-intelligence-news-automation-fe35e9bc2c9fdb4de27c28fba8d42099
+AP_20230718_080,AP,2023/7/18,peak_hype,931,NA,https://apnews.com/article/artificial-intelligence-un-big-tech-first-5a184197c4281365866b5963d56f84ea
+AP_20230721_081,AP,2023/7/21,peak_hype,986,NA,https://apnews.com/article/artificial-intelligence-hollywood-strikes-explained-writers-actors-e872bd63ab52c3ea9f7d6e825240a202
+AP_20230718_082,AP,2023/7/18,peak_hype,633,NA,https://apnews.com/article/meta-ai-zuckerberg-llama-chatgpt-9431120efcc8e598c3d34af9b5201d1c
+AP_20230719_083,AP,2023/7/19,peak_hype,647,NA,https://apnews.com/article/artificial-intelligence-britain-election-c98e0eed6808c3a0c172a838e3ff838f
+AP_20231016_084,AP,2023/10/16,peak_hype,540,NA,https://apnews.com/article/florida-suarez-2024-campaign-artificial-intelligence-chatbot-6522b5802b8b33ee455c6c9eb367dd81
+AP_20230714_085,AP,2023/7/14,peak_hype,596,NA,https://apnews.com/article/openai-chatgpt-investigation-federal-ftc-76c6218c506996942282d7f5d608088e
+AP_20231110_086,AP,2023/11/10,peak_hype,667,NA,https://apnews.com/article/biden-artificial-intelligence-ai-safeguards-arati-prabhakar-a0fbc6d6adbf5ccc3c439eab7faddb92
+AP_20250106_087,AP,2025/1/6,normalization,1038,NA,https://apnews.com/article/ai-cybersecurity-malware-microsoft-google-openai-redteaming-1f4c8d874195c9ffcc2cdffa71e4f44b
+AP_20230817_088,AP,2023/8/17,peak_hype,1296,NA,https://apnews.com/article/chatgpt-cheating-ai-college-1b654b44de2d0dfa4e50bf0186137fc1
+AP_20230801_089,AP,2023/8/1,peak_hype,1125,NA,https://apnews.com/article/artificial-intelligence-hallucination-chatbots-chatgpt-falsehoods-ac4672c5b06e6f91050aa46ee731bcf4
+AP_20230807_090,AP,2023/8/7,peak_hype,378,NA,https://apnews.com/article/dungeons-dragons-ai-artificial-intelligence-dnd-wizards-of-coast-hasbro-b852a2b4bcadcf52ea80275fb7a6d3b1
+AP_20230911_091,AP,2023/9/11,peak_hype,312,NA,https://apnews.com/article/ai-artificial-intelligence-wisconsin-task-force-8a783ae6e937489d8531756d7b2429b2
+AP_20230817_092,AP,2023/8/17,peak_hype,784,NA,https://apnews.com/article/artificial-intelligence-guidelines-ap-news-532b417395df6a9e2aed57fd63ad416a
+AP_20231110_093,AP,2023/11/10,peak_hype,544,NA,https://apnews.com/article/paypal-artificial-intelligence-payments-security-cybersecurity-96ce016ed5ac2aad76bda6b778e1fd0f
+AP_20230805_094,AP,2023/8/5,peak_hype,1158,NA,https://apnews.com/article/state-legislatures-artificial-intelligence-laws-ai-d22212c9242e9b86100d431717d76b0f
+AP_20230823_095,AP,2023/8/23,peak_hype,748,NA,https://apnews.com/article/nvidia-artificial-intelligence-chips-big-tech-ff3ffebe8be03e5ea5c7e5d5b4b24667
+AP_20230925_096,AP,2023/9/25,peak_hype,1326,NA,https://apnews.com/article/united-nations-artificial-intelligence-general-assembly-b9ef875a98e7d6ceb8d4c61b1cbbb904
+AP_20230910_097,AP,2023/9/10,peak_hype,1284,NA,https://apnews.com/article/chatgpt-gpt4-iowa-ai-water-consumption-microsoft-f551fde98083d17a7e8d904f8be822c4
+AP_20230928_098,AP,2023/9/28,peak_hype,469,NA,https://apnews.com/article/nsa-artificial-intelligence-security-deepfakes-f9b19dd64890884cc2b0700ddf66e666
+AP_20230913_099,AP,2023/9/13,peak_hype,1369,NA,https://apnews.com/article/schumer-artificial-intelligence-elon-musk-senate-efcfb1067d68ad2f595db7e92167943c
+AP_20230925_100,AP,2023/9/25,peak_hype,642,NA,https://apnews.com/article/getty-images-artificial-intelligence-ai-image-generator-stable-diffusion-a98eeaaeb2bf13c5e8874ceb6a8ce196
+AP_20230920_101,AP,2023/9/20,peak_hype,472,NA,https://apnews.com/article/amazon-alexa-generative-ai-updgrade-0d02285b169fa24faf3ecbf259b31d82
+AP_20230924_102,AP,2023/9/24,peak_hype,1125,NA,https://apnews.com/article/artificial-intelligence-fighting-wildfires-climate-change-62002360f2e3be32ccc7df020239efea
+AP_20230920_103,AP,2023/9/20,peak_hype,335,NA,https://apnews.com/article/ai-artificial-intelligence-pennsylvania-josh-shapiro-c7e334ce30728df67dcad5fbad321680
+AP_20230921_104,AP,2023/9/21,peak_hype,489,NA,https://apnews.com/article/openai-lawsuit-authors-grisham-george-rr-martin-37f9073ab67ab25b7e6b2975b2a63bfe
+AP_20231025_105,AP,2023/10/25,peak_hype,1103,NA,https://apnews.com/article/ai-artificial-intelligence-child-sexual-abuse-c8f17de56d41f05f55286eb6177138d2
+AP_20231004_106,AP,2023/10/4,peak_hype,777,NA,https://apnews.com/article/google-pixel-phones-artificial-intelligence-9846bfd46feff084d5cba26c7143cb4a
+AP_20231017_107,AP,2023/10/17,peak_hype,400,NA,https://apnews.com/article/baidu-china-artificial-ernie-chatgpt-e7fa36ad28215db42f720a3ac028e2c4
+AP_20231103_108,AP,2023/11/3,peak_hype,875,NA,https://apnews.com/article/fugees-pras-appeal-conviction-trial-artificial-intelligence-d2c93aa5404eba63c3347a05fe8ba091
+AP_20231030_109,AP,2023/10/30,peak_hype,1193,NA,https://apnews.com/article/biden-ai-artificial-intelligence-executive-order-cb86162000d894f238f28ac029005059
+AP_20231020_110,AP,2023/10/20,peak_hype,1190,NA,https://apnews.com/article/ai-chatbots-racist-medicine-chatgpt-bard-6f2a330086acd0a1f8955ac995bdde4d
+AP_20231026_111,AP,2023/10/26,peak_hype,401,NA,https://apnews.com/article/gannett-artificial-intelligence-reviewed-4fe6da583217293f8fa2bd5d0b74d285
+AP_20231024_112,AP,2023/10/24,peak_hype,921,NA,https://apnews.com/article/chatgpt-math-computer-science-3fc4b72d69d34627ba3f2fa74491ea21
+AP_20231121_113,AP,2023/11/21,peak_hype,987,NA,https://apnews.com/article/openai-chatgpt-board-fired-sam-altman-dd6a15228fd11aa3b9bec2914c095271
+AP_20231106_114,AP,2023/11/6,peak_hype,1081,NA,https://apnews.com/article/chatgpt-openai-tech-showcase-da850be425aaa269e2915e9e0b1c726a
+AP_20231122_115,AP,2023/11/22,peak_hype,1192,NA,https://apnews.com/article/altman-openai-chatgpt-31187f7f6eca8ff9d0eef7585aac6ace
+AP_20231122_116,AP,2023/11/22,peak_hype,1245,NA,https://apnews.com/article/business-highlights-openai-chatgpt-altman-thanksgiving-4ff72eb1da1271f51a8f69ed6cf1f5aa
+AP_20231124_117,AP,2023/11/24,peak_hype,489,NA,https://apnews.com/article/putin-russia-artificial-intelligence-3098b4f5205785f1b8281b34f13bff92
+AP_20231117_118,AP,2023/11/17,peak_hype,1090,NA,https://apnews.com/article/x-musk-twitter-open-ai-chatgpt-highlights-b20cdf84c0608c21593a98aa4fb77e6b
+AP_20231118_119,AP,2023/11/18,peak_hype,1125,NA,https://apnews.com/article/altman-ai-chatgpt-murati-893e4a460c10eb3a8f1afefa6156eca3
+AP_20231128_120,AP,2023/11/28,peak_hype,401,NA,https://apnews.com/article/amazon-chatbot-q-chatgpt-09964d52076b1db7df8cca695423661f
+AP_20231130_121,AP,2023/11/30,peak_hype,837,NA,https://apnews.com/article/brazil-artificial-intelligence-porto-alegre-5afd1240afe7b6ac202bb0bbc45e08d4
+AP_20231121_122,AP,2023/11/21,peak_hype,1160,NA,https://apnews.com/article/altman-ai-chatgpt-leadership-microsoft-a110b173c3eff4a374992017f05cd45a
+AP_20231123_123,AP,2023/11/23,peak_hype,794,NA,https://apnews.com/article/openai-sam-altman-firing-saga-explained-51ae332acc18a41b51df5a39efa146d3
+AP_20231129_124,AP,2023/11/29,peak_hype,950,NA,https://apnews.com/article/michigan-political-ads-artificial-intelligence-94fdb689b8c44b1f2818b57975bbfa9c
+AP_20231103_125,AP,2023/11/3,peak_hype,1234,NA,https://apnews.com/article/artificial-intelligence-2024-election-misinformation-poll-8a4c6c07f06914a262ad05b42402ea0e
+AP_20231120_126,AP,2023/11/20,peak_hype,1190,NA,https://apnews.com/article/business-highlights-chatgpt-altman-wall-street-21eb0aa29261bd438ea7e153e98d7a90
+AP_20240618_127,AP,2024/6/18,normalization,1499,NA,https://apnews.com/article/generative-ai-illegal-images-child-abuse-3081a81fa79e2a39b67c11201cfd085f
+AP_20240918_128,AP,2024/9/18,normalization,1127,NA,https://apnews.com/article/artificial-intelligence-robot-elliq-senior-citizens-a343409477b7aea350254f94daf52eb7
+AP_20231204_129,AP,2023/12/4,peak_hype,1119,NA,https://apnews.com/article/ai-act-artificial-intelligence-regulation-europe-06ab334caa97778770f5f57f4d904447
+AP_20231231_130,AP,2023/12/31,peak_hype,488,NA,https://apnews.com/article/supreme-court-john-roberts-artificial-intelligence-3445b0df1ccf15e1e7ac13476fc935d7
+AP_20231212_131,AP,2023/12/12,peak_hype,875,NA,https://apnews.com/article/eu-ai-act-artificial-intelligence-regulation-0283a10a891a24703068edcae3d60deb
+AP_20231205_132,AP,2023/12/5,peak_hype,990,NA,https://apnews.com/article/ai-opensource-meta-ibm-chatgpt-dd61e99ac8135b36872b3987601067ec
+AP_20231212_133,AP,2023/12/12,peak_hype,973,NA,https://apnews.com/article/amazon-aws-generative-ai-anthropic-chatgpt-6676af80819ef81cdc3913fd4541b641
+AP_20231206_134,AP,2023/12/6,peak_hype,936,NA,https://apnews.com/article/google-gemini-artificial-intelligence-launch-95d05d02051e75e20b574614ae720b8b
+AP_20231206_135,AP,2023/12/6,peak_hype,694,NA,https://apnews.com/article/ai-act-talks-artificial-intelligence-regulation-e2bb57eef7ba6d2b0c85ef757fcd3bb0
+AP_20231206_136,AP,2023/12/6,peak_hype,436,NA,https://apnews.com/article/economic-development-massachusetts-robotics-climate-artificial-intelligence-1fd9a98cf8080d6ac5bbcbeb6568ea0b
+AP_20231218_137,AP,2023/12/18,peak_hype,369,NA,https://apnews.com/article/pakistan-artificial-intelligence-imran-khan-elections-fb679e1196216fd6547d5d35c111e037
+AP_20241206_138,AP,2024/12/6,normalization,981,NA,https://apnews.com/article/ai-2023-artificial-intelligence-chatgpt-dangers-565ff5b817b5db0d4e74829ae3d68611
+AP_20231214_139,AP,2023/12/14,peak_hype,814,NA,https://apnews.com/article/vatican-pope-ai-artificial-intelligence-9805fec11681adbf88d3a7c73bdf47de
+AP_20241206_140,AP,2024/12/6,normalization,474,NA,https://apnews.com/article/wikipedia-top-searches-2023-chatgpt-a0e742df4e00c30c063d0c2505c126e5
+AP_20240109_141,AP,2024/1/9,normalization,313,NA,https://apnews.com/article/openai-microsoft-artificial-intelligence-merger-review-0ba8aeed246ac185555309354899d250
+AP_20240126_142,AP,2024/1/26,normalization,443,NA,https://apnews.com/article/george-carlin-artificial-intelligence-special-lawsuit-39d64f728f7a6a621f25d3f4789acadd
+AP_20240108_143,AP,2024/1/8,normalization,532,NA,https://apnews.com/article/cybersecurity-artificial-intelligence-maryland-5c717edf10e22428a4214a698e31dd45
+AP_20240110_144,AP,2024/1/10,normalization,1138,NA,https://apnews.com/article/openai-new-york-times-chatgpt-lawsuit-grisham-nyt-69f78c404ace42c0070fdfb9dd4caeb7
+AP_20240116_145,AP,2024/1/16,normalization,626,NA,https://apnews.com/article/ai-election-misinformation-voting-chatgpt-altman-openai-0e6b22568e90733ae1f89a0d54d64139
+AP_20240130_146,AP,2024/1/30,normalization,371,NA,https://apnews.com/article/washington-inslee-artificial-intelligence-executive-order-f0cf44c816e27f04b9500e6a682a643d
+AP_20240118_147,AP,2024/1/18,normalization,1063,NA,https://apnews.com/article/artificial-intelligence-davos-chatgpt-microsoft-277f4d10191397cfa5929901720d60c0
+AP_20240115_148,AP,2024/1/15,normalization,523,NA,https://apnews.com/article/artificial-intelligence-davos-misinformation-disinformation-climate-change-106a1347ca9f987bf71da1f86a141968
+AP_20240125_149,AP,2024/1/25,normalization,1011,NA,https://apnews.com/article/ftc-antitrust-inquiry-openai-chatgpt-microsoft-anthropic-google-amazon-67feef411ef311f0be543f546ef34b3d
+AP_20240129_150,AP,2024/1/29,normalization,350,NA,https://apnews.com/article/biden-ai-artificial-intelligence-safe-395591bcde523416db88767fa54f30f5
+AP_20240115_151,AP,2024/1/15,normalization,425,NA,https://apnews.com/article/baidu-china-ernie-chatbot-artificial-intelligence-dfd4d1c96cdc07c1e3a30f98d126ce52
+AP_20240108_152,AP,2024/1/8,normalization,1095,NA,https://apnews.com/article/artificial-intelligence-ai-guidance-england-wales-judges-c2ab374237a563d3e4bbbb56876955f7
+AP_20240130_153,AP,2024/1/30,normalization,398,NA,https://apnews.com/article/openai-chatgpt-data-privacy-italy-a6ff88b53ae611ca4dee917e872ac278
+AP_20240513_154,AP,2024/5/13,normalization,610,NA,https://apnews.com/article/figure-humanoid-robot-openai-bezos-02ee0bf87ec46021c84646a882133c9a
+AP_20240221_155,AP,2024/2/21,normalization,816,NA,https://apnews.com/article/intel-openai-nvidia-chips-boom-dbf20077caafc9b33870f9f6d32d3794
+AP_20240215_156,AP,2024/2/15,normalization,624,NA,https://apnews.com/article/artificial-intelligence-wisconsin-ads-replacing-workers-d238df6f1c7bce4b8e7be7214c5266f4
+AP_20240214_157,AP,2024/2/14,normalization,714,NA,https://apnews.com/article/microsoft-generative-ai-offensive-cyber-operations-3482b8467c81830012a9283fd6b5f529
+AP_20240409_158,AP,2024/4/9,normalization,1032,NA,https://apnews.com/article/one-tech-tip-generative-ai-searches-522a9e432246700082baeb6b7a128ded
+AP_20240213_159,AP,2024/2/13,normalization,570,NA,https://apnews.com/article/uae-openai-sam-altman-artificial-intelligence-9593a03830c0ef83fdef76c68bb87118
+AP_20240208_160,AP,2024/2/8,normalization,804,NA,https://apnews.com/article/google-artificial-intelligence-gemini-smartphones-microsoft-9044770f1228af38d1e532cc640fb990
+AP_20240226_161,AP,2024/2/26,normalization,377,NA,https://apnews.com/article/mistral-ai-lechat-microsoft-openai-cbd6f5604fa577a0d1e7f9047708b718
+AP_20241220_162,AP,2024/12/20,normalization,927,NA,https://apnews.com/article/sora-openai-artifical-intelligence-videos-d217e4dab4bd9e3f60b4cfe672b97563
+AP_20240222_163,AP,2024/2/22,normalization,314,NA,https://apnews.com/article/nvidia-ai-artificial-intelligence-chips-market-value-5bcdc44e27e4647983197a07e1b871c5
+AP_20240625_164,AP,2024/6/25,normalization,1261,NA,https://apnews.com/article/ai-chatbots-elections-artificial-intelligence-chatgpt-falsehoods-cc50dd0f3f4e7cc322c7235220fc4c69
+AP_20240228_165,AP,2024/2/28,normalization,398,NA,https://apnews.com/article/journalists-artificial-intelligence-lawsuit-b9bb7589f781607946ee04f6bdc21fe2
+AP_20240308_166,AP,2024/3/8,normalization,1100,NA,https://apnews.com/article/openai-sam-altman-chatgpt-2f3303dff2280478947e9bfb04863537
+AP_20240302_167,AP,2024/3/2,normalization,781,NA,https://apnews.com/article/sports-analytics-artificial-intelligence-b950403fbe69bfb204c00e86338f46d8
+AP_20240308_168,AP,2024/3/8,normalization,669,NA,https://apnews.com/article/openai-elon-musk-lawsuit-sam-altman-4a4c0a19316f849f65db9e6d2b0b7a6b
+AP_20240301_169,AP,2024/3/1,normalization,908,NA,https://apnews.com/article/microsoft-sam-altman-openai-chatgpt-425186c7640aa3d0956e99314a9240e2
+AP_20240312_170,AP,2024/3/12,normalization,637,NA,https://apnews.com/article/un-artificial-intelligence-resolution-rules-governance-goals-b442f2701139780526b34ba0527e9425
+AP_20240329_171,AP,2024/3/29,normalization,300,NA,https://apnews.com/article/openai-voice-engine-aigenerated-clone-chatgpt-87da88d979ea5c75e98c75914740bd85
+AP_20240307_172,AP,2024/3/7,normalization,414,NA,https://apnews.com/article/justice-department-artificial-intelligence-ai-google-a29ebfbb63411a816af1c40483d1b627
+AP_20240318_173,AP,2024/3/18,normalization,1024,NA,https://apnews.com/article/march-madness-artificial-intelligence-3b9ec0188bc8fd8361938d2fb9eb5b69
+AP_20240919_174,AP,2024/9/19,normalization,1068,NA,https://apnews.com/article/chatgpt-ai-health-doctors-microsoft-f63d7fcc4b361cf8073406bf231e2b92
+AP_20240322_175,AP,2024/3/22,normalization,919,NA,https://apnews.com/article/united-nations-artificial-intelligence-safety-resolution-vote-8079fe83111cced0f0717fdecefffb4d
+AP_20240308_176,AP,2024/3/8,normalization,878,NA,https://apnews.com/article/openai-sam-altman-investigation-chatgpt-elon-musk-ff9f20b1e687064d9f7f43af5844148e
+AP_20240321_177,AP,2024/3/21,normalization,1374,NA,https://apnews.com/article/artificial-intelligence-elections-disinformation-chatgpt-bc283e7426402f0b4baa7df280a4c3fd
+AP_20240314_178,AP,2024/3/14,normalization,498,NA,https://apnews.com/article/generative-ai-risks-digital-services-act-europe-1cc677bbbfaa919a5f309fbd5ccfedb7
+AP_20240305_179,AP,2024/3/5,normalization,1094,NA,https://apnews.com/article/artificial-intelligence-ai-explained-policy-technology-regulations-discrimination-d3226c9139d3d06af263e7ff467d0666
+AP_20240321_180,AP,2024/3/21,normalization,616,NA,https://apnews.com/article/artificial-intelligence-ai-music-songwriting-tennessee-eb95c850f13fd78f9e65abce2ee45091
+AP_20240426_181,AP,2024/4/26,normalization,311,NA,https://apnews.com/article/pope-g7-artificial-intelligence-vatican-82bcac76a776cfc769d12e336e87716f
+AP_20240418_182,AP,2024/4/18,normalization,1018,NA,https://apnews.com/article/lobbying-artificial-intelligence-regulation-bias-discrimination-58eab95d279648e759f9099ca4249f00
+AP_20240430_183,AP,2024/4/30,normalization,378,NA,https://apnews.com/article/chatgpt-newspaper-copyright-lawsuit-openai-microsoft-2d5f52d1a720e0a8fa6910dfd59584a9
+AP_20240429_184,AP,2024/4/29,normalization,355,NA,https://apnews.com/article/samsung-memory-chips-artificial-intelligence-ai-galaxy-s24-8e3045c162f5a6c1a37e86eaf2a6d453
+AP_20240410_185,AP,2024/4/10,normalization,542,NA,https://apnews.com/article/artificial-intelligence-pennsylvania-law-disclosure-90295a9cebae161ba783ab824d1a54f8
+AP_20240420_186,AP,2024/4/20,normalization,472,NA,https://apnews.com/article/artificial-intelligence-finland-coffee-blend-0cd12d5ae15a6d0e928c4cb4d7635b09
+AP_20240412_187,AP,2024/4/12,normalization,1214,NA,https://apnews.com/article/ai-congress-artificial-intelligence-tiktok-meta-27ba6bcfd2ee7a19c0fd7343bfee6e62
+AP_20240424_188,AP,2024/4/24,normalization,559,NA,https://apnews.com/article/artificial-intelligence-ai-connecticut-regulation-b004b4477ac20cc365317edff9f7351b
+AP_20240416_189,AP,2024/4/16,normalization,551,NA,https://apnews.com/article/artificial-intelligence-consumer-protection-massachusetts-attorney-general-b0d2ff3addba47204cab2a49ebdd3092
+AP_20240419_190,AP,2024/4/19,normalization,630,NA,https://apnews.com/article/olympics-ai-artificial-intelligence-sports-30d3a33d4be893e1495e63fc1116aecc
+AP_20240404_191,AP,2024/4/4,normalization,1244,NA,https://apnews.com/article/agi-artificial-general-intelligence-existential-risk-meta-openai-deepmind-science-ff5662a056d3cf3c5889a73e929e5a34
+AP_20240529_192,AP,2024/5/29,normalization,395,NA,https://apnews.com/article/openai-news-corp-a49144d381796df5729c746f52fbef19
+AP_20240512_193,AP,2024/5/12,normalization,1004,NA,https://apnews.com/article/school-safety-guns-artificial-intelligence-legislation-336b9ec34df538d93d4f06e34b11c9b1
+AP_20240506_194,AP,2024/5/6,normalization,900,NA,https://apnews.com/article/randy-travis-artificial-intelligence-song-voice-589a8c142f70ed8ccf53af6d32c662dc
+AP_20240514_195,AP,2024/5/14,normalization,1174,NA,https://apnews.com/article/ai-algorithms-chatgpt-doctors-radiologists-3bc95db51a41469c390b0f1f48c7dd4e
+AP_20240531_196,AP,2024/5/31,normalization,1207,NA,https://apnews.com/article/artificial-intelligence-audio-voice-cloning-elections-2024-2500813b642169478c27c168aab1b3e3
+AP_20240529_197,AP,2024/5/29,normalization,910,NA,https://apnews.com/article/california-artificial-intelligence-regulations-4d94c4c18167ee624ddb193d4fcd7394
+AP_20240502_198,AP,2024/5/2,normalization,491,NA,https://apnews.com/article/malaysia-microsoft-satya-nadella-invest-ai-chatgpt-25e92ce637a36ea8f88c2725dfa3d1f0
+AP_20240523_199,AP,2024/5/23,normalization,1111,NA,https://apnews.com/article/artificial-intelligence-bias-discrimination-regulation-ai-ff1d0860663723079aac3666b38f2320
+AP_20250418_200,AP,2025/4/18,normalization,870,NA,https://apnews.com/article/openai-chatgpt-scarlett-johansson-voice-her-532c849ccae3ca9e9325dacfe88e0436
+AP_20240528_201,AP,2024/5/28,normalization,325,NA,https://apnews.com/article/openai-altman-safety-new-model-6c5e6d6cae4db45c45cf9f6788fd8901
+AP_20240513_202,AP,2024/5/13,normalization,363,NA,https://apnews.com/article/openai-gpto-chatgpt-ai-desktop-071dd86594bc310bac07b37cf5e9bafc
+AP_20240530_203,AP,2024/5/30,normalization,819,NA,https://apnews.com/article/artificial-intelligence-un-conference-chatgpt-sam-altman-ad69eba897e0cb3ec3b911a16ad26e84
+AP_20240517_204,AP,2024/5/17,normalization,486,NA,https://apnews.com/article/openai-jan-leike-safety-ilya-8a7ba341e06a66e9a7935bb06214edcb
+AP_20240510_205,AP,2024/5/10,normalization,682,NA,https://apnews.com/article/california-ai-generative-artificial-intelligence-contracts-0d6b3827138d744b1a40a4057dba8634
+AP_20240513_206,AP,2024/5/13,normalization,502,NA,https://apnews.com/article/artificial-intelligence-china-united-states-biden-xi-geneva-a0be57e1fe1cc573118af7fccbf1597e
+AP_20240517_207,AP,2024/5/17,normalization,325,NA,https://apnews.com/article/reddit-openai-chatgpt-bd2291fcc226bc737a44dbef4a31563f
+AP_20240503_208,AP,2024/5/3,normalization,857,NA,https://apnews.com/article/artificial-intelligence-fighter-jets-air-force-6a1100c96a73ca9b7f41cbd6a2753fda
+AP_20240509_209,AP,2024/5/9,normalization,782,NA,https://apnews.com/article/california-ai-generative-artificial-intelligence-contracts-c178a60b679193ca03168d053f3b811b
+AP_20240515_210,AP,2024/5/15,normalization,613,NA,https://apnews.com/article/artificial-intelligence-china-united-states-geneva-switzerland-1aa4451f82f250a47039a213f3d72879
+AP_20240524_211,AP,2024/5/24,normalization,481,NA,https://apnews.com/article/china-chatbot-xi-jinping-thought-ai-chatgpt-68e6d58031f2fc55dc3c569dd1f0afb2
+AP_20241210_212,AP,2024/12/10,normalization,1657,NA,https://apnews.com/article/artificial-intelligence-local-races-deepfakes-2024-1d5080a5c916d5ff10eadd1d81f43dfd
+AP_20240606_213,AP,2024/6/6,normalization,1030,NA,https://apnews.com/article/ai-artificial-intelligence-training-data-running-out-9676145bac0d30ecce1513c20561b87d
+AP_20240628_214,AP,2024/6/28,normalization,478,NA,https://apnews.com/article/microsoft-openai-google-eu-ai-artificial-intelligence-01523870280170370671040b2f69322e
+AP_20240606_215,AP,2024/6/6,normalization,346,NA,https://apnews.com/article/nvidia-openai-microsoft-ai-antitrust-investigation-ftc-doj-0adc9a4a30d4b581a4f07894473ba548
+AP_20240610_216,AP,2024/6/10,normalization,372,NA,https://apnews.com/article/meta-facebook-instagram-whatsapp-ai-artificial-intelligence-8d6cb3424ee410c641d0acdb154601f5
+AP_20240604_217,AP,2024/6/4,normalization,706,NA,https://apnews.com/article/openai-whistleblowers-chatgpt-15a02ca9c0b5170d99bfc0172c35b6ba
+AP_20240620_218,AP,2024/6/20,normalization,321,NA,https://apnews.com/article/openai-sutskever-altman-artificial-intelligence-safety-c6b48a3675fb3fb459859dece2b45499
+AP_20240618_219,AP,2024/6/18,normalization,320,NA,https://apnews.com/article/holocaust-artificial-intelligence-deepfakes-unesco-26b5edbef8465f6418d9d90bbcfc8ac2
+AP_20240627_220,AP,2024/6/27,normalization,707,NA,https://apnews.com/article/ai-media-lawsuits-center-for-investigative-reporting-chatgpt-mother-jones-c48452889750479410b65a119537746c
+AP_20240611_221,AP,2024/6/11,normalization,1187,NA,https://apnews.com/article/apple-artificial-intelligence-siri-iphone-software-conference-4217d67977f95ead880835a71ecce098
+AP_20240625_222,AP,2024/6/25,normalization,1282,NA,https://apnews.com/article/artificial-intelligence-ai-dnc-campaign-2024-republicans-7c6b78b6a8ded9ad253be9ef491e0284
+AP_20240730_223,AP,2024/7/30,normalization,1222,NA,https://apnews.com/article/ai-artificial-intelligence-kamala-harris-trump-vance-1c94ba2ee6a1410e61d980faa51b19e4
+AP_20240711_224,AP,2024/7/11,normalization,1207,NA,https://apnews.com/article/writers-chatgpt-copyright-lawsuit-nick-gage-basbanes-openai-microsoft-9e92d20327c63460209279c1c2e38238
+AP_20240710_225,AP,2024/7/10,normalization,381,NA,https://apnews.com/article/microsoft-openai-artificial-intelligence-b5b91accc60ada508278fc1152ced186
+AP_20240718_226,AP,2024/7/18,normalization,944,NA,https://apnews.com/article/artificial-intelligence-ai-glaze-nightshade-9853b48019171368fbb8da20df98a13b
+AP_20240716_227,AP,2024/7/16,normalization,709,NA,https://apnews.com/article/hong-kong-china-chatgpt-openai-2681e2c7724e260686ef88aa4e034a2d
+AP_20240702_228,AP,2024/7/2,normalization,752,NA,https://apnews.com/article/un-china-us-artificial-intelligence-access-resolution-56c559be7011693390233a7bafb562d1
+AP_20240703_229,AP,2024/7/3,normalization,584,NA,https://apnews.com/article/intellectual-property-generative-ai-china-patents-5fcc6480c0c118bc88a856e251ea8f86
+AP_20240710_230,AP,2024/7/10,normalization,826,NA,https://apnews.com/article/samsung-artificial-intelligence-smartwatches-smart-ring-wearable-cdacda9995dca579987574915d2061fd
+AP_20240827_231,AP,2024/8/27,normalization,1305,NA,https://apnews.com/article/ai-writes-police-reports-axon-body-cameras-chatgpt-a24d1502b53faae4be0dac069243f418
+AP_20240814_232,AP,2024/8/14,normalization,1191,NA,https://apnews.com/article/artificial-intelligence-reporter-resigns-journalism-ed076e2f276d9811f3b9ba051a03b7ae
+AP_20241217_233,AP,2024/12/17,normalization,1054,NA,https://apnews.com/article/ai-google-meta-microsoft-openai-chatbots-b3d4c74b1ee78f725082fc7512681042
+AP_20240813_234,AP,2024/8/13,normalization,1098,NA,https://apnews.com/article/seniors-artificial-intelligence-deepfake-education-classes-bc30958c273af7c79bfe77d321617738
+AP_20240819_235,AP,2024/8/19,normalization,507,NA,https://apnews.com/article/authors-sue-anthropic-claude-ai-chatbot-chatgpt-copyright-54ae787070bdfc8019ab29b70487c02d
+AP_20240801_236,AP,2024/8/1,normalization,417,NA,https://apnews.com/article/european-union-artificial-intelligence-8ed875df104fbc254b3dd09f348255e8
+AP_20240919_237,AP,2024/9/19,normalization,700,NA,https://apnews.com/article/un-artificial-intelligence-global-governance-risks-benefits-f755788da7d5905fcc2d44edf93c4bec
+AP_20240912_238,AP,2024/9/12,normalization,338,NA,https://apnews.com/article/google-ireland-european-union-data-privacy-artificial-intelligence-e0bb5f7d38653724ba65e5d6c30266f7
+AP_20240925_239,AP,2024/9/25,normalization,382,NA,https://apnews.com/article/openai-mira-murati-quits-df75217584696b442935dbccc9b0347d
+AP_20240926_240,AP,2024/9/26,normalization,1022,NA,https://apnews.com/article/chatgpt-openai-sam-altman-nonprofit-859bff5c19845f51796244e0072e2dfb
+AP_20240908_241,AP,2024/9/8,normalization,984,NA,https://apnews.com/article/artificial-intelligence-lobbying-congress-technology-regulation-d54fe64f3fd135fdca41bdaf528282b8
+AP_20240902_242,AP,2024/9/2,normalization,1363,NA,https://apnews.com/article/ai-jobs-artificial-intelligence-hiring-employers-unemployment-e57eb040009d77ddcce1574d1c1915fc
+AP_20241022_243,AP,2024/10/22,normalization,680,NA,https://apnews.com/article/high-school-student-lawsuit-artificial-intelligence-8f1283b517b2ed95c2bac63f9c5cb0b9
+AP_20241021_244,AP,2024/10/21,normalization,776,NA,https://apnews.com/article/artificial-intelligence-personas-slack-study-21764fa052a66a33cf82dcea83a0451a
+AP_20241002_245,AP,2024/10/2,normalization,580,NA,https://apnews.com/article/openai-chatgpt-vc-funding-round-nonprofit-bc9ab24c7affb601d5f650e4aca1b988
+AP_20241031_246,AP,2024/10/31,normalization,845,NA,https://apnews.com/article/ai-chatbots-chatgpt-falsehoods-spanish-latino-voters-d4ffabdc006a7c70eece3e28efa3de90
+AP_20241028_247,AP,2024/10/28,normalization,745,NA,https://apnews.com/article/apple-iphone-16-artificial-intelligence-software-update-d46b627cebfab90173a059c81bfeac1a
+AP_20241012_248,AP,2024/10/12,normalization,1180,NA,https://apnews.com/article/openai-sam-altman-nonprofit-equity-investment-irs-1447dc7589ae312017f7141384b19535
+AP_20241217_249,AP,2024/12/17,normalization,795,NA,https://apnews.com/article/openai-nonprofit-application-tax-exempt-status-ebf38549cdf0529fc5ec727e2815ed12
+AP_20241031_250,AP,2024/10/31,normalization,441,NA,https://apnews.com/article/chatgpt-buscador-ia-33352f678867b541f53c4f5e2301a15c
+AP_20241104_251,AP,2024/11/4,normalization,339,NA,https://apnews.com/article/chatgpt-search-engine-openai-google-4145b609eb1df0d48a10f4d6f4ea7201
+AP_20241016_252,AP,2024/10/16,normalization,872,NA,https://apnews.com/article/anguilla-artificial-intelligence-ai-internet-29d4ca2bb740d0425ffb8355811a6976
+AP_20241003_253,AP,2024/10/3,normalization,625,NA,https://apnews.com/article/google-search-artificial-intelligence-lens-2920c3f95ba6e77f405bb665754a45bb
+AP_20241129_254,AP,2024/11/29,normalization,407,NA,https://apnews.com/article/canada-news-publishers-lawsuit-chatgpt-3e1790fcf4c9f001f1d32609c4d547af
+AP_20241119_255,AP,2024/11/19,normalization,324,NA,https://apnews.com/article/artificial-intelligence-education-arrest-913f681c77ddce75bf55c02112187c03
+AP_20241129_256,AP,2024/11/29,normalization,341,NA,https://apnews.com/article/canada-chatgpt-ia-tecnologia-demanda-781f8b46e38bb6281cf5ddf14817c2aa
+AP_20241204_257,AP,2024/12/4,normalization,529,NA,https://apnews.com/article/openai-sam-altman-elon-musk-trump-chatgpt-ccd3fe64ff8ddace7f0fb475e747664b
+AP_20241230_258,AP,2024/12/30,normalization,1308,NA,https://apnews.com/article/ai-artificial-intelligence-0b6ab89193265c3f60f382bae9bbabc9
+AP_20241230_259,AP,2024/12/30,normalization,603,NA,https://apnews.com/article/artificial-intelligence-interview-pwc-dan-priest-a0458061469735aed7af5fa49682e076
+AP_20241211_260,AP,2024/12/11,normalization,429,NA,https://apnews.com/article/apple-artificial-intelligence-iphone-software-update-1d96dcbb359259a193d9de33797fbcb1
+AP_20250123_261,AP,2025/1/23,normalization,1138,NA,https://apnews.com/article/artificial-intelligence-students-disabilities-ff1f51379b3861978efb0c1334a2a953
+AP_20241211_262,AP,2024/12/11,normalization,730,NA,https://apnews.com/article/google-artificial-intelligence-gemini-agents-openai-e45758d1198a13e322db0fc208dea621
+AP_20241220_263,AP,2024/12/20,normalization,405,NA,https://apnews.com/article/italia-openai-multa-inteligencia-artificial-chatgpt-garante-f3ddc2748c8b8414e2837e53ba4ae69b
+AP_20250114_264,AP,2025/1/14,normalization,1198,NA,https://apnews.com/article/fake-online-reviews-generative-ai-40f5000346b1894a778434ba295a0496
+AP_20241213_265,AP,2024/12/13,normalization,757,NA,https://apnews.com/article/elon-musk-openai-lawsuit-sam-altman-chatgpt-36bc55dbb8b4f9e1e5675ff7564e5fa0
+AP_20241230_266,AP,2024/12/30,normalization,1479,NA,https://apnews.com/article/ia-inteligencia-artificial-tecnologia-ai-chatgpt-gemini-653732aab514dd7694287fe1014ea3af
+AP_20241220_267,AP,2024/12/20,normalization,315,NA,https://apnews.com/article/italy-privacy-authority-openai-chatgpt-fine-6760575ae7a29a1dd22cc666f49e605f
+AP_20250129_268,AP,2025/1/29,normalization,379,NA,https://apnews.com/article/ai-copyright-office-artificial-intelligence-363f1c537eb86b624bf5e81bed70d459
+AP_20250129_269,AP,2025/1/29,normalization,783,NA,https://apnews.com/article/deepseek-ai-chatgpt-openai-copyright-a94168f3b8caa51623ce1b75b5ffcc51
+AP_20250124_270,AP,2025/1/24,normalization,738,NA,https://apnews.com/article/trump-ai-artificial-intelligence-executive-order-eef1e5b9bec861eaf9b36217d547929c
+AP_20250128_271,AP,2025/1/28,normalization,1191,NA,https://apnews.com/article/deepseek-chatgpt-inteligencia-artificial-eeuu-china-d1bc084023e85418a3e87c8188e79b9d
+AP_20250114_272,AP,2025/1/14,normalization,1178,NA,https://apnews.com/article/biden-white-house-ai-artificial-intelligence-7458d9d1bb537929c5dcfb5192695223
+AP_20250128_273,AP,2025/1/28,normalization,882,NA,https://apnews.com/article/ia-chatgpt-deepseek-china-eeuu-tiananmen-pooh-7e2df707e600c8feab5063335e807377
+AP_20250128_274,AP,2025/1/28,normalization,728,NA,https://apnews.com/article/deepseek-chatgpt-openai-differences-artificial-intelligence-censorship-157e973a82547f7bf17cc659f2a03a2a
+AP_20250107_275,AP,2025/1/7,normalization,524,NA,https://apnews.com/article/las-vegas-cybertruck-tesla-explosion-chatgpt-ia-9a99d88b0f841c4ffeb14568efd350f2
+AP_20250122_276,AP,2025/1/22,normalization,627,NA,https://apnews.com/article/samsung-galaxy-phones-artificial-intelligence-e67003d973e6cc09409eaa85d695f9ee
+AP_20250116_277,AP,2025/1/16,normalization,403,NA,https://apnews.com/article/taiwan-artificial-intelligence-chip-factory-spil-1e087e92592b0b9ab7fb20442a5b8dc7
+AP_20250210_278,AP,2025/2/10,normalization,833,NA,https://apnews.com/article/musk-openai-chatgpt-sam-altman-530e471993400584a927a898b5a1bf11
+AP_20250212_279,AP,2025/2/12,normalization,1285,NA,https://apnews.com/article/musk-altman-openai-chatgpt-7f3873d8f64fed6a53cf0b291d1f3668
+AP_20250211_280,AP,2025/2/11,normalization,1144,NA,https://apnews.com/article/elon-musk-sam-altman-openai-bid-chatgpt-58d9bc3d59497468d7b37ecd5d9ff5e6
+AP_20250213_281,AP,2025/2/13,normalization,323,NA,https://apnews.com/article/elon-musk-sam-altman-openai-chatgpt-7a0b65b0cb7f9858758a23545e969182
+AP_20250205_282,AP,2025/2/5,normalization,872,NA,https://apnews.com/article/deepseek-china-generative-ai-internet-security-concerns-c52562f8c4760a81c4f76bc5fbdebad0
+AP_20250211_283,AP,2025/2/11,normalization,736,NA,https://apnews.com/article/elon-musk-openai-bid-chatgpt-sam-altman-b1ad37fe4fe70e3b5d283940bd3b8215
+AP_20250213_284,AP,2025/2/13,normalization,359,NA,https://apnews.com/article/elon-musk-sam-altman-openai-chatgpt-ai-f024aca265ad8ee9f30b699a0c74066c
+AP_20250209_285,AP,2025/2/9,normalization,1231,NA,https://apnews.com/article/artificial-intelligence-france-ai-trump-deepseek-86109ba21f9e3ccc744f23cc74ff8a17
+AP_20250206_286,AP,2025/2/6,normalization,660,NA,https://apnews.com/article/openai-stargate-artificial-intelligence-chatgpt-4fc80ae87304c99a5189c05ca967e0d2
+AP_20250211_287,AP,2025/2/11,normalization,948,NA,https://apnews.com/article/vance-artificial-intelligence-summit-paris-b3c90fe7fae1cabac07f87aa3a077826
+AP_20250225_288,AP,2025/2/25,normalization,438,NA,https://apnews.com/article/nvidia-jensen-huang-artificial-intelligence-ai-9566689191825de4d83900603e0355c4
+AP_20250224_289,AP,2025/2/24,normalization,496,NA,https://apnews.com/article/a12-artificial-intelligence-allen-institute-b20122deab3924ac4a6cf82d97327fae
+AP_20250326_290,AP,2025/3/26,normalization,328,NA,https://apnews.com/article/nyt-openai-copyright-lawsuit-chatgpt-cc19ef2cf3f23343738e892b60d6d7a6
+AP_20250305_291,AP,2025/3/5,normalization,657,NA,https://apnews.com/article/google-search-artificial-intelligence-overviews-c4061a38b5e186f7abc41ee011da329f
+AP_20250318_292,AP,2025/3/18,normalization,1238,NA,https://apnews.com/article/artificial-intelligence-ai-nurses-hospitals-health-care-3e41c0a2768a3b4c5e002270cc2abe23
+AP_20250328_293,AP,2025/3/28,normalization,1138,NA,https://apnews.com/article/studio-ghibli-chatgpt-openai-df112e739983209db6174c1a8d06db69
+AP_20250328_294,AP,2025/3/28,normalization,980,NA,https://apnews.com/article/studio-ghibli-chatgpt-images-hayao-miyazaki-openai-0f4cb487ec3042dd5b43ad47879b91f4
+AP_20250410_295,AP,2025/4/10,normalization,450,NA,https://apnews.com/article/openai-chatgpt-demanda-elon-musk-51357e7226b07fa296b9ed16bb2f7df6
+AP_20250501_296,AP,2025/5/1,normalization,903,NA,https://apnews.com/article/ai-artificial-intelligence-5dfa1da145689e7951a181e2253ab349
+AP_20250406_297,AP,2025/4/6,normalization,724,NA,https://apnews.com/article/artificial-intelligence-ai-courts-nyc-5c97cba3f3757d9ab3c2e5840127f765
+AP_20250423_298,AP,2025/4/23,normalization,873,NA,https://apnews.com/article/openai-chatgpt-nonprofit-aad1fddb75a19008a1a349d1c972d476
+AP_20250410_299,AP,2025/4/10,normalization,377,NA,https://apnews.com/article/openai-chatgpt-countersues-elon-musk-31e3d238be1295ab23505b063693b58e
+AP_20250427_300,AP,2025/4/27,normalization,1271,NA,https://apnews.com/article/artificial-intelligence-dei-trump-algorithmic-bias-woke-ai-8302e12dd74df69a1adc6565710f033d
+AP_20250423_301,AP,2025/4/23,normalization,465,NA,https://apnews.com/article/california-bar-exam-artificial-intelligence-questions-94777bbaca7a1473c86b651587cf80c0
+AP_20250414_302,AP,2025/4/14,normalization,502,NA,https://apnews.com/article/nvidia-ai-artificial-intelligence-tariffs-dcf48112ce98a7b61bfd32157359ce2f
+AP_20250505_303,AP,2025/5/5,normalization,1074,NA,https://apnews.com/article/openai-chatgpt-nonprofit-sam-altman-3dbfca4d13586debf9740e0dede8ba47
+AP_20250520_304,AP,2025/5/20,normalization,975,NA,https://apnews.com/article/google-search-artificial-intelligence-upheaval-5b0cdc59870508dab856227185cb8e23
+AP_20250516_305,AP,2025/5/16,normalization,1148,NA,https://apnews.com/article/microsoft-israel-military-gaza-hamas-artificial-intelligence-20b2adb438b39ee9cb6eb2f52c1ae44a
+AP_20250531_306,AP,2025/5/31,normalization,1002,NA,https://apnews.com/article/big-tech-data-centers-artificial-intelligence-states-a9a856cad1c12eda8fe63e44c9cbe4e8
+AP_20250521_307,AP,2025/5/21,normalization,639,NA,https://apnews.com/article/jony-ive-openai-chatgpt-52c72786e54f0ead8b04d037c30d6754
+AP_20250505_308,AP,2025/5/5,normalization,832,NA,https://apnews.com/article/openai-altman-empresa-chatgpt-3b564ea0fbbc6539e4a6ad3c454645d1
+AP_20250611_309,AP,2025/6/11,normalization,776,NA,https://apnews.com/article/nvidia-france-artificial-intelligence-1a6b50633db24c22b584597142a564ac
+AP_20250625_310,AP,2025/6/25,normalization,953,NA,https://apnews.com/article/ai-chatgpt-teacher-chatbot-b1630bc549e9044d1e3bbcc060fb422c
+AP_20250620_311,AP,2025/6/20,normalization,426,NA,https://apnews.com/article/mississippi-nvidia-corp-artificial-intelligence-tate-reeves-information-technology-e05e23cbe62a598478c43b918757cf6a
+AP_20250729_312,AP,2025/7/29,normalization,924,NA,https://apnews.com/article/ai-artificial-intelligence-poll-229b665d10d057441a69f56648b973e1
+AP_20250717_313,AP,2025/7/17,normalization,770,NA,https://apnews.com/article/openai-nonprofit-sam-altman-dolores-huerta-1b6625fbe429c2d81ab19c33e0a522e7
+AP_20250710_314,AP,2025/7/10,normalization,375,NA,https://apnews.com/article/eu-ai-artificial-intelligence-european-union-a3df6a1a8789eea7fcd17bffc750e291
+AP_20250718_315,AP,2025/7/18,normalization,1034,NA,https://apnews.com/article/ai-at-work-san-jose-mayor-matt-mahan-chatgpt-8afd14818c3213953c68fc0abae418e9
+AP_20250724_316,AP,2025/7/24,normalization,764,NA,https://apnews.com/article/trump-artificial-intelligence-energy-data-centers-f216660b80f992ae303b348dac0b2f87
+AP_20250723_317,AP,2025/7/23,normalization,792,NA,https://apnews.com/article/artificial-intelligence-teens-tips-parents-74b83faead96998f405773153101744e
+AP_20250708_318,AP,2025/7/8,normalization,864,NA,https://apnews.com/article/chatgpt-openai-ai-chatbot-gemini-9decab8abe739f44bbc932f32e13ea9b
+AP_20250723_319,AP,2025/7/23,normalization,1136,NA,https://apnews.com/article/ai-companion-generative-teens-mental-health-9ce59a2b250f3bd0187a717ffa2ad21f
+AP_20250723_320,AP,2025/7/23,normalization,703,NA,https://apnews.com/article/google-alphabet-quarterly-earnings-artificial-intelligence-7afa082a178c36520dfc7a7621fe2397
+AP_20250825_321,AP,2025/8/25,normalization,725,NA,https://apnews.com/article/elon-musk-apple-openai-chatgpt-1ca8a213cc1a28171b5d1a60b0bc234d
+AP_20250829_322,AP,2025/8/29,normalization,606,NA,https://apnews.com/article/artificial-intelligence-religion-apocalypse-ec449ccedbf8054764547356757ff335
+AP_20250807_323,AP,2025/8/7,normalization,431,NA,https://apnews.com/article/openai-lanzamiento-gpt5-4e31e7aca71935622a97565b28a33326
+AP_20250826_324,AP,2025/8/26,normalization,1218,NA,https://apnews.com/article/ai-chatbots-selfharm-chatgpt-claude-gemini-da00880b1e1577ac332ab1752e41225b
+AP_20250811_325,AP,2025/8/11,normalization,1012,NA,https://apnews.com/article/information-technology-artificial-intelligence-colleges-and-universities-alphabet-inc-california-bda897ddb2fa4317bc603e4b71943b7e
+AP_20250807_326,AP,2025/8/7,normalization,716,NA,https://apnews.com/article/gpt5-openai-chatgpt-artificial-intelligence-d12cd2d6310a2515042067b5d3965aa1
+AP_20250831_327,AP,2025/8/31,normalization,1344,NA,https://apnews.com/article/artificial-intelligence-apocalypse-dfb0aa9e5e96c583461bdd56fb21568a
+AP_20250820_328,AP,2025/8/20,normalization,852,NA,https://apnews.com/article/google-pixel-phones-artificial-intelligence-88cde161850a884e6868c6e868e1ae36
+AP_20250825_329,AP,2025/8/25,normalization,625,NA,https://apnews.com/article/elon-musk-apple-openai-chatgpt-8cc360bd419894ad8c6bfdd79eb5693f
+AP_20250806_330,AP,2025/8/6,normalization,1318,NA,https://apnews.com/article/chatgpt-study-harmful-advice-teens-c569cddf28f1f33b36c692428c2191d4
+AP_20250806_331,AP,2025/8/6,normalization,1488,NA,https://apnews.com/article/chatgpt-adolescentes-estudio-ccdh-openai-suicidio-drogas-d610c83e1e25c69b226ece6215740f28
+AP_20250912_332,AP,2025/9/12,normalization,1227,NA,https://apnews.com/article/ai-cheating-school-chatgpt-4f89a552e9093ce2180471b4d4736675
+AP_20250916_333,AP,2025/9/16,normalization,614,NA,https://apnews.com/article/ai-chatbot-teens-congress-chatgpt-character-ce3959b6a3ea1a4997bf1ccabb4f0de2
+AP_20250905_334,AP,2025/9/5,normalization,1285,NA,https://apnews.com/article/artificial-intelligence-colleges-and-universities-alice-mary-baldwin-general-news-e0037fe9d6731010894bb6d4b52f9665
+AP_20250930_335,AP,2025/9/30,normalization,527,NA,https://apnews.com/article/sora-ai-video-generator-slop-openai-meta-ea4e4444bf90ca43c20a41b64b6716bf
+AP_20250922_336,AP,2025/9/22,normalization,1141,NA,https://apnews.com/article/artificial-intelligence-general-news-california-courts-854e31420843daddfee622002d49338b
+AP_20250907_337,AP,2025/9/7,normalization,1138,NA,https://apnews.com/article/call-center-ia-clientes-ttec-chatgpt-chatbot-c5d6ea8fefb09e57ffb9a9ebcb39c72d
+AP_20250912_338,AP,2025/9/12,normalization,387,NA,https://apnews.com/article/greece-google-artificial-intelligence-hassabis-85bff114c30cbea4b951ab93dcc1e6d1
+AP_20250908_339,AP,2025/9/8,normalization,1012,NA,https://apnews.com/article/artificial-intelligence-chatbot-customer-service-call-center-ca87ae77d7c6797ebb2628bd1b532929
+AP_20251001_340,AP,2025/10/1,normalization,576,NA,https://apnews.com/article/openai-chatgpt-chatbot-ai-online-safety-1e7169772a24147b4c04d13c76700aeb
+AP_20250905_341,AP,2025/9/5,normalization,650,NA,https://apnews.com/article/openai-chatgpt-california-delaware-ags-3b035de96e74c6839aa12143e2225cf9
+AP_20250922_342,AP,2025/9/22,normalization,460,NA,https://apnews.com/article/openai-nvidia-investment-partnership-chatgpt-610d894d93f9be23c46762950997a67f
+AP_20250902_343,AP,2025/9/2,normalization,415,NA,https://apnews.com/article/ai-chatbots-teens-chatgpt-meta-instagram-whatsapp-6bdac74b06b27aa124bba73f957a6308
+AP_20250929_344,AP,2025/9/29,normalization,1227,NA,https://apnews.com/article/trump-social-media-image-president-artificial-intelligence-ca2bcec12c6213cdaa9639761c8bfe92
+AP_20250923_345,AP,2025/9/23,normalization,1222,NA,https://apnews.com/article/openai-stargate-oracle-data-center-0b3f4fa6e8d8141b4c143e3e7f41aba1
+AP_20250904_346,AP,2025/9/4,normalization,787,NA,https://apnews.com/article/artificial-intelligence-hispanic-homeowners-mortgage-chatgpt-98cdd138473d19805add0b8bc1534d63
+AP_20250924_347,AP,2025/9/24,normalization,873,NA,https://apnews.com/article/artificial-intelligence-un-ai-5cb0f21feeb3e734cc0c25eab67fe26d
+AP_20250912_348,AP,2025/9/12,normalization,591,NA,https://apnews.com/article/openai-microsoft-nonprofit-chatgpt-44da49dba272de3c4ca906e0baf57eec
+AP_20250903_349,AP,2025/9/3,normalization,689,NA,https://apnews.com/article/ballers-artificial-intelligence-game-8bd42ce4cf59a8ac3305bfba4f515842
+AP_20250902_350,AP,2025/9/2,normalization,437,NA,https://apnews.com/article/openai-meta-chatbots-adolescentes-ia-chatgpt-b2b21c4f2511836ed3f6ef89355f4b28
+AP_20251002_351,AP,2025/10/2,normalization,640,NA,https://apnews.com/article/openai-500b-valuation-chatgpt-53dffc56355460a232439c76d1ccf22b
+AP_20251006_352,AP,2025/10/6,normalization,453,NA,https://apnews.com/article/openai-chatgpt-ai-chips-a4714748ede46621863f4860f608ac98
+AP_20251002_353,AP,2025/10/2,normalization,779,NA,https://apnews.com/article/openai-inteligencia-artificial-ia-chatgpt-8a62a181d890ae424e31f96f3564b612
+AP_20251028_354,AP,2025/10/28,normalization,723,NA,https://apnews.com/article/amazon-layoff-ai-14000-artificial-intelligence-cb64af47ebb794541fbdfa8fd264932c
+AP_20251014_355,AP,2025/10/14,normalization,326,NA,https://apnews.com/article/oracle-advanced-micro-devices-artificial-intelligence-ai-2c20a60eb0df903f24744cdf2124de2a
+AP_20251008_356,AP,2025/10/8,normalization,619,NA,https://apnews.com/article/duke-university-artificial-intelligence-mental-illness-48d2c2157103fd2eea87a873b2fdd0f5
+AP_20251016_357,AP,2025/10/16,normalization,977,NA,https://apnews.com/article/law-enforcement-honolulu-artificial-intelligence-gavin-newsom-general-news-c71040a194f1a5390041855a4e420063
+AP_20251025_358,AP,2025/10/25,normalization,1112,NA,https://apnews.com/article/ai-erotica-chatgpt-openai-sam-altman-d52e00cedf34a8120af7af66981da295
+AP_20251014_359,AP,2025/10/14,normalization,429,NA,https://apnews.com/article/openai-walmart-chatgpt-shopping-partnership-59b72cc5f1a3377b4ada89d035dc1884
+AP_20251022_360,AP,2025/10/22,normalization,1057,NA,https://apnews.com/article/climate-artificial-intelligence-efficiency-buildings-evs-7a58879c9ce1b93bd5d6553f900cdf3c
+AP_20251028_361,AP,2025/10/28,normalization,1045,NA,https://apnews.com/article/openai-chatgpt-nonprofit-microsoft-c661df3242766d6b0ddbab401ad1fd84
+AP_20251023_362,AP,2025/10/23,normalization,1121,NA,https://apnews.com/article/artificial-intelligence-data-centers-poll-climate-change-c9f95aa014254ef454b763ccfb32de39
+AP_20251024_363,AP,2025/10/24,normalization,665,NA,https://apnews.com/article/robert-conrad-chuck-grassley-artificial-intelligence-henry-t-wingate-mississippi-b2dca153ae6521f5246b0d3170e1962a
+AP_20251023_364,AP,2025/10/23,normalization,1038,NA,https://apnews.com/article/ai-mico-clippy-microsoft-chatbots-copilot-chatgpt-4d40070019ce0d3425ada29154580e6c
+AP_20251022_365,AP,2025/10/22,normalization,867,NA,https://apnews.com/article/openai-atlas-web-browser-chatgpt-google-ai-f59edaa239aebe26fc5a4a27291d717a
+AP_20251102_366,AP,2025/11/2,normalization,1036,NA,https://apnews.com/article/openai-safety-chatgpt-zico-kolter-3f1522b08268ec2e87d9932dc42b4d80
+AP_20251118_367,AP,2025/11/18,normalization,797,NA,https://apnews.com/article/google-gemini-artificial-intelligence-9d584d1be428bf5d0a98ecd411c6d23e
+AP_20251118_368,AP,2025/11/18,normalization,790,NA,https://apnews.com/article/ai-cyber-china-hacking-artificial-intelligence-anthropic-4e7e5b1a7df946169c72c1df58f90295
+AP_20251111_369,AP,2025/11/11,normalization,906,NA,https://apnews.com/article/sora-2-openai-ai-video-generator-public-citizen-e31921a3e9f47bf3833f67dd0c6364bc
+AP_20251118_370,AP,2025/11/18,normalization,906,NA,https://apnews.com/article/climate-change-artificial-intelligence-brazil-cop30-3f5a9ddc3f2a65cd00d9a0bf06002b91
+AP_20251126_371,AP,2025/11/26,normalization,1036,NA,https://apnews.com/article/ia-reportes-fuerza-inmigracion-chatgpt-7f15d062f09fa490dda51e2c1d0670d4
+AP_20251120_372,AP,2025/11/20,normalization,1235,NA,https://apnews.com/article/juguetes-ia-fairplay-inteligencia-articificial-ninos-chatgpt-4f60b2f5553facb492a8ec6577989363
+AP_20251118_373,AP,2025/11/18,normalization,469,NA,https://apnews.com/article/cloudflare-outage-x-openai-9335e8e0da2a0027d1fbac5eb97d11ae
+AP_20251105_374,AP,2025/11/5,normalization,352,NA,https://apnews.com/article/google-maps-artificial-intelligence-conversational-0dee67a89daf7a0cf0e1c23e206cade3
+AP_20251113_375,AP,2025/11/13,normalization,972,NA,https://apnews.com/article/cash-app-block-moneybot-chatbots-chatgpt-784574a4c13c79b26da35b75c7692ca6
+AP_20251118_376,AP,2025/11/18,normalization,549,NA,https://apnews.com/article/cloudflare-x-chatgpt-outage-0e57c379f8e5583514e0ec41bd8bdff6
+AP_20251130_377,AP,2025/11/30,normalization,1204,NA,https://apnews.com/article/artificial-intelligence-holiday-shopping-chatgpt-0722dce44b4a479ec4ce476bbd15dfa9
+AP_20251106_378,AP,2025/11/6,normalization,585,NA,https://apnews.com/article/chatgpt-openai-demandas-suicidios-2162226681a689c292a67b999609ece0
+AP_20251212_379,AP,2025/12/12,normalization,840,NA,https://apnews.com/article/trump-executive-order-artificial-intelligence-ai-regulation-646de06404ba543dd7244d225fb27250
+AP_20251120_380,AP,2025/11/20,normalization,1091,NA,https://apnews.com/article/chatgpt-ai-school-university-college-education-9059f4cfecd68dc80bd4863315f6a283
+AP_20251111_381,AP,2025/11/11,normalization,1053,NA,https://apnews.com/article/videos-deepfakes-ia-sora-openai-871be800c7f9dab2ed7d200eec2647a0
+AP_20251107_382,AP,2025/11/7,normalization,499,NA,https://apnews.com/article/openai-chatgpt-lawsuit-suicide-56e63e5538602ea39116f1904bf7cdc3
+AP_20251202_383,AP,2025/12/2,normalization,1155,NA,https://apnews.com/article/ai-chatgpt-college-admissions-essays-87802788683ca4831bf1390078147a6f
+AP_20251211_384,AP,2025/12/11,normalization,1022,NA,https://apnews.com/article/ai-chatgpt-wrongful-death-lawsuit-greenwich-97fd7da31c0fa08f3d3ea9efd6713151
+AP_20251211_385,AP,2025/12/11,normalization,1233,NA,https://apnews.com/article/chatgpot-openai-demanda-soelberg-asesinato-paranoia-c06a6502002999f712e6a211d0168b86
+AP_20251215_386,AP,2025/12/15,normalization,1768,NA,https://apnews.com/article/artificial-intelligence-colleges-and-universities-texas-general-news-7847fe78be371f9da5ad8503a9b67eeb
+AP_20251209_387,AP,2025/12/9,normalization,358,NA,https://apnews.com/article/openai-slack-ceo-denise-dresser-salesforce-18ad055f5e1cb6c6a5ba6854148bff80
+AP_20251202_388,AP,2025/12/2,normalization,431,NA,https://apnews.com/article/openai-ia-chatgpt-e24475b74bc4f242cb5794dbc99c0f18
+AP_20251202_389,AP,2025/12/2,normalization,344,NA,https://apnews.com/article/openai-chatgpt-code-red-google-gemini-00d67442c7862e6663b0f07308e2a40d
+AP_20251211_390,AP,2025/12/11,normalization,378,NA,https://apnews.com/article/el-salvador-xai-schools-artificial-intelligence-a1c6e41b84cf5cfa8a9b20bd15dc12f3
+WIRED_20251216_001,Wired,2025-12-16,normalization,995,OpenAI Rolls Back ChatGPT’s Model Router System for Most Users,https://www.wired.com/story/openai-router-relaunch-gpt-5-sam-altman/
+WIRED_20251124_002,Wired,2025-11-24,normalization,417,A Research Leader Behind ChatGPT’s Mental Health Work Is Leaving OpenAI,https://www.wired.com/story/openai-research-lead-mental-health-quietly-departs/
+WIRED_20251117_003,Wired,2025-11-17,normalization,3700,OpenAI's Fidji Simo Plans to Make ChatGPT Way More Useful—and Have You Pay For It,https://www.wired.com/story/fidji-simo-is-openais-other-ceo-and-she-swears-shell-make-chatgpt-profitable/
+WIRED_20251116_004,Wired,2025-11-16,normalization,745,Use Google Gemini and ChatGPT to Organize Your Life With Scheduled Actions,https://www.wired.com/story/google-gemini-and-chatgpt-scheduled-actions/
+WIRED_20251112_005,Wired,2025-11-12,normalization,761,How to Talk to ChatGPT for Free Inside WhatsApp (While You Still Can),https://www.wired.com/story/talk-to-chatgpt-for-free-inside-whatsapp/
+WIRED_20251027_006,Wired,2025-10-27,normalization,813,OpenAI Says Hundreds of Thousands of ChatGPT Users May Show Signs of Manic or Psychotic Crisis Every Week,https://www.wired.com/story/chatgpt-psychosis-and-self-harm-update/
+WIRED_20251023_007,Wired,2025-10-23,normalization,1133,ChatGPT’s Horny Era Could Be Its Stickiest Yet,https://www.wired.com/story/chatgpt-horny-era/
+WIRED_20251006_008,Wired,2025-10-06,normalization,850,OpenAI Wants ChatGPT to Be Your Future Operating System,https://www.wired.com/story/openai-dev-day-sam-altman-chatgpt-apps/
+WIRED_20250929_009,Wired,2025-09-29,normalization,803,OpenAI Adds Parental Safety Controls for Teen ChatGPT Users. Here’s What to Expect,https://www.wired.com/story/openai-teen-safety-tools-chatgpt-parents-suicidal-ideation/
+WIRED_20250815_010,Wired,2025-08-15,normalization,527,Sam Altman Says ChatGPT Is on Track to Out-Talk Humanity,https://www.wired.com/story/sam-altman-says-chatgpt-is-on-track-to-out-talk-humanity/
+WIRED_20250806_011,Wired,2025-08-06,normalization,867,A Single Poisoned Document Could Leak ‘Secret’ Data Via ChatGPT,https://www.wired.com/story/poisoned-document-could-leak-secret-data-chatgpt/
+WIRED_20250801_012,Wired,2025-08-01,normalization,4218,WIRED Roundup: ChatGPT Goes Full Demon Mode,https://www.wired.com/story/uncanny-valley-podcast-chatgpt-goes-full-demon-mode/
+WIRED_20250729_013,Wired,2025-07-29,normalization,642,ChatGPT’s Study Mode Is Here. It Won’t Fix Education’s AI Problems,https://www.wired.com/story/chatgpt-study-mode/
+WIRED_20250729_014,Wired,2025-07-29,normalization,1151,The Real Demon Inside ChatGPT,https://www.wired.com/story/chatgpt-devil-worship-llm-training/
+WIRED_20250717_015,Wired,2025-07-17,normalization,913,OpenAI’s New ChatGPT Agent Tries to Do It All,https://www.wired.com/story/openai-chatgpt-agent-launch/
+WIRED_20250710_016,Wired,2025-07-10,normalization,1670,Dr. ChatGPT Will See You Now,https://www.wired.com/story/dr-chatgpt-will-see-you-now-artificial-intelligence-llms-openai-health-diagnoses/
+WIRED_20250611_017,Wired,2025-06-11,normalization,634,A Deep Learning Alternative Can Help AI Agents Gameplay the Real World,https://www.wired.com/story/a-deep-learning-alternative-can-help-ai-agents-gameplay-the-real-world/
+WIRED_20250611_018,Wired,2025-06-11,normalization,371,Astronomers Are Using Artificial Intelligence to Unlock the Secrets of Black Holes,https://www.wired.com/story/artificial-intelligence-is-unlocking-the-secrets-of-black-holes/
+WIRED_20250523_019,Wired,2025-05-23,normalization,9373,Let's Talk About ChatGPT and Cheating in the Classroom,https://www.wired.com/story/uncanny-valley-podcast-chatgpt-cheating-in-the-classroom/
+WIRED_20250519_020,Wired,2025-05-19,normalization,1834,Is She Really Mad at Me? Maybe ChatGPT Knows,https://www.wired.com/story/using-chatgpt-for-interpersonal-relationship-advice/
+WIRED_20250505_021,Wired,2025-05-05,normalization,570,Take a Tour of All the Essential Features in ChatGPT,https://www.wired.com/story/subscriber-only-ai-unlocked-seminar-tour-of-chatgpt-features/
+WIRED_20250501_022,Wired,2025-05-01,normalization,1037,Think Twice Before Creating That ChatGPT Action Figure,https://www.wired.com/story/chatgpt-image-generator-action-figure-privacy/
+WIRED_20250428_023,Wired,2025-04-28,normalization,909,OpenAI Adds Shopping to ChatGPT,https://www.wired.com/story/openai-adds-shopping-to-chatgpt/
+WIRED_20250331_024,Wired,2025-03-31,normalization,743,ChatGPT’s Projects Feature Brings Order to Your AI Chaos,https://www.wired.com/story/how-to-use-chatgpt-projects/
+WIRED_20250306_025,Wired,2025-03-06,normalization,1244,"Hands-On With GPT-4.5, OpenAI’s Most Powerful Model Yet",https://www.wired.com/story/gpt-4-5-openai-first-impressions/
+WIRED_20250227_026,Wired,2025-02-27,normalization,815,OpenAI Launches GPT-4.5 for ChatGPT—It’s Huge and Compute-Intensive,https://www.wired.com/story/openai-gpt-45/
+WIRED_20250220_027,Wired,2025-02-20,normalization,640,I’m Not Convinced Ethical Generative AI Currently Exists,https://www.wired.com/story/the-prompt-ethical-generative-ai-does-not-exist/
+WIRED_20250219_028,Wired,2025-02-19,normalization,788,"Xbox Pushes Ahead With Muse, a New Generative AI Model. Devs Say ‘Nobody Will Want This’",https://www.wired.com/story/xbox-muse-generative-ai-developers-say-nobody-will-want-this/
+WIRED_20250219_029,Wired,2025-02-19,normalization,1409,"Before Going to Tokyo, I Tried Learning Japanese With ChatGPT",https://www.wired.com/story/ai-lab-learning-japanese-with-chatgpt-tokyo/
+WIRED_20250127_030,Wired,2025-01-27,normalization,962,DeepSeek vs. ChatGPT: Hands On With DeepSeek’s R1 Chatbot,https://www.wired.com/story/deepseek-chatbot-hands-on-vs-chatgpt/
+WIRED_20250123_031,Wired,2025-01-23,normalization,621,OpenAI’s Operator Lets ChatGPT Use the Web for You,https://www.wired.com/story/openai-sets-chatgpt-loose-on-the-web/
+WIRED_20241220_032,Wired,2024-12-20,normalization,397,Generative AI Still Needs to Prove Its Usefulness,https://www.wired.com/story/generative-ai-will-need-to-prove-its-usefulness/
+WIRED_20241218_033,Wired,2024-12-18,normalization,574,Generative AI and Climate Change Are on a Collision Course,https://www.wired.com/story/true-cost-generative-ai-data-centers-energy/
+WIRED_20241206_034,Wired,2024-12-06,normalization,758,How ChatGPT’s Canvas Can Help You Use AI More Productively,https://www.wired.com/story/how-to-use-chatgpt-canvas-productivity/
+WIRED_20241205_035,Wired,2024-12-05,normalization,578,Here's What OpenAI's $200 Monthly ChatGPT Pro Subscription Includes,https://www.wired.com/story/openai-chatgpt-pro-subscription/
+WIRED_20241126_036,Wired,2024-11-26,normalization,472,We Need a New Right to Repair for Artificial Intelligence,https://www.wired.com/story/we-need-new-right-to-repair-for-artificial-intelligence/
+WIRED_20241119_037,Wired,2024-11-19,normalization,560,The US Patent and Trademark Office Banned Staff From Using Generative AI,https://www.wired.com/story/us-patent-trademark-office-internally-banned-generative-ai/
+WIRED_20241106_038,Wired,2024-11-06,normalization,589,The $50 Million Movie 'Here' De-Aged Tom Hanks With Generative AI,https://www.wired.com/story/here-movie-de-age-tom-hanks-generative-ai/
+WIRED_20241031_039,Wired,2024-10-31,normalization,1202,ChatGPT’s AI Search Tool Is Now Available From OpenAI,https://www.wired.com/story/chatgpt-ai-search-update-openai/
+WIRED_20241023_040,Wired,2024-10-23,normalization,586,Using Artificial Intelligence Is Easier Than You Think,https://www.wired.com/story/artificial-intelligence-tools-ai-unlocked-newsletter-season-two/
+WIRED_20241003_041,Wired,2024-10-03,normalization,978,OpenAI’s ChatGPT Breaks Out of Its Box—and Onto a Canvas,https://www.wired.com/story/chatgpt-canvas-openai/
+WIRED_20241002_042,Wired,2024-10-02,normalization,683,Hacking Generative AI for Fun and Profit,https://www.wired.com/story/sundai-club-generative-ai-hackathon-group/
+WIRED_20240924_043,Wired,2024-09-24,normalization,1242,Generative AI Hype Feels Inescapable. Tackle It Head On With Education,https://www.wired.com/story/artificial-intelligence-hype-ai-snake-oil/
+WIRED_20240921_044,Wired,2024-09-21,normalization,479,Some Mad Genius Put ChatGPT on a TI-84 Graphing Calculator,https://www.wired.com/story/chatgpt-on-a-ti-84-graphing-calculator-cheating-device/
+WIRED_20240918_045,Wired,2024-09-18,normalization,704,An Avalanche of Generative AI Videos Is Coming to YouTube Shorts,https://www.wired.com/story/generative-ai-tools-youtube-shorts-veo/
+WIRED_20240918_046,Wired,2024-09-18,normalization,807,Most US Teens Use Generative AI. Most of Their Parents Don’t Know,https://www.wired.com/story/teens-generative-ai-use-schools-parents/
+WIRED_20240914_047,Wired,2024-09-14,normalization,859,A Creative Trick Makes ChatGPT Spit Out Bomb-Making Instructions,https://www.wired.com/story/chatgpt-jailbreak-homemade-bomb-instructions/
+WIRED_20240822_048,Wired,2024-08-22,normalization,868,A Popular iOS Illustration App Is Saying No to Generative AI,https://www.wired.com/story/procreate-app-no-generative-ai/
+WIRED_20240821_049,Wired,2024-08-21,normalization,427,"The US Government Wants You—Yes, You—to Hunt Down Generative AI Flaws",https://www.wired.com/story/nist-humane-intelligence-generative-ai-red-team-contest/
+WIRED_20240813_050,Wired,2024-08-13,normalization,1155,"ChatGPT Advanced Voice Mode First Impressions: Fun, and Just a Bit Creepy",https://www.wired.com/story/chatgpt-advanced-voice-mode-first-impressions/
+WIRED_20240808_051,Wired,2024-08-08,normalization,810,Generative AI Has a 'Shoplifting' Problem. This Startup CEO Has a Plan to Fix It,https://www.wired.com/story/bill-gross-prorata-generative-ai-business/
+WIRED_20240731_052,Wired,2024-07-31,normalization,1365,Can GPT-4o Be Trusted With Your Private Data?,https://www.wired.com/story/can-chatgpt-4o-be-trusted-with-your-private-data/
+WIRED_20240707_053,Wired,2024-07-07,normalization,796,The Words That Give Away Generative AI Text,https://www.wired.com/story/generative-ai-common-words-study/
+WIRED_20240606_054,Wired,2024-06-06,normalization,818,OpenAI Offers a Peek Inside the Guts of ChatGPT,https://www.wired.com/story/openai-offers-a-peek-inside-the-guts-of-chatgpt/
+WIRED_20240530_055,Wired,2024-05-30,normalization,1216,2024 Is the Year of the Generative AI Election,https://www.wired.com/story/2024-is-the-year-of-generative-ai-elections/
+WIRED_20240520_056,Wired,2024-05-20,normalization,569,Scarlett Johansson Says OpenAI Ripped Off Her Voice for ChatGPT,https://www.wired.com/story/scarlett-johansson-says-openai-ripped-off-her-voice-for-chatgpt/
+WIRED_20240514_057,Wired,2024-05-14,normalization,888,Astra Is Google's ‘Multimodal’ Answer to the New ChatGPT,https://www.wired.com/story/google-io-astra-multimodal-answer-chatgpt/
+WIRED_20240514_058,Wired,2024-05-14,normalization,940,Generative AI Is Totally Shameless. I Want to Be It,https://www.wired.com/story/generative-ai-totally-shameless/
+WIRED_20240513_059,Wired,2024-05-13,normalization,694,"With OpenAI’s Release of GPT-4o, Is ChatGPT Plus Still Worth It?",https://www.wired.com/story/with-gpt-4o-is-chatgpt-plus-still-worth-it/
+WIRED_20240513_060,Wired,2024-05-13,normalization,720,"OpenAI's GPT-4o Model Gives ChatGPT a Snappy, Flirty Upgrade",https://www.wired.com/story/openai-gpt-4o-model-gives-chatgpt-a-snappy-flirty-upgrade/
+WIRED_20240513_061,Wired,2024-05-13,normalization,1641,Generative AI Doesn’t Make Hardware Less Hard,https://www.wired.com/story/generative-ai-doesnt-make-hardware-less-hard/
+WIRED_20240511_062,Wired,2024-05-11,normalization,912,Microsoft Deploys Generative AI for US Spies,https://www.wired.com/story/microsoft-gpt-4-us-spies-security-roundup/
+WIRED_20240502_063,Wired,2024-05-02,normalization,1712,The Unsexy Future of Generative AI Is Enterprise Apps,https://www.wired.com/story/unsexy-future-generative-ai-enterprise-apps/
+WIRED_20240430_064,Wired,2024-04-30,normalization,761,AI Detectors for ChatGPT: Everything You Need to Know,https://www.wired.com/story/ai-detector-chatgpt/
+WIRED_20240429_065,Wired,2024-04-29,normalization,946,How to Use ChatGPT’s Memory Feature,https://www.wired.com/story/how-to-use-chatgpt-memory-feature/
+WIRED_20240425_066,Wired,2024-04-25,normalization,677,Google Thinks It Can Cash In on Generative AI. Microsoft Already Has,https://www.wired.com/story/microsoft-google-earnings-generative-ai/
+WIRED_20240419_067,Wired,2024-04-19,normalization,829,How to Stop ChatGPT’s Voice Feature From Interrupting You,https://www.wired.com/story/how-to-stop-chatgpt-talking-over-you/
+WIRED_20240402_068,Wired,2024-04-02,normalization,1455,Here's How Generative AI Depicts Queer People,https://www.wired.com/story/artificial-intelligence-lgbtq-representation-openai-sora/
+WIRED_20240329_069,Wired,2024-03-29,normalization,1726,Here’s Proof the AI Boom Is Real: More People Are Tapping ChatGPT at Work,https://www.wired.com/story/plaintext-proof-the-ai-boom-is-people-tapping-chatgpt-at-work/
+WIRED_20240324_070,Wired,2024-03-24,normalization,1106,Large Language Models’ Emergent Abilities Are a Mirage,https://www.wired.com/story/how-quickly-do-large-language-models-learn-unexpected-skills/
+WIRED_20240303_071,Wired,2024-03-03,normalization,1720,What Is OpenAI’s ChatGPT Plus? Here’s What You Should Know,https://www.wired.com/story/what-is-chatgpt-plus-gpt4-openai/
+WIRED_20240222_072,Wired,2024-02-22,normalization,1764,17 Tips to Take Your ChatGPT Prompts to the Next Level,https://www.wired.com/story/17-tips-better-chatgpt-prompts/
+WIRED_20240215_073,Wired,2024-02-15,normalization,1756,ChatGPT vs. Gemini: Which AI Chatbot Subscription Is Right for You?,https://www.wired.com/story/chatgpt-vs-gemini-ai-chatbot-comparison/
+WIRED_20240213_074,Wired,2024-02-13,normalization,1065,OpenAI Gives ChatGPT a Memory,https://www.wired.com/story/chatgpt-memory-openai/
+WIRED_20240207_075,Wired,2024-02-07,normalization,1204,Amazon’s Cloud Boss Likens Generative AI Hype to the Dotcom Bubble,https://www.wired.com/story/amazons-cloud-boss-selipsky-generative-ai-hype/
+WIRED_20240118_076,Wired,2024-01-18,normalization,790,ChatGPT's Hunger for Energy Could Trigger a GPU Revolution,https://www.wired.com/story/fast-forward-chatgpt-hunger-energy-gpu-revolution/
+WIRED_20240110_077,Wired,2024-01-10,normalization,1128,OpenAI’s New App Store Could Turn ChatGPT Into an Everything App,https://www.wired.com/story/openais-app-store-chatgpt-everything-app/
+WIRED_20231228_078,Wired,2023-12-28,peak_hype,1097,Generative AI Learned Nothing From Web 2.0,https://www.wired.com/story/generative-ai-web-2-mistakes/
+WIRED_20231226_079,Wired,2023-12-26,peak_hype,1288,How to Use OpenAI’s ChatGPT to Create Your Own Custom GPT,https://www.wired.com/story/how-to-use-chatgpt-create-custom-gpt-openai/
+WIRED_20231207_080,Wired,2023-12-07,peak_hype,601,Google’s Gemini Is the Real Start of the Generative AI Boom,https://www.wired.com/story/google-gemini-generative-ai-boom/
+WIRED_20231207_081,Wired,2023-12-07,peak_hype,662,The Generative AI Copyright Fight Is Just Getting Started,https://www.wired.com/story/livewired-generative-ai-copyright/
+WIRED_20231206_082,Wired,2023-12-06,peak_hype,1388,"Google Just Launched Gemini, Its Long-Awaited Answer to ChatGPT",https://www.wired.com/story/google-gemini-ai-model-chatgpt/
+WIRED_20231205_083,Wired,2023-12-05,peak_hype,756,A New Trick Uses AI to Jailbreak AI Models—Including GPT-4,https://www.wired.com/story/automated-ai-attack-gpt-4/
+WIRED_20231202_084,Wired,2023-12-02,peak_hype,1125,ChatGPT Spit Out Sensitive Data When Told to Repeat ‘Poem’ Forever,https://www.wired.com/story/chatgpt-poem-forever-security-roundup/
+WIRED_20231201_085,Wired,2023-12-01,peak_hype,1951,The Year of ChatGPT and Living Generatively,https://www.wired.com/story/plaintext-chatgpt-year-of-living-generatively/
+WIRED_20231109_086,Wired,2023-11-09,peak_hype,705,Here’s How Violent Extremists Are Exploiting Generative AI Tools,https://www.wired.com/story/generative-ai-terrorism-content/
+WIRED_20231107_087,Wired,2023-11-07,peak_hype,602,"5 Key Updates in GPT-4 Turbo, OpenAI’s Newest Model",https://www.wired.com/story/5-updates-gpt-4-turbo-openai-chatgpt-sam-altman/
+WIRED_20231106_088,Wired,2023-11-06,peak_hype,802,OpenAI Wants Everyone to Build Their Own Version of ChatGPT,https://www.wired.com/story/openai-wants-everyone-to-build-their-own-version-of-chatgpt/
+WIRED_20231105_089,Wired,2023-11-05,peak_hype,965,"Here’s Everything You Can Do With Copilot, the Generative AI Assistant on Windows 11",https://www.wired.com/story/microsoft-windows-11-copilot-generative-ai-assistant-tips/
+WIRED_20231030_090,Wired,2023-10-30,peak_hype,854,Generative AI Is Playing a Surprising Role in Israel-Hamas Disinformation,https://www.wired.com/story/israel-hamas-war-generative-artificial-intelligence-disinformation/
+WIRED_20231030_091,Wired,2023-10-30,peak_hype,848,Joe Biden’s Sweeping New Executive Order Aims to Drag the US Government Into the Age of ChatGPT,https://www.wired.com/story/joe-bidens-executive-order-ai-us-government-chatgpt/
+WIRED_20231028_092,Wired,2023-10-28,peak_hype,855,How to Create Images With ChatGPT’s New Dall-E 3 Integration,https://www.wired.com/story/how-to-use-chatgpt-dalle-3-create-images/
+WIRED_20231025_093,Wired,2023-10-25,peak_hype,716,How to Use ChatGPT’s ‘Browse With Bing’ Tool—Plus 6 Starter Prompts,https://www.wired.com/story/chatgpt-browse-with-bing-internet-connected-openai/
+WIRED_20231016_094,Wired,2023-10-16,peak_hype,1015,A 'Green' Search Engine Sees Danger—and Opportunity—in the Generative AI Revolution,https://www.wired.com/story/search-engine-ecosia-generative-ai-revolution/
+WIRED_20231005_095,Wired,2023-10-05,peak_hype,929,Generative AI Has Ushered In the Next Phase of Digital Spirituality,https://www.wired.com/story/artificial-intelligence-spirituality-tarot/
+WIRED_20231005_096,Wired,2023-10-05,peak_hype,1619,Generative AI Is Coming for Sales Execs’ Jobs—and They’re Celebrating,https://www.wired.com/story/generative-ai-chatgpt-is-coming-for-sales-jobs/
+WIRED_20231004_097,Wired,2023-10-04,peak_hype,1455,Google Assistant Finally Gets a Generative AI Glow-Up,https://www.wired.com/story/google-assistant-multi-modal-upgrade-bard-generative-ai/
+WIRED_20230930_098,Wired,2023-09-30,peak_hype,927,How to Use ChatGPT’s New Image Features,https://www.wired.com/story/chatgpt-plus-image-feature-openai/
+WIRED_20230927_099,Wired,2023-09-27,peak_hype,771,The Meta AI Chatbot Is Mark Zuckerberg's Answer to ChatGPT,https://www.wired.com/story/meta-ai-chatbot-is-mark-zuckerbergs-answer-to-chatgpt/
+WIRED_20230925_100,Wired,2023-09-25,peak_hype,1210,Getty Images Plunges Into the Generative AI Pool,https://www.wired.com/story/getty-images-generative-ai-photo-tool/
+WIRED_20230925_101,Wired,2023-09-25,peak_hype,1408,The ChatGPT App Can Now Talk to You—and Look Into Your Life,https://www.wired.com/story/chatgpt-can-now-talk-to-you-and-look-into-your-life/
+WIRED_20230924_102,Wired,2023-09-24,peak_hype,785,How ChatGPT Can Help You Do More With PDFs,https://www.wired.com/story/chatgpt-pdf-plugins/
+WIRED_20230921_103,Wired,2023-09-21,peak_hype,625,"Enough Talk, ChatGPT—My New Chatbot Friend Can Get Things Done",https://www.wired.com/story/fast-forward-chatgpt-my-new-chatbot-friend-get-things-done/
+WIRED_20230920_104,Wired,2023-09-20,peak_hype,804,Amazon Upgrades Alexa for the ChatGPT Era,https://www.wired.com/story/amazon-upgrades-alexa-for-the-chatgpt-era/
+WIRED_20230919_105,Wired,2023-09-19,peak_hype,1371,Get Ready for ChatGPT-Style AI Chatbots That Do Your Boring Chores,https://www.wired.com/story/ai-chatbots-chatgpt-boring-chores/
+WIRED_20230917_106,Wired,2023-09-17,peak_hype,783,ChatGPT Isn't Coming for Your Coding Job,https://www.wired.com/story/chatgpt-coding-software-crisis/
+WIRED_20230915_107,Wired,2023-09-15,peak_hype,1602,Teachers Are Going All In on Generative AI,https://www.wired.com/story/teachers-are-going-all-in-on-generative-ai/
+WIRED_20230913_108,Wired,2023-09-13,peak_hype,715,"The iPhone 15 Opts for Intuitive AI, Not Generative AI",https://www.wired.com/story/apple-iphone-15-opts-for-intuitive-ai-not-generative-ai/
+WIRED_20230913_109,Wired,2023-09-13,peak_hype,1836,The US Congress Has Trust Issues. Generative AI Is Making It Worse,https://www.wired.com/story/congress-generative-ai-big-tech-briefing/
+WIRED_20230909_110,Wired,2023-09-09,peak_hype,872,Senators Want ChatGPT-Level AI to Require a Government License,https://www.wired.com/story/senators-want-chatgpt-ai-to-require-government-license/
+WIRED_20230907_111,Wired,2023-09-07,peak_hype,566,The Generative AI Boom Could Fuel a New International Arms Race,https://www.wired.com/story/fast-forward-generative-ai-could-fuel-a-new-international-arms-race/
+WIRED_20230906_112,Wired,2023-09-06,peak_hype,950,Generative AI’s Biggest Security Flaw Is Not Easy to Fix,https://www.wired.com/story/generative-ai-prompt-injection-hacking/
+WIRED_20230829_113,Wired,2023-08-29,peak_hype,1205,Nervous About ChatGPT? Try ChatGPT With a Hammer,https://www.wired.com/story/does-chatgpt-make-you-nervous-try-chatgpt-with-a-hammer/
+WIRED_20230823_114,Wired,2023-08-23,peak_hype,1891,Kids Are Going Back to School. So Is ChatGPT,https://www.wired.com/story/chatgpt-schools-plagiarism-lesson-plans/
+WIRED_20230821_115,Wired,2023-08-21,peak_hype,964,Using Generative AI to Resurrect the Dead Will Create a Burden for the Living,https://www.wired.com/story/using-generative-ai-to-resurrect-the-dead-will-create-a-burden-for-the-living/
+WIRED_20230818_116,Wired,2023-08-18,peak_hype,713,How an Iowa School District Used ChatGPT to Ban Books,https://www.wired.com/story/chatgpt-ban-books-iowa-schools-sf-496/
+WIRED_20230815_117,Wired,2023-08-15,peak_hype,341,The Monstrous Crochet Creations of ChatGPT,https://www.wired.com/story/chatgpt-crochet/
+WIRED_20230810_118,Wired,2023-08-10,peak_hype,774,Generative AI Is Making Companies Even More Thirsty for Your Data,https://www.wired.com/story/fast-forward-generative-ai-companies-thirsty-for-your-data/
+WIRED_20230807_119,Wired,2023-08-07,peak_hype,1104,Criminals Have Created Their Own ChatGPT Clones,https://www.wired.com/story/chatgpt-scams-fraudgpt-wormgpt-crime/
+WIRED_20230728_120,Wired,2023-07-28,peak_hype,2011,Hands On With Google Search’s Answer to ChatGPT,https://www.wired.com/story/plaintext-hands-on-with-google-searchs-answer-to-chatgpt/
+WIRED_20230725_121,Wired,2023-07-25,peak_hype,1258,ChatGPT Has a Plug-In Problem,https://www.wired.com/story/chatgpt-plugins-security-privacy-risk/
+WIRED_20230725_122,Wired,2023-07-25,peak_hype,1156,The Generative AI Battle Has a Fundamental Flaw,https://www.wired.com/story/artificial-intelligence-copyright-law/
+WIRED_20230723_123,Wired,2023-07-23,peak_hype,914,"5 Ways ChatGPT Can Improve, Not Replace, Your Writing
+
+",https://www.wired.com/story/chatgpt-writing-tips/
+WIRED_20230720_124,Wired,2023-07-20,peak_hype,1319,Why Generative AI Won’t Disrupt Books,https://www.wired.com/story/why-generative-ai-wont-disrupt-books/
+WIRED_20230719_125,Wired,2023-07-19,peak_hype,1077,"To Save Itself, Hollywood Must Build Its Own ChatGPT",https://www.wired.com/story/hollywood-wga-strike-artificial-intelligence/
+WIRED_20230712_126,Wired,2023-07-12,peak_hype,691,Elon Musk's xAI Might Be Hallucinating Its Chances Against ChatGPT,https://www.wired.com/story/fast-forward-elon-musks-xai-chatgpt-hallucinating/
+WIRED_20230707_127,Wired,2023-07-07,peak_hype,1294,ChatGPT Is Reshaping Crowd Work,https://www.wired.com/story/chatgpt-is-reshaping-crowd-work/
+WIRED_20230705_128,Wired,2023-07-05,peak_hype,864,5 Uses for ChatGPT that Aren’t Fan Fiction or Cheating at School,https://www.wired.com/story/5-surprising-uses-chatgpt/
+WIRED_20230627_129,Wired,2023-06-27,peak_hype,1102,ChatGPT’s Storytelling Chops Are No Match for Dungeons & Dragons,https://www.wired.com/story/chatgpt-learn-from-dungeons-and-dragons/
+WIRED_20230626_130,Wired,2023-06-26,peak_hype,1093,Google DeepMind CEO Demis Hassabis Says Its Next Algorithm Will Eclipse ChatGPT,https://www.wired.com/story/google-deepmind-demis-hassabis-chatgpt/
+WIRED_20230621_131,Wired,2023-06-21,peak_hype,1203,"China’s ChatGPT Opportunists—and Grifters—Are Hard at Work
+
+",https://www.wired.com/story/china-chatgpt-opportunists-grifters-hard-at-work/
+WIRED_20230614_132,Wired,2023-06-14,peak_hype,825,ChatGPT Is Unoriginal—and Exactly What Humans Need,https://www.wired.com/story/chatgpt-education-originality/
+WIRED_20230611_133,Wired,2023-06-11,peak_hype,2134,Hyperdimensional Computing Reimagines Artificial Intelligence,https://www.wired.com/story/hyperdimensional-computing-reimagines-artificial-intelligence/
+WIRED_20230608_134,Wired,2023-06-08,peak_hype,850,"All the Ways ChatGPT Can Help You Land a Job
+
+",https://www.wired.com/story/chatgpt-google-bard-bing-ai-help-find-job/
+WIRED_20230606_135,Wired,2023-06-06,peak_hype,633,Don't Want Students to Rely on ChatGPT? Have Them Use It,https://www.wired.com/story/dont-want-students-to-rely-on-chatgpt-have-them-use-it/
+WIRED_20230606_136,Wired,2023-06-06,peak_hype,757,Apple Ghosts the Generative AI Revolution,https://www.wired.com/story/apple-ghosts-the-generative-ai-revolution/
+WIRED_20230605_137,Wired,2023-06-05,peak_hype,1935,Chegg Embraced AI. ChatGPT Ate Its Lunch Anyway,https://www.wired.com/story/chegg-embraced-ai-chatgpt-ate-its-lunch-anyway/
+WIRED_20230602_138,Wired,2023-06-02,peak_hype,934,Why Hollywood Really Fears Generative AI,https://www.wired.com/story/hollywood-actors-artificial-intelligence-performance/
+WIRED_20230601_139,Wired,2023-06-01,peak_hype,579,They Plugged GPT-4 Into Minecraft—and Unearthed New Potential for AI,https://www.wired.com/story/fast-forward-gpt-4-minecraft-chatgpt/
+WIRED_20230531_140,Wired,2023-05-31,peak_hype,1776,ChatGPT Is Cutting Non-English Languages Out of the AI Revolution,https://www.wired.com/story/chatgpt-non-english-languages-ai-revolution/
+WIRED_20230530_141,Wired,2023-05-30,peak_hype,1374,"For Some Autistic People, ChatGPT Is a Lifeline",https://www.wired.com/story/for-some-autistic-people-chatgpt-is-a-lifeline/
+WIRED_20230526_142,Wired,2023-05-26,peak_hype,2027,Where Memory Ends and Generative AI Begins,https://www.wired.com/story/where-memory-ends-and-generative-ai-begins/
+WIRED_20230525_143,Wired,2023-05-25,peak_hype,1362,The Security Hole at the Heart of ChatGPT and Bing,https://www.wired.com/story/chatgpt-prompt-injection-attack-security/
+WIRED_20230524_144,Wired,2023-05-24,peak_hype,850,Generative AI Systems Aren't Just Open or Closed Source,https://www.wired.com/story/generative-ai-systems-arent-just-open-or-closed-source/
+WIRED_20230524_145,Wired,2023-05-24,peak_hype,1280,Generative AI Podcasts Are Here. Prepare to Be Bored,https://www.wired.com/story/generative-ai-podcasts-boring/
+WIRED_20230521_146,Wired,2023-05-21,peak_hype,1008,"Supercharge Your ChatGPT Prompts With Auto-GPT
+
+",https://www.wired.com/story/chatgpt-prompts-auto-gpt/
+WIRED_20230519_147,Wired,2023-05-19,peak_hype,607,Boston Isn’t Afraid of Generative AI,https://www.wired.com/story/boston-generative-ai-policy/
+WIRED_20230519_148,Wired,2023-05-19,peak_hype,959,I Finally Bought a ChatGPT Plus Subscription—and It’s Worth It,https://www.wired.com/story/chatgpt-plus-web-browsing-openai/
+WIRED_20230518_149,Wired,2023-05-18,peak_hype,776,ChatGPT Now Has an iPhone App,https://www.wired.com/story/chatgpt-iphone-app/
+WIRED_20230517_150,Wired,2023-05-17,peak_hype,1030,"Spooked by ChatGPT, US Lawmakers Want to Create an AI Regulator",https://www.wired.com/story/spooked-by-chatgpt-us-lawmakers-want-to-create-an-ai-regulator/
+WIRED_20230517_151,Wired,2023-05-17,peak_hype,653,ChatGPT Scams Are Infiltrating Apple's App Store and Google Play,https://www.wired.com/story/chatgpt-scams-apple-app-store-google-play/
+WIRED_20230511_152,Wired,2023-05-11,peak_hype,641,The Boring Future of Generative AI,https://www.wired.com/story/the-boring-future-of-generative-ai/
+WIRED_20230510_153,Wired,2023-05-10,peak_hype,857,Google I/O 2023: Google Adds Generative AI to Search,https://www.wired.com/story/google-io-just-added-generative-ai-to-search/
+WIRED_20230509_154,Wired,2023-05-09,peak_hype,1115,"How To Delete Your Data From ChatGPT
+
+",https://www.wired.com/story/how-to-delete-your-data-from-chatgpt/
+WIRED_20230504_155,Wired,2023-05-04,peak_hype,763,These ChatGPT Rivals Are Designed to Play With Your Emotions,https://www.wired.com/story/fast-forward-chatgpt-rivals-emotions/
+WIRED_20230430_156,Wired,2023-04-30,peak_hype,967,"How ChatGPT and Other LLMs Work—and Where They Could Go Next
+
+",https://www.wired.com/story/how-chatgpt-works-large-language-model/
+WIRED_20230427_157,Wired,2023-04-27,peak_hype,535,NSA Cybersecurity Director Says ‘Buckle Up’ for Generative AI,https://www.wired.com/story/nsa-rob-joyce-chatgpt-security/
+WIRED_20230427_158,Wired,2023-04-27,peak_hype,767,Meet ChatGPT’s Right-Wing Alter Ego,https://www.wired.com/story/fast-forward-meet-chatgpts-right-wing-alter-ego/
+WIRED_20230427_159,Wired,2023-04-27,peak_hype,824,6 Tips for Using ChatGPT to Brainstorm Better,https://www.wired.com/story/how-to-use-chatgpt-brainstorm-ai/
+WIRED_20230425_160,Wired,2023-04-25,peak_hype,1762,The Andy Warhol Copyright Case That Could Transform Generative AI,https://www.wired.com/story/andy-warhol-fair-use-prince-generative-ai/
+WIRED_20230424_161,Wired,2023-04-24,peak_hype,1157,ChatGPT Can Help Doctors—and Hurt Patients,https://www.wired.com/story/chatgpt-can-help-doctors-and-hurt-patients/
+WIRED_20230421_162,Wired,2023-04-21,peak_hype,1287,Who Will You Be After ChatGPT Takes Your Job?,https://www.wired.com/story/status-work-generative-artificial-intelligence/
+WIRED_20230419_163,Wired,2023-04-19,peak_hype,933,How ChatGPT—and Bots Like It—Can Spread Malware,https://www.wired.com/story/chatgpt-ai-bots-spread-malware/
+WIRED_20230418_164,Wired,2023-04-18,peak_hype,993,9 Resources to Make the Most of Generative AI,https://www.wired.com/story/9-resources-learn-generative-ai/
+WIRED_20230418_165,Wired,2023-04-18,peak_hype,2088,Some Glimpse AGI in ChatGPT. Others Call It a Mirage,https://www.wired.com/story/chatgpt-agi-intelligence/
+WIRED_20230413_166,Wired,2023-04-13,peak_hype,1424,The Hacking of ChatGPT Is Just Getting Started,https://www.wired.com/story/chatgpt-jailbreak-generative-ai-hacking/
+WIRED_20230413_167,Wired,2023-04-13,peak_hype,766,Amazon Is Joining the Generative AI Race,https://www.wired.com/story/amazon-is-joining-the-generative-ai-race/
+WIRED_20230411_168,Wired,2023-04-11,peak_hype,1437,Your ChatGPT Relationship Status Shouldn’t Be Complicated,https://www.wired.com/story/chatgpt-social-roles-psychology/
+WIRED_20230406_169,Wired,2023-04-06,peak_hype,609,The ‘Manhattan Project’ Theory of Generative AI,https://www.wired.com/story/how-to-make-sense-of-the-generative-ai-explosion/
+WIRED_20230404_170,Wired,2023-04-04,peak_hype,1257,ChatGPT Has a Big Privacy Problem,https://www.wired.com/story/italy-ban-chatgpt-privacy-gdpr/
+WIRED_20230404_171,Wired,2023-04-04,peak_hype,975,Brace Yourself for a Tidal Wave of ChatGPT Email Scams,https://www.wired.com/story/large-language-model-phishing-scams/
+WIRED_20230404_172,Wired,2023-04-04,peak_hype,1054,The Magic and Minstrelsy of Generative AI,https://www.wired.com/story/magic-and-minstrelsy-of-generative-ai/
+WIRED_20230329_173,Wired,2023-03-29,peak_hype,1269,"In Sudden Alarm, Tech Doyens Call for a Pause on ChatGPT",https://www.wired.com/story/chatgpt-pause-ai-experiments-open-letter/
+WIRED_20230329_174,Wired,2023-03-29,peak_hype,884,Red Teaming GPT-4 Was Valuable. Violet Teaming Will Make It Better,https://www.wired.com/story/red-teaming-gpt-4-was-valuable-violet-teaming-will-make-it-better/
+WIRED_20230328_175,Wired,2023-03-28,peak_hype,677,Microsoft's ‘Security Copilot’ Sics ChatGPT on Security Breaches,https://www.wired.com/story/microsoft-security-copilot-chatgpt-ai-breaches/
+WIRED_20230328_176,Wired,2023-03-28,peak_hype,1046,"Now That ChatGPT Is Plugged In, Things Could Get Weird",https://www.wired.com/story/chatgpt-plugins-openai/
+WIRED_20230327_177,Wired,2023-03-27,peak_hype,1714,ChatGPT Opened a New Era in Search. Microsoft Could Ruin It,https://www.wired.com/story/chatgpt-opened-a-new-era-in-search-microsoft-could-ruin-it/
+WIRED_20230321_178,Wired,2023-03-21,peak_hype,1281,China’s ChatGPT Rival Needs to Watch Its Words,https://www.wired.com/story/chinas-answer-to-chatgpt-flubs-its-first-lines/
+WIRED_20230321_179,Wired,2023-03-21,peak_hype,866,Google Rolls Out Its Bard Chatbot to Battle ChatGPT,https://www.wired.com/story/google-bard-chatbot-rolls-out-to-battle-chatgpt/
+WIRED_20230312_180,Wired,2023-03-12,peak_hype,930,Make ChatGPT Work for You With These Browser Extensions,https://www.wired.com/story/chatgpt-browser-extensions/
+WIRED_20230310_181,Wired,2023-03-10,peak_hype,964,Get Ready to Meet the ChatGPT Clones,https://www.wired.com/story/get-ready-to-meet-the-chatgpt-clones/
+WIRED_20230309_182,Wired,2023-03-09,peak_hype,612,"Yes, ChatGPT Is Coming for Your Office Job",https://www.wired.com/story/yes-chatgpt-is-coming-for-your-office-job/
+WIRED_20230307_183,Wired,2023-03-07,peak_hype,1622,China's ChatGPT Black Market Is Thriving,https://www.wired.com/story/chinas-chatgpt-black-market-baidu/
+WIRED_20230306_184,Wired,2023-03-06,peak_hype,629,ChatGPT's API Is Here. Let the AI Gold Rush Begin,https://www.wired.com/story/chatgpt-api-ai-gold-rush/
+WIRED_20230304_185,Wired,2023-03-04,peak_hype,666,Apple Reins in ChatGPT-Powered Apps,https://www.wired.com/story/apple-bluemail-chatgpt-app-store/
+WIRED_20230228_186,Wired,2023-02-28,peak_hype,2409,"ChatGPT, Strollers, and the Anxiety of Automation",https://www.wired.com/story/large-language-models-automation-strollers-care/
+WIRED_20230221_187,Wired,2023-02-21,peak_hype,1142,Generative AI Is Coming For the Lawyers,https://www.wired.com/story/chatgpt-generative-ai-is-coming-for-the-lawyers/
+WIRED_20230221_188,Wired,2023-02-21,peak_hype,1164,The ChatGPT Reincarnation of the Marquis de Sade Is Coming,https://www.wired.com/story/generative-ai-marquis-de-sade-chatgpt/
+WIRED_20230217_189,Wired,2023-02-17,peak_hype,802,Roblox Is Bringing Generative AI to Its Gaming Universe,https://www.wired.com/story/roblox-generative-ai-gaming-universe/
+WIRED_20230216_190,Wired,2023-02-16,peak_hype,1328,It’s Always Sunny Inside a Generative AI Conference,https://www.wired.com/story/jasper-generative-ai-conference-2023/
+WIRED_20230210_191,Wired,2023-02-10,peak_hype,861,The Generative AI Race Has a Dirty Secret,https://www.wired.com/story/the-generative-ai-search-race-has-a-dirty-secret/
+WIRED_20230208_192,Wired,2023-02-08,peak_hype,2452,What Defines Artificial Intelligence? The Complete WIRED Guide,https://www.wired.com/story/guide-artificial-intelligence/
+WIRED_20230207_193,Wired,2023-02-07,peak_hype,1168,ChatGPT Has Been Sucked Into India's Culture Wars,https://www.wired.com/story/chatgpt-has-been-sucked-into-indias-culture-wars/
+WIRED_20230207_194,Wired,2023-02-07,peak_hype,766,Microsoft Taps ChatGPT to Boost Bing—and Beat Google,https://www.wired.com/story/microsoft-taps-chatgpt-to-boost-bing-and-beat-google/
+WIRED_20230206_195,Wired,2023-02-06,peak_hype,731,"Meet Bard, Google's Answer to ChatGPT",https://www.wired.com/story/meet-bard-googles-answer-to-chatgpt/
+WIRED_20230206_196,Wired,2023-02-06,peak_hype,1231,The Race to Build a ChatGPT-Powered Search Engine,https://www.wired.com/story/the-race-to-build-a-chatgpt-powered-search-engine/
+WIRED_20230130_197,Wired,2023-01-30,peak_hype,1051,ChatGPT Is Making Universities Rethink Plagiarism,https://www.wired.com/story/chatgpt-college-university-plagiarism/
+WIRED_20230126_198,Wired,2023-01-26,peak_hype,1495,ChatGPT Isn’t the Only Way to Use AI in Education,https://www.wired.com/story/chatgpt-artificial-intelligence-education-networks/
+WIRED_20230126_199,Wired,2023-01-26,peak_hype,1309,ChatGPT Is Coming for Classrooms. Don't Panic,https://www.wired.com/story/chatgpt-is-coming-for-classrooms-dont-panic/
+WIRED_20230125_200,Wired,2023-01-25,peak_hype,1110,Generative AI Won’t Revolutionize Game Development Just Yet,https://www.wired.com/story/generative-ai-video-game-development/
+WIRED_20221008_001,Wired,2022-10-08,pre_chatgpt,1372,What Makes a Champagne Vintage Great? Ask a Deep Learning Model,https://www.wired.com/story/what-makes-a-champagne-vintage-great-ask-a-deep-learning-model/
+WIRED_20220810_002,Wired,2022-08-10,pre_chatgpt,1064,Sloppy Use of Machine Learning Is Causing a ‘Reproducibility Crisis’ in Science,https://www.wired.com/story/machine-learning-reproducibility-crisis/
+WIRED_20220617_003,Wired,2022-06-17,pre_chatgpt,1808,The Soul of a New Machine Learning System,https://www.wired.com/story/plaintext-lamda-soul-machine-learning-system/
+WIRED_20210901_004,Wired,2021-09-01,pre_chatgpt,5265,Artificial Intelligence and the ‘Gods Behind the Masks’,https://www.wired.com/story/artificial-intelligence-gods-behind-masks/
+WIRED_20210603_005,Wired,2021-06-03,pre_chatgpt,1024,Don't End Up on This Artificial Intelligence Hall of Shame,https://www.wired.com/story/artificial-intelligence-hall-shame/

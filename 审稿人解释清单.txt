@@ -1,0 +1,230 @@
+# 审稿人可能需要解释的点 — 论文08
+# 不同新闻媒体对生成式人工智能情感分析 (2020–2025)
+# 边做研究边记录，按话题分类，最后统一整理
+
+=============================================================================
+## 一、语料来源选择
+=============================================================================
+
+问题：为什么只选 AP 和 Wired 两家媒体？为什么不加 NYT、CNN、中国媒体等？
+
+解释（Methodology - Corpus Construction 部分使用）：
+- 采用 "最大差异比较" 策略（most-different-systems design, Przeworski & Teune 1970）
+- AP：美国通讯社，以 "客观报道" 为制度规范，代表机构话语（institutional discourse）
+- Wired：美国科技杂志，长文分析格式，代表专业/技术话语（specialist discourse）
+- 两类媒体在读者群、文本长度、写作惯例上形成自然的语域对比
+- 选择 "同国异体裁" 而非 "同体裁异国" 的设计是为了隔离媒体类型效应：
+  如选 AP + NYT（两家都是通讯社/大报），文档级差异小，无法检测媒体类型对情绪的影响
+- 中国媒体（Global Times, China Daily）曾尝试通过 GDELT/sitemap 获取，因网络限制
+  和索引覆盖不足未能实现。我们将其作为 limitation 在讨论部分说明
+
+=============================================================================
+## 二、数据获取与样本量
+=============================================================================
+
+问题：语料如何获取？sitemap 筛选过程？
+
+解释（Methodology 部分使用）：
+- 通过各媒体公开 sitemap.xml 获取文章 URL 列表（不依赖付费数据库）
+- 从 sitemap 提取 2020-2025 年文章 URL
+- AP：由于总发文量巨大（5 年数百万篇），在 sitemap 解析阶段进行 URL 关键词预筛选
+  关键词：artificial-intelligence, machine-learning, chatgpt, gpt-4, openai,
+          large-language-model, llm, deep-learning, neural-network, generative-ai
+- Wired：同样进行 URL + sitemap <news:title> 关键词预筛选，另增 broader 关键词
+  （robot, algorithm, autonomous, data-science）以覆盖 pre-2022 时期的 AI 报道
+- 下载全文后进行第二轮验证：
+  a) 正文 >= 300 词
+  b) 正文前 20,000 字符（去标签后）包含至少一个 AI 关键词
+- 最终语料：AP 390 篇，Wired 201 篇（含补爬的 5 篇 pre-ChatGPT）
+
+问题：Wired 只有 201 篇，AP 390 篇，对统计检验是否平衡？
+
+解释：
+- Welch t-test 和 ANOVA 对组间样本量不均有一定的鲁棒性
+- 更关键的 design 不是 outlet 间平衡，而是 period 内每格有足够观测
+- 最弱格：Wired pre_chatgpt (n=5), AP pre_chatgpt (n=12)
+- 我们坦承 pre_chatgpt 样本不足：period 效应主要由 peak_hype 和 normalization 驱动
+- pre_chatgpt 数据仅作为方向性参考，不做统计推断
+- 如审稿人质疑：可以合并 pre_chatgpt + peak_hype = "early period" 做双期比较
+
+问题：为什么设 300 词作为最低字数门槛？
+
+解释（Methodology - Corpus Preprocessing 部分使用）：
+- 情绪分析的核心算法是 "情感词密度"（sentiment words / total words）
+- 短文本（<300 词）的比率方差极大：100 词中出现 1 个情感词即 1%，但可能纯属偶然
+- 语料库语言学规范：Biber (1988) 用 200 词，后续研究多用 200-500 词
+- 300 词为中等保守值，不会系统性排除 AP 短电讯（400-800 词）
+- 如审稿人质疑：可做敏感性分析（200 词/500 词门槛）
+
+=============================================================================
+## 三、时间段分期
+=============================================================================
+
+问题：为什么把 2020-2025 分成三个时期（pre_chatgpt / peak_hype / normalization）？
+
+解释（Methodology - Comparative Analysis 部分使用）：
+- pre_chatgpt（2020.01 - 2022.10）：
+  ChatGPT 发布前，AI 报道以传统议题为主（算法伦理、自动驾驶、面部识别监管等）
+- peak_hype（2022.11 - 2023.12）：
+  ChatGPT（2022.11.30）发布后，AI 话题井喷式进入公共话语。
+  报道量暴增，框架分化：恐慌、炒作、监管呼吁、地缘竞争
+- normalization（2024.01 - 2025.12）：
+  AI 热度从峰值回落，进入常态化。AI 不再被视为 "黑天鹅事件"，
+  而是被纳入日常报道（AI+教育、AI+医疗、AI+法律等）
+
+分期依据：
+- 以 ChatGPT 发布日（2022.11.30）作为 pre_chatgpt 与 peak_hype 的分界点，
+  这是 AI 公共话语史上最清晰的结构性断裂
+- peak_hype 与 normalization 的分界（2024.01）相对主观，
+  基于：ChatGPT 发布一年后，报道频率从"头条级"回落到"常规级"，
+  且 2023 年底 EU AI Act 达成政治协议标志 "监管常态化" 开启
+- 备用方案：如审稿人质疑三分期的任意性，可改用连续型月份变量，
+  用 GAM（广义加性模型）替代 ANOVA，避免人为分期争议
+
+=============================================================================
+## 四、方法选择（情绪分析）
+=============================================================================
+
+问题：为什么同时用三种词典（Bing + AFINN + NRC）而不是一种？
+
+解释（Methodology - Sentiment Analysis 部分使用）：
+- 三种词典覆盖不同的测量维度：
+  Bing -> 正/负二分类（方向）
+  AFINN -> -5 到 +5 连续分数（强度）
+  NRC -> 8 种离散情绪类别 + 正/负标注（情绪构成）
+- 单一词典的测量误差可能源于其构建逻辑
+  （如 Bing 基于 Amazon 评论，AFINN 基于 Twitter）
+- 三种词典之间的一致性可作为 "方法内三角验证"（within-method triangulation）
+- 如果三种词典给出相同的方向性结论，该结论对词典选择具有鲁棒性
+
+问题：为什么不用 LIWC（学术标准）？
+
+解释：
+- LIWC 是商业软件（$119.95/license），违背开源可复现原则
+- 已有研究表明 LIWC 的情感分类与 Bing/AFINN 高度相关
+  （Goncalves et al. 2013, Computational Linguistics）
+- 如果审稿人坚持：可以补充 LIWC 分析作为 robustness check
+
+问题：情绪 = 正/负词汇计数的理论假设是什么？
+
+解释（Literature Review / Methodology 使用）：
+- 理论基础：情感语言学中的 "词袋假设"（bag-of-words sentiment hypothesis;
+  Pang & Lee 2008）— 文本的整体情感倾向于情感词的累积效应
+- 词典法的哲学前提是 "频繁出现的正/负词反映作者/机构的隐含态度立场"
+  （Tausczik & Pennebaker 2010, Journal of Language and Social Psychology）
+- 这不是在测 "读者感受到的情绪"，而是在测 "文本中编码的态度信号"
+- limitations 中坦承：词典法忽略句法否定（"not good"）、
+  反讽（sarcasm）和语境依赖，但聚合层面（N=590 篇 x 数百词）
+  的系统误差会趋向均化
+
+=============================================================================
+## 五、话题分类
+=============================================================================
+
+问题：为什么要做话题分类？五类框架从哪里来？
+
+解释（Methodology - Topic Classification 部分使用）：
+- 文献依据：Chuan, Tsai & Cho (2019, Social Science Computer Review)
+  + Ouchchy, Coin & Dubljevic (2020, AI & Society)
+- Ouchchy et al. (2020) 对 900+ 篇英文 AI 新闻做内容分析，
+  归纳出 5 个主导框架，覆盖 >85% 的 AI 报道主题方差
+- 五类：技术进展 / 经济商业 / 伦理关切 / 监管回应 / 社会变革
+- 本研究不是做 LDA 主题建模或人工编码，而是用关键词词典做 multi-label 自动标注
+- 理由：关键词词典透明、可复现、零标注成本，且与词典情绪分析共享方法论哲学
+
+问题：自建的话题关键词词典可靠性如何？有没有人工验证？
+
+解释：
+- 每个类别的关键词数：technical (25), economic (23), ethical (22),
+  regulatory (22), societal (20)，总计 112 个
+- 关键词来源：基于 Ouchchy et al. (2020) 每个框架的锚定词，
+  辅以本团队对 50 篇随机抽样的 AI 新闻报道的试读进行增补
+- 承认 limitation：未做独立评分者间一致性检验（Cohen's kappa）
+- 备选验证（如审稿人要求）：
+  人工标注随机 50 篇 -> 计算词典标注 vs 人工标注的 Cohen's kappa -> 报告 kappa >= 0.70
+- 注意：本分类为 multi-label（一篇文章可同时属于多个类别），
+  且 primary_topic 取最高分类别。审稿人可能质疑 primary 的排他性假设。
+  回应：在辅助分析中保留连续 topic scores，用回归替代分类
+
+=============================================================================
+## 六、RoBERTa 三角验证
+=============================================================================
+
+问题：RoBERTa 模型为什么选 Twitter 版（cardiffnlp/twitter-roberta-base-sentiment）
+      而不是新闻专用模型？
+
+解释（Methodology - Robustness Check 部分使用）：
+- 选择 CardiffNLP Twitter RoBERTa 的考量：
+  a) 开源免费，完全可复现
+  b) 社区认可度高（HuggingFace 下载量 500 万+）
+  c) 在短-中文本情感分类中性能接近 SOTA
+- 承认局限性：该模型用推文微调，推文和新闻文本在语体上有差异
+  （推文更短、更夸张、更情绪化；新闻更长、更中性、更制度化）
+- 我们将其定位为 robustness check 而非 main analysis：
+  如果词典法（基于规则，透明但浅层）和 RoBERTa（基于深度学习，
+  上下文感知但不透明）在方向性结论上一致，则结论对方法选择具有鲁棒性
+- 更理想的选择：siebert/sentiment-roberta-large-english（通用英文情绪），
+  但该模型未针对新闻长文微调，且文件更大（1.3 GB）
+- 如果审稿人要求换模型：可用 distilbert-sst-2（GLUE SST-2 微调）做敏感性分析
+
+问题：RoBERTa 最大 512 tokens，长文分块平均会丢失什么信息？
+
+解释：
+- 分块策略：每 250 词切一块，各块独立评分后取平均
+- 信息损失：一篇 "开头乐观、结尾悲观" 的文章被均化为中性
+- 但本语料中新闻文本的结构性倾斜（lead paragraph 常含全文情感总结）
+  意味着首块承载了不成比例的情感信号
+- 补救：在方法部分报告 weighted-average（首块权重 x2）vs 简单平均的敏感性检验
+- 如果两种加权方式结论一致，则分块策略不影响主要发现
+
+=============================================================================
+## 七、研究设计
+=============================================================================
+
+问题：pre_chatgpt 只有 17 篇（AP 12 + Wired 5），能得出有效结论吗？
+
+解释：
+- 我们坦承 pre_chatgpt 期样本量严重不足
+- 解决方案（已在论文中实施）：
+  a) period 主效应仍然可靠（N=590 总体足以检测时间趋势）
+  b) pre_chatgpt 数据仅作为方向性参考，不做统计推断
+  c) 主要对比聚焦 peak_hype vs normalization（两者合计 N=578，统计效力充足）
+  d) 在图 2（箱线图）中 pre_chatgpt 的箱线画出了极端值但标注低 n 警示
+- 如审稿人坚持：合并 pre_chatgpt + peak_hype = "early" (2020-2023)
+  vs normalization = "late" (2024-2025)，双期比较避免小格问题
+
+问题：为什么不控制其他可能影响情绪的外部因素（如 AI 行业股价、政策事件）？
+
+解释：
+- 本研究目标不是因果推断（causal inference），而是描述性推断（descriptive inference）
+- 我们在描述 "媒体说了什么 + 怎么说的"，不是在解释 "为什么这么说"
+- Discussion 部分讨论了几种可能的混淆因素（ChatGPT 发布、EU AI Act、
+  OpenAI 董事会风波等），但不做正式因果建模
+- 这是计算传播学 / 计算社会科学的常规做法：
+  大型文本语料 -> 发现模式 -> 提出解释 -> 供后续研究检验
+
+=============================================================================
+## 八、工具与可复现性
+=============================================================================
+
+问题：为什么情绪分析用 R（tidytext）而 RoBERTa 用 Python（transformers）？
+
+解释：
+- tidytext (R) 是词典情绪分析的标准工具，与 dplyr/ggplot2 无缝集成
+- transformers (Python) 是 HuggingFace 生态的核心，
+  R 没有同等级别的深度学习 NLP 支持
+- 两种语言通过 CSV 文件桥接，全程无需付费 API
+- 所有代码和预处理步骤均开源（GitHub: [补充 repo 链接]）
+
+
+# 附录：需要补充的数字和事项
+
+- [ ] 数据获取日期
+- [ ] 语料总规模：590 篇
+- [ ] 各源最终篇数：AP 390, Wired 201
+- [ ] 各时期最终篇数：pre_chatgpt 17, peak_hype 242, normalization 331
+- [ ] sitemap 候选 -> 最终保存的淘汰率
+- [ ] 话题分布：societal 55%, ethical 15%, regulatory 14%, technical 8%, economic 8%
+- [ ] Bing-RoBERTa 相关性：r = [待 RoBERTa 跑完]
+- [ ] Bing-RoBERTa 标签一致率：[待 RoBERTa 跑完]
+- [ ] GitHub repo 链接

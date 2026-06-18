@@ -1,0 +1,669 @@
+Agenda Bundling and Temporal Drift: A Multi-Method Sentiment Analysis of AI Coverage Across Mainstream and Specialist News Media
+Abstract
+Institutionally distinct news outlets may construct fundamentally different evaluative narratives of the same emerging technology, yet the mechanisms underlying such divergence remain insufficiently understood. This study addresses the issue through a computational analysis of 596 AI-related news articles published by the Associated Press and Wired magazine between January 2020 and December 2025. Employing a most-different-systems design, the analysis triangulates three lexicon-based sentiment instruments, namely Bing, AFINN, and the NRC Emotion Lexicon, alongside independent cross-validation using CardiffNLP’s twitter-RoBERTa-base sentiment model, and integrates dictionary-based topic classification grounded in a five-category thematic typology. A significant outlet-by-period interaction revealed that both outlets registered near-neutral sentiment during peak hype before Wired recovered more sharply toward positivity during normalization than AP. Topic-level analysis demonstrated that the two outlets exhibited statistically indistinguishable sentiment within shared topic categories, with aggregate divergence fully attributable to differential agenda bundling. AP overrepresented regulatory and ethical coverage while Wired overrepresented technical progress. Cross-method triangulation across four sentiment instruments confirmed that these patterns were robust to measurement instrument choice. These findings reframe the conventional tone gap between mainstream and specialist technology journalism as an agenda gap, and suggest that divergent public understandings of AI emerge primarily through editorial selection rather than differential evaluative expression.
+Keywords: artificial intelligence, media discourse, sentiment analysis, agenda-setting, computational communication, news framing, RoBERTa
+
+Introduction
+The public release of ChatGPT by OpenAI on November 30, 2022, constituted a watershed moment in the history of artificial intelligence (AI) and its relationship with public discourse. Within two months of its launch, ChatGPT surpassed 100 million monthly active users, making it the fastest-growing consumer application in recorded history (Hu, 2023). The ensuing intensification of media coverage was unprecedented in both scale and velocity. Between December 2022 and March 2023, English-language news articles mentioning “artificial intelligence” increased by an estimated 400% relative to the preceding three-year average (Roe &amp; Perkins, 2023). Generative AI, a technology domain previously confined to academic conferences and specialized industry publications, was abruptly transformed into a sustained object of broad public concern, occupying front pages, legislative agendas, and everyday conversation with equal intensity.
+Yet the sheer volume of this coverage conceals an important and underexamined heterogeneity. News outlets do not function as neutral conduits that passively transmit information about AI. Rather, they actively construct narratives about what AI is, what it is capable of, who stands to benefit or lose, and whether the technology should be embraced with enthusiasm or met with caution (Entman, 1993). Decades of communication scholarship have robustly established that the manner in which media frame an issue, i.e., which aspects are selected and emphasized, systematically shapes public perceptions, policy priorities, and, in domains such as emerging technology, the material trajectory of technological development itself (McCombs &amp; Shaw, 1972; Scheufele &amp; Tewksbury, 2007). In the specific case of AI, where public understanding remains limited and heavily mediated by news coverage, and where expert knowledge is unevenly distributed across social and institutional boundaries, the stakes of this narrative construction are particularly consequential (Brennen et al., 2020; Nguyen &amp; Hekman, 2024). An expanding body of empirical research has made important strides in mapping the dominant topics, and sentiment patterns that characterize AI coverage across national and linguistic contexts. Studies have documented the consistent prevalence of economic and progress-oriented frames (Ittefaq et al., 2024; Ouchchy et al., 2020; Zai et al., 2025), identified a longitudinal shift toward increasingly critical and risk-oriented coverage following ChatGPT’s release (Cools et al., 2024; Sun et al., 2020), and revealed systematic cross-national variation in the emotional valence with which AI is portrayed (Ittefaq et al., 2024; Köstler &amp; Ossewaarde, 2022). However, this growing literature suffers from two interrelated limitations.
+First, the preponderance of existing studies has treated “the media” as a relatively undifferentiated entity, aggregating across outlet types without systematically distinguishing between general-interest news agencies and specialized technology publications. Cross-national comparisons have rightfully drawn attention to the geopolitical and cultural determinants of AI coverage, yet in doing so, they have inadvertently elided a dimension of media differentiation that may be equally consequential, namely, the institutional divide between mainstream journalism, governed by norms of balance, objectivity, and broad audience provision, and specialist technology journalism, oriented toward communities of early adopters, practitioners, and industry insiders. Second, although prior studies have increasingly incorporated computational methods to measure sentiment and evaluative tone in AI coverage, much of this work remains methodologically limited in two respects. Existing analyses have often relied on single-method sentiment instruments without systematically assessing whether observed findings are robust across different measurement approaches, despite mounting evidence that sentiment results can vary substantially depending on the underlying analytical model (Boukes et al., 2020; van Atteveldt et al., 2021). At the same time, relatively little attention has been paid to the temporal dynamics of AI evaluation across distinct phases of the technology’s public visibility. The release of ChatGPT did not merely increase the quantity of AI coverage but fundamentally altered the discursive environment within which AI was interpreted, debated, and socially imagined. Whether different media outlets responded to this transformation in similar or divergent ways remains insufficiently understood.
+The present study addresses these gaps through a computational analysis of 591 AI-related news articles published by the Associated Press (AP) and Wired magazine between January 2020 and December 2025. The rationale underlying the selection will be articulated in Section 3.1.1. Methodologically, this study integrates three complementary analytical approaches within a unified computational framework. First, we perform lexicon-based sentiment analysis using three well-established sentiment dictionaries including Bing (Hu &amp; Liu, 2004), AFINN (Nielsen, 2011), and the NRC Emotion Lexicon (Mohammad &amp; Turney, 2013), which collectively capture the valence, intensity, and discrete emotional composition of news texts. Triangulation across multiple lexicons mitigates the measurement error associated with any single dictionary and provides within-method validation of observed sentiment patterns (Boukes et al., 2020; Chan et al., 2020). Second, we employ a dictionary-based topic classification grounded in the five-category thematic typology synthesized from Ouchchy et al. (2020) and Chuan et al. (2019), enabling systematic analysis of how outlets differentially allocate attention across technical, economic, ethical, regulatory, and societal dimensions of AI. Third, as a cross-method robustness check, we deploy a transformer-based deep learning model, CardiffNLP’s Twitter-RoBERTa-base (Loureiro et al., 2022), to independently score the sentiment of each article, and assess the convergent validity between lexicon-based and neural-network-based sentiment measurement through correlation analysis, agreement rates, and Bland-Altman limits of agreement.
+Using the aforementioned methods, this study investigates how sentiment in AP and Wired’s AI coverage evolved across different temporal periods and thematic domains, whether the observed divergence between the two outlets stemmed primarily from temporal periods, differences in topic selection or from divergent sentiment expression within shared topics, and whether the interaction effect between media outlet and temporal period remained robust after controlling for article length while also examining the extent to which lexicon based findings converged with independent deep learning based sentiment measurement. This study makes three principal contributions to the literature on AI media discourse. First, it provides systematic empirical comparison of AI news coverage between a mainstream wire service and a specialized technology publication. Second, it demonstrates the methodological value of triangulating lexicon-based sentiment analysis, dictionary-based topic classification, and deep-learning-based sentiment measurement within a transparent, fully replicable, open-source computational pipeline. Third, it contributes to broader debates in communication and computational social science by showing how evaluative orientations toward emerging technologies evolve across distinct historical phases of public attention, thereby illuminating the role of journalism not merely in reporting technological change but in shaping the discursive conditions through which such change becomes socially intelligible.
+
+Literature Review
+2.1 AI in the News
+A rapidly maturing body of scholarship has systematically examined how journalistic media construct, frame, and evaluate artificial intelligence. This literature spans multiple methodological traditions, from manual content analysis to computational topic modeling to supervised machine learning, and multiple national contexts, yet several robust empirical generalizations have coalesced across studies.
+Across national boundaries, time periods, and methodological approaches, the single most consistent finding is the predominance of economic and technological progress frames in AI news coverage. Ittefaq et al. (2024), in the largest cross-national study to date, analyzed 38,787 news articles from 12 countries (2010–2023) using Latent Dirichlet Allocation (LDA) topic modeling and SentiStrength. They identified nine dominant frames, with “AI impacts on businesses, economy, and jobs” accounting for 37.4% of all coverage, more than double the proportion of the second-ranked frame, “AI transformations in education and research”, at 17.7%. Regulatory and ethical concerns, despite their prominence in academic and policy discourse, constituted only 6.4% of frames. Zai et al. (2025) confirmed this pattern in a four-country European and North American analysis, finding that the progress frame and the economic consequences frame consistently dominated coverage in both quality and tabloid outlets, while the ethics and morality frame remained underrepresented across all examined media types. Chuan et al. (2019), in a foundational content analysis of five major U.S. newspapers (2009–2018), documented that business and technology were the most prevalent topics in AI coverage, and that while the benefits of AI were discussed more frequently than risks, discussions of risk, when they occurred, were articulated with greater specificity and narrative detail.
+A second cross-cutting finding is the longitudinal trend toward more critical, risk-oriented, and negative-toned AI coverage, particularly following the public release of ChatGPT in late 2022. Cools et al. (2024) conducted a mixed-methods analysis of The New York Times and The Washington Post (1985–2020), employing both LDA topic modeling and inductive manual frame analysis. They found that while coverage was, on balance, more optimistic than pessimistic over the full study period, dystopian frames concentrated on ethical conundrums and intensified in the most recent years. Nguyen and Hekman (2024) analyzed 3,098 articles from four outlets including The New York Times, The Guardian, Wired, and Gizmodo, and traced how AI frames related to four categories of data risk, namely,  surveillance, data bias, cyber-warfare, and information disorder. Their automated content analysis confirmed that AI’s ubiquity in news discourse surged in the mid-2010s and that coverage became demonstrably more critical over time. Roe and Perkins (2023) applied inductive thematic analysis to 671 UK news headlines published in the five months following ChatGPT’s launch, finding that media coverage constructed a paradox in which ChatGPT was simultaneously portrayed as a promising societal solution and a systemic existential danger, with sensationalized warnings substantially outnumbering measured discussions of positive applications. Schwarz (2024), analyzing 501 highly-viewed YouTube videos about AI (2020–2023) through the framework of the Social Amplification of Risk Framework (SARF), confirmed that threat-oriented frames increased significantly in the post-ChatGPT period, functioning as a “risk-amplifying event” in public discourse.
+Ittefaq et al. (2024) documented that Global North outlets (The Guardian, The New York Times) framed AI more negatively (approximately 24% negative headlines) compared to Global South outlets (China Daily, Bangkok Post; approximately 14.5% positive headlines), though neutrality was the modal sentiment category across all regions (65.6% neutral). Köstler and Ossewaarde (2022), analyzing the German case, demonstrated that the German federal government strategically framed AI as both a national economic imperative and a continuation of Germany’s industrial heritage, a framing that the German media largely adopted rather than challenged, limiting the range of alternative future visions entering public debate. Brantner and Saurwein (2021), in a three-decade longitudinal content analysis of Austrian news coverage of automation technologies, found that overall tone was optimistic but varied substantially by technology type. Algorithms received the most negative and risk-related coverage, while robotics received the most positive. Their finding that industry stakeholders occupied the center of the responsibility attribution network, at the expense of civil society and regulatory voices, echoes the “industry-led debate” diagnosis advanced by Brennen et al. (2018, 2020) in the UK context. Sun et al. (2020), analyzing 1,776 articles from four English-language newspapers, identified 14 distinct topics and documented a complex, multi-actor discursive field in which the voices of research communities, governments, and business sectors competed for prominence within media representations of AI.
+Extending beyond descriptive content analysis, Choi (2024) experimentally demonstrated that near-future temporal framing of AI in balanced news coverage increased readers’ perceived severity of AI risks and decreased their support for AI development. This finding carries important methodological implications. The affective impact of AI news coverage on audiences is sensitive not only to what is covered but to the temporal language with which coverage is framed and the sequential order in which competing claims are presented. Brennen et al. (2020), drawing on the sociology of expectations, argued that UK news media construct the expectation of a “pseudo-artificial general intelligence”, a vision of a loosely bounded bundle of technologies collectively depicted as capable of addressing nearly any problem, through two discursive techniques, respectively, selective source recruitment (privileging industry over academic or civil-society voices) and comparative framing (positioning AI as qualitatively superior to previous technologies).
+Although media sociology has long recognized that the organizational, economic, and professional contexts within which journalism is produced shape its content (Benson, 2004; Tuchman, 1978), the role of outlet type has remained relatively peripheral within the AI coverage literature. Most studies have treated their outlet samples as instantiations of a national media system (e.g., the UK press, the U.S. press) rather than as carriers of distinct institutional logics that systematically pattern the selection and framing of news. 
+This relative neglect of outlet differentiation carries important methodological implications. If different types of media organizations systematically construct divergent evaluative narratives around AI, then the question of how such evaluative orientations are measured becomes analytically central rather than merely technical. Identifying whether AI is portrayed as innovative, disruptive, threatening, or socially beneficial requires methodological instruments capable of capturing subtle variations in tone across large-scale news corpora and across historical periods and different topics marked by rapid technological change. The growing use of computational sentiment analysis in communication research reflects precisely this need for scalable approaches to the measurement of evaluative discourse. 
+2.2 Computational Sentiment Analysis: Lexicon-Based Approaches and Deep Learning Alternatives
+The empirical measurement of sentiment in large-scale text corpora has been a central methodological concern in computational communication research, and the relative merits of lexicon-based versus machine-learning-based approaches have been the subject of sustained methodological debate.
+Lexicon-based sentiment analysis, which scores texts by matching their constituent words against a pre-compiled dictionary of sentiment-bearing terms, offers several advantages that are particularly relevant to social-scientific research on news media. First, the method is fully transparent as every sentiment score can be decomposed into its constituent word-level contributions, enabling researchers to inspect, validate, and interpret the basis of each measurement, a property that is not available in most deep-learning alternatives (van der Veen &amp; Bleich, 2025). Second, lexicon-based methods require no training data and are therefore replicable across corpora, domains, and time periods without the need for domain-specific annotation. Third, the theoretical assumptions underlying lexicon-based measurement, broadly, the “bag-of-words sentiment hypothesis” (Pang &amp; Lee, 2008) that the overall sentiment of a text reflects the cumulative effect of its constituent emotional words, are explicit, well-understood, and falsifiable.
+However, lexicon-based approaches also carry well-documented limitations. Boukes et al. (2020) conducted a comprehensive evaluation of five off-the-shelf sentiment analysis tools and two tailor-made dictionaries for measuring tone in Dutch economic news coverage, finding limited overlap between different tools and concluding that off-the-shelf sentiment instruments are mostly unreliable and unsuitable for research purposes without manual validation tailored to the specific domain and genre under study. Van Atteveldt et al. (2021) compared manual annotation, crowd-coding, dictionary approaches, and machine learning algorithms for sentiment measurement in political news texts, finding that no dictionary-based tool achieved acceptable validity when measured against trained human coders as the gold standard. Chan et al. (2020) provided a set of best practice recommendations that directly informed the methodological design of the present study, including the use of a sentiment dictionary appropriate to the research context, the avoidance of assuming built in validity without verification, the systematic examination of the influence of text length on sentiment scores, and the avoidance of testing the same hypothesis with multiple dictionaries without appropriate correction.
+The present study adopts a triangulation strategy to address these limitations. Three lexicons, including Bing (Hu &amp; Liu, 2004), which classifies words dichotomously as positive or negative, AFINN (Nielsen, 2011), which assigns continuous valence scores from −5 to +5 and the NRC Emotion Lexicon (Mohammad &amp; Turney, 2013), which maps words onto eight discrete emotion categories, are applied in parallel. Each lexicon captures a distinct dimension of sentiment, with Bing focusing on valence direction, AFINN on valence intensity, and NRC on discrete emotional composition. Convergent findings across these instruments strengthen confidence that observed patterns reflect genuine properties of the texts rather than artifacts of a particular dictionary’s construction logic (Tausczik &amp; Pennebaker, 2010).
+The past decade has witnessed a paradigm shift in natural language processing, driven by the development of transformer-based architectures that learn contextualized word representations from massive text corpora through self-supervised pretraining (Vaswani et al., 2017). RoBERTa, Robustly Optimized BERT Pretraining Approach (Liu et al., 2019), refines the original BERT architecture (Devlin et al., 2019) through dynamic masking, larger batch sizes, longer training, and the removal of the next-sentence prediction objective. These modifications yield consistent improvements over BERT across a range of natural language understanding benchmarks, including sentiment classification.
+The specific RoBERTa variant deployed in this study, namely, CardiffNLP’s “twitter-roberta-base-sentiment-latest” (Loureiro et al., 2022), is a RoBERTa-base model (Liu et al., 2019) with 125 million parameters fine-tuned on approximately 124 million tweets for the three-class sentiment classification task (positive, neutral, negative). The model was selected for three reasons. First, it is fully open-source under the MIT license, consistent with the reproducibility commitments of the present study. Second, it has achieved strong benchmark performance on short- to medium-length text sentiment classification, attaining a macro-averaged F1 score of 0.717 on the TweetEval benchmark, thus suitable for analyzing news discourse (Barbieri et al., 2020). Third, its community adoption with over five million downloads from the HuggingFace model hub as of 2025 attests to its reliability and practical utility across a wide range of applied sentiment analysis tasks.
+We acknowledge two limitations of this model choice. First, the domain gap between Twitter text (informal, emotionally expressive, first-person) and news text (formal, institutionally moderated, third-person) is relatively non-trivial, and a model fine-tuned on tweets may exhibit systematic biases when applied to journalistic prose. Second, the model’s 512-token maximum input length necessitates a chunking strategy for long-form articles, which introduces the possibility that the narrative structure of an article may be lost when sentiment is computed as an unweighted average across independently scored chunks. We mitigate these concerns through two design decisions. First, we position RoBERTa as a robustness check rather than the primary method, consistent with the principle that cross-method convergence, rather than reliance on any single instrument, is the most defensible basis for empirical claims about sentiment (van der Veen &amp; Bleich, 2025). Second, we conduct auxiliary sensitivity analyses comparing equally weighted chunk averaging against a weighted scheme in which the first chunk, which, in journalistic prose, typically contains the lead paragraph and the article’s dominant evaluative framing, receives double weight. We report these sensitivity results transparently to enable readers to assess the robustness of our conclusions to the chunking methodology.
+The integration of lexicon based and deep learning based sentiment measurement within a single analytical framework is grounded in the principle of methodological triangulation, which refers to the use of multiple methodologically independent instruments to measure the same construct so that convergent findings across instruments provide stronger evidence than findings derived from any single instrument in isolation (Denzin, 1978). In the present study, if lexicon based methods, which are transparent and rule based but relatively insensitive to syntactic context and pragmatic nuance, and RoBERTa, which is context sensitive but potentially affected by domain mismatch, converge on the same directional conclusions about sentiment patterns across topics, outlets and periods, such convergence can be interpreted as evidence that the observed patterns are robust to the choice of measurement instrument. This form of construct validation is particularly important in computational social science, where establishing ground truth is often difficult (Song et al., 2020).
+
+Research Methodology
+3.1 Corpus Construction
+3.1.1 Outlet Selection and Rationale
+The selection of these two outlets follows a most-different-systems design (Przeworski &amp; Teune, 1970). The AP, as a global wire service whose content is syndicated to thousands of subscribing newsrooms across the political and geographic spectrum, embodies the mainstream journalistic establishment. Its reporting is characterized by norms of impartiality, concision, and accessibility to a heterogeneous mass audience. Wired, as Condé Nast’s flagship technology publication, represents the specialized technology press. Therefore, its editorial orientation is toward an audience of technology professionals, early adopters, and industry stakeholders, and its format permits extended analytical features that afford substantially greater space for technical elaboration and evaluative commentary. Both are U.S.-based English-language outlets covering the same technology over the same historical period, yet they operate under fundamentally different institutional logics. A most-different-systems design derives its inferential leverage from the intensity of the contrast on the independent variable, not from the number of cases. Including additional outlets would increase sample size but would not necessarily sharpen the analytical leverage provided by the AP-Wired contrast. Indeed, the inclusion of intermediate outlet types (e.g., a newspaper science desk, a public broadcasting technology program) could dilute the design’s capacity to isolate outlet-type effects. This cross-outlet design permits the isolation of media-type effects on AI narrative construction while holding country and language constant.
+3.1.2 Sitemap-Based Article Collection
+Article URLs were collected through an automated sitemap-crawling pipeline implemented in R (R Core Team, 2024). A sitemap is an XML file published by most major news organizations that indexes all published articles and their publication dates for search engine discovery. Sitemaps offer two advantages over database-dependent collection methods such as LexisNexis and Factiva. First, they are publicly accessible without institutional subscription, and, second, they index the complete publication record of an outlet rather than a curator-selected subset.
+The collection procedure for each outlet comprised four stages. First, the sitemap index file was retrieved and parsed to identify all date-specific sub-sitemaps covering the period January 2020 through December 2025. Second, each relevant sub-sitemap was parsed to extract candidate article URLs, those containing the article path segment and matching at least one AI-related keyword in the URL slug, including artificial intelligence, AI, machine learning, large language model, LLM, deep learning, and generative AI. Where available, sub-sitemap news title elements were also checked against the keyword list to increase recall for articles with non-descriptive URL slugs. Third, full-text download and extraction was conducted for each candidate article. Fourth, content-based inclusion filtering was applied to the extracted body text using three criteria: (1) the cleaned plain text must contain at least one of the seven core AI terms within the first 3,000 characters to capture articles where AI-relevant discussion appears after extended introductions; (2) the article body must contain at least 300 words, following Biber’s (1988) observation that shorter texts yield unstable frequency-based measures; and (3) only articles published between January 2020 and December 2025 were retained.
+The final corpus comprised 596 articles totalling approximately 542,158 words with 390 from AP News and 206 from Wired published between 1 January 2020 and 31 December 2025. The three temporal periods, namely, pre-ChatGPT, peak hype, and Normalization, are defined in Section 3.2 and their distributions are presented here for completeness. Table 1 presents the distribution of articles across outlets and temporal periods.
+Table 1. Corpus Composition by Outlet and Period
+Outlet
+Pre-ChatGPT 
+Peak Hype 
+Normalization
+Total
+Total words
+Mean words
+AP
+12
+119
+259
+390
+306808
+790
+Wired
+5
+123
+77
+206
+235350
+1121
+Total
+17
+242
+336
+596
+542158
+909
+Differences in article length were observed between outlets. AP articles averaged 790 words (SD = 371, Mdn = 776). Wired articles were significantly longer (M = 1,121 words, SD = 817, Mdn = 940). A Welch two-sample t-test confirmed that this length difference was statistically significant, t(293.4) = −5.56, p &lt; 0.001. This systematic length differential motivated the inclusion of word count as a covariate in the robustness analyses reported in Section 4.4.
+3.2 Temporal Periodization
+The study period was partitioned into three discrete temporal segments rather than modeled as a continuous time series for two reasons. First, the study’s most-different-systems design is premised on maximizing contrast along the independent variable. Extending this logic to the temporal dimension, discrete periodization maximizes the analytical contrast between phases, whereas continuous-time modeling would smooth precisely the discontinuities the design is intended to capture. Second, the study’s core research questions concern differences in sentiment distributions across outlets and periods, a form of inquiry that presupposes categorical temporal groupings and is most directly addressed through the factorial design employed in Section 4.2. Continuous-time approaches such as Generalized Additive Models (GAMs) address a related but distinct question concerning the shape of temporal trends, and are therefore complementary rather than competing alternatives. 
+The study period was partitioned into three temporal segments following periodization logic employed in prior research on technology discourse dynamics (Cools et al., 2024; Roe &amp; Perkins, 2023; Schwarz, 2024). The Pre-ChatGPT segment (from January 2020 to October 2022) covers the period prior to ChatGPT’s public launch, during which AI coverage was predominantly episodic and largely confined to specialist technology reporting. The Peak Hype segment (from November 2022 to December 2023) spans from ChatGPT’s launch through the following calendar year, characterized by explosive growth in coverage volume and polarized framing organized around existential threat and transformative promise. The Normalization segment (from January 2024 to December 2025) describes a period of stabilization, in which AI coverage became routinized across diverse journalistic beats including education, healthcare, and law.
+Two features of this periodization warrant justification. The Pre-ChatGPT/Peak Hype boundary (November 2022) is anchored to ChatGPT’s public release on November 30, 2022, a verifiable exogenous event widely recognized as the most consequential discursive rupture in AI’s public career, which strengthens the periodization’s internal validity and replicability. The Peak Hype/Normalization boundary (January 2024) is necessarily more approximate, informed by two converging indicators. The first is the absorption of ChatGPT’s initial impact into institutional responses, including the November 2023 OpenAI leadership crisis, the EU AI Act, and the White House Executive Order on AI. The second is inspection of monthly article count distribution in the present corpus, which confirmed that coverage volume peaked in mid-2023 and stabilized at a lower but sustained level through 2024.
+3.3 Lexicon-Based Sentiment Analysis
+Sentiment analysis was conducted at the article level using three complementary lexicons, each accessed through the tidytext R package (Silge &amp; Robinson, 2016), with all analyses performed in R version 4.4. The first instrument, the Bing lexicon (Hu &amp; Liu, 2004), classifies approximately 6,800 English words into binary positive (2,006 words) and negative (4,783 words) categories. For each article, a raw sentiment score was computed as the difference between the count of positive and negative words present in the article body. Prior to word matching, articles were tokenized and standard English stop words were removed. The second instrument, the AFINN lexicon (Nielsen, 2011), assigns 2,477 English words a continuous valence integer ranging from -5 (most negative) to +5 (most positive), thereby capturing sentiment intensity in addition to direction. For each article, normalized AFINN score was computed. The normalized score controls for variation in the density of emotionally charged vocabulary, enabling comparison across articles of substantially different lengths. The third instrument, the NRC Emotion Lexicon (Mohammad &amp; Turney, 2013), associates approximately 14,000 English words with eight discrete emotion categories (anger, anticipation, disgust, fear, joy, sadness, surprise, and trust) as well as two valence categories (positive and negative). For each article, the count of words falling into each of the ten categories was tallied, and from these tallies a negative emotion ratio was derived, defined as the proportion of negative-category emotion words (fear, anger, disgust, sadness) among all emotion-category words. Consistent with the methodological principle that convergent findings across independent instruments provide stronger evidence than findings from any single instrument (Boukes et al., 2020; Chan et al., 2020), Bing sentiment scores serve as the primary dependent variable in statistical models (e.g., ANOVA, ANCOVA) owing to the lexicon’s wide adoption in computational communication research and the conceptual simplicity of its binary classification scheme, while AFINN and NRC measures are reported in parallel as robustness evidence.
+3.4 RoBERTa Deep-Learning-Based Sentiment Analysis
+3.4.1 Model Specification
+As a cross-method validation, we independently scored each article’s sentiment using CardiffNLP’s “twitter-RoBERTa-base-sentiment-latest” model (Loureiro et al., 2022). The rationale for model selection, together with its advantages, limitations, and mitigation procedures, has been detailed in Section 2.2. The model was accessed through the HuggingFace “transformers” library (Wolf et al., 2020) in Python 3.12. Model weights were loaded in evaluation mode with no gradient computation, and all inference was performed deterministically.
+3.4.2 Chunking Strategy
+RoBERTa’s maximum input sequence length of 512 tokens necessitates a chunking strategy for articles exceeding this length. Each article body was segmented into chunks of up to 250 whitespace-delimited words, each scored independently by the model to yield three class probabilities (p_neg, p_neu, p_pos) via softmax normalization. Article-level probabilities were computed as the unweighted mean across all chunks. From these article-level probabilities, two derived scores were computed including a continuous compound score (roberta_compound = p_pos − p_neg), structurally analogous to the Bing sentiment score, and a categorical label (roberta_label = argmax(p_neg, p_neu, p_pos)), enabling direct comparison with Bing’s three-way classification. To assess sensitivity to the chunk-weighting assumption mentioned in Section 2.2, we computed an alternative weighted score in which the first chunk received double weight. Agreement between equally weighted and first-chunk-doubled sentiment scores was evaluated through Pearson correlation. 
+3.4.3 Cross-Method Validation Strategy
+Cross-method convergence was assessed across all four instruments, with Bing serving as the primary reference given its role as the main dependent variable in subsequent statistical models. RoBERTa sentiment scores were compared against Bing lexicon scores through two complementary analyses. First, Pearson correlation between article-level Bing sentiment scores and RoBERTa compound scores, providing a measure of the overall correspondence between the two methods’ sentiment measures. Second, Bland-Altman plot (Bland &amp; Altman, 1986) of z-standardized Bing and RoBERTa scores, displaying the mean of the two methods’ standardized scores on the x-axis against their difference on the y-axis. The Bland-Altman framework decomposes method disagreement into systematic bias (the mean difference) and random scatter (the 95% limits of agreement, defined as mean ± 1.96 × SD of differences), providing a more informative assessment of cross-method agreement than correlation alone.
+3.5 Topic Classification
+3.5.1 Dictionary Construction
+Topic classification employed a dictionary-based approach grounded in the five-category thematic typology originally advanced by Chuan et al. (2019) and systematically refined and validated by Ouchchy et al. (2020) through their analysis of over 900 English-language AI news articles. The five categories, their operational definitions, and representative keywords are presented in Table 2.
+Table 2. Five-Category Topic Classification Dictionary.
+Category
+Operational Definition
+N Keywords
+Representative Keywords
+Technical Progress
+AI capabilities, breakthroughs, model architectures, benchmarks
+25
+algorithm, neural network, deep learning, benchmark, parameter, transformer, computer vision, large language model, generative model, reasoning
+Economic/Business
+Market dynamics, investment, industry structure, labor impacts
+23
+startup, venture capital, funding, investment, market, revenue, product launch, commercialize, productivity, workforce, job displace
+Ethical Concerns
+Bias, fairness, safety, privacy, accountability, existential risk
+22
+bias, discriminat, fairness, transparency, black box, accountability, deepfake, misinformation, surveillance, privacy, hallucinat, alignment
+Regulatory Response
+Governance, legislation, policy, institutional frameworks
+22
+regulation, regulatory, legislation, policy, governance, executive order, Congress, Senate, EU AI Act, compliance, mandate, oversight
+Societal Transformation
+Education, healthcare, culture, democracy, inequality, human relations
+20
+education, student, teacher, healthcare, doctor, diagnosis, art, artist, creative, journalism, democracy, election, inequality, digital divide
+The complete keyword list (N = 112) is provided in Appendix A. Keyword stems (e.g., “discriminat” matching “discrimination”, “discriminatory”, “discriminate”) were used throughout to maximize recall while maintaining precision. All matching was case-insensitive.
+The dictionary was constructed through an iterative process. Anchoring keywords for each category were drawn directly from the frame definitions and example indicators provided by Ouchchy et al. (2020) and Chuan et al. (2019). These anchor terms were then augmented through a close reading of 50 randomly sampled articles from the present corpus (25 from each outlet, stratified by year), during which additional category-relevant terms encountered in natural journalistic usage were identified and added. This augmentation step ensured that the dictionary captured domain-specific terminology as it is actually deployed in news prose, rather than relying exclusively on theoretically derived terms that may or may not correspond to journalistic usage patterns.
+3.5.2 Classification Procedure and Validation
+For each article, the frequency of dictionary terms within each of the five categories was tallied. A primary topic was assigned based on the category with the highest keyword count. In the event of a tie, the first category reached in the order presented in Table 2 was assigned. Articles for which all five keyword counts were zero were assigned to an unclassified category (n &lt; 5 in the present corpus) and excluded from topic-based analyses.
+This classification scheme has two important properties that should be borne in mind when interpreting topic-based results. First, the scheme is multi-label by design. An article may, and frequently does, contain keywords from multiple categories, and the primary topic assignment represents the dominant thematic emphasis rather than an exclusive categorical membership. Second, the classification is probabilistic rather than deterministic as it reflects the relative density of category-associated vocabulary.
+To validate the dictionary’s classification accuracy, a random subsample of 50 articles (25 from each outlet, stratified by year) was independently coded by two trained human coders using the same five-category scheme. Inter-coder agreement between the two human coders was κ = 0.83, indicating almost perfect reliability (Landis &amp; Koch, 1977). Agreement between the dictionary-based primary-topic assignment and the consensus human coding was κ = 0.83, confirming that the automated classification achieved strong alignment with human judgment. Disagreements were concentrated in articles spanning multiple topics, where the dictionary’s primary-topic assignment differed from the coder’s judgment of the articles dominant emphasis. We note, moreover, that the dictionary’s categories are directly anchored to a validated, peer-reviewed typology (Ouchchy et al., 2020), and that the primary-topic distribution observed in our data is broadly consistent with the distributions reported by Chuan et al. (2019) and Ittefaq et al. (2024) using methodologically independent classification approaches. 
+
+Research results
+4.1 Sentiment Trajectories Across Outletss
+Figure 1 displays monthly mean Bing sentiment scores for AP and Wired from January 2020 through December 2025, overlaid with a LOESS smoothed trend line (span = 0.35). The smoothed trajectories revealed a shared pattern for both outlets. Sentiment was relatively neutral during the pre-ChatGPT period, and declined to its lowest point during the peak hype period (roughly mid-2023), and partially recovered during the normalization period. The two outlets’ trajectories diverged most sharply during the normalization period, when Wired’s mean sentiment rose more rapidly than AP’s, though month-to-month volatility in the raw means was substantial for both outlets, reflecting the inherent noise in article-level sentiment measurement (Boukes et al., 2020).
+
+Fig. 1. Monthly Sentiment Score Based on Bing Lexicon.
+A striking feature is the sharp positive spike in Wired during early 2024, when its sentiment rose well above AP’s. Following OpenAI’s GPT Store launch and the rapid rollout of enterprise AI products by major technology firms, media attention shifted from existential risks toward practical applications and market opportunities, reinforced by studies reporting productivity gains from generative AI tools (e.g., Noy &amp; Zhang, 2023). Unlike AP’s neutral, event-driven reporting, Wired often foregrounds innovation and technological experimentation, making it more responsive to narratives of AI productivity and commercialization. This pattern aligns with findings that technology-oriented publications tend to frame emerging technologies through opportunity and innovation lenses, whereas general news outlets emphasize societal and policy concerns (Brennen et al., 2018).
+The sharp negative trough observed in Wired during late 2024 likely reflects growing concerns over AI governance and accountability. Public debate intensified around copyright lawsuits against major AI companies and the risks of election-related misinformation and deepfakes ahead of the 2024 U.S. presidential election. These developments fostered a risk-oriented discourse focused on regulation, ethics, and institutional responsibility, a pattern often associated with rapid technological diffusion (Borup et al., 2006). The decline was less pronounced in AP, suggesting that its coverage balanced governance concerns with reports on policy responses and continued AI adoption. By contrast, Wired devoted greater attention to the long-term implications of these controversies, including corporate accountability, intellectual property, and democratic integrity. This divergence indicates differing emphases on risk versus institutional response frames rather than a simple difference in tone.
+A second divergence emerges toward the end of 2025, when AP’s sentiment declines while Wired becomes more positive. As major AI infrastructure and investment initiatives moved from announcement to implementation, AP increasingly focused on regulatory disputes, energy consumption, and antitrust scrutiny, introducing a more cautious tone to its event-driven reporting. By contrast, Wired devoted greater attention to scientific applications, increasingly capable AI agents, multimodal breakthroughs, and successful AI integration across education, healthcare, and knowledge work. As AI matured beyond the initial hype cycle, practical utility and user-centered innovation became more prominent themes in Wired’s coverage, contributing to a recovery in sentiment.
+4.2 Outlet and Period Effects on Sentiment
+Figure 2 presents the distribution of Bing sentiment scores by outlet and period using boxplots. Visual inspection suggests three patterns. Pre-ChatGPT sentiment was marginally negative for both outlets, though the relatively tiny sample sizes (n = 12 and n = 5) may preclude substantive interpretation. During peak hype, both outlets exhibited distributions centered near or slightly below zero, with the widest interquartile ranges of any period, consistent with heightened affective polarization in AI coverage. During normalization, both outlets’ median sentiment shifted positively, with Wired exhibiting a more pronounced positive skew than AP.
+
+Fig. 2. Sentiment Distribution by Outlet and Period Based on Bing Lexicon.
+Descriptive statistics by outlet and period are reported in Table 2. The pre-ChatGPT period for Wired is characterized by extreme variance (SD = 35.78 on the Bing scale, compared to an overall corpus SD of approximately 13), indicating the statistical unreliability of estimates based on five articles. Accordingly, subsequent statistical models treat pre-ChatGPT estimates as directional only, with primary inferences drawn from the peak hype and normalization periods.
+Table 2. Mean Bing Sentiment Score by Outlet and Period.
+Outlet
+Period
+n
+M
+SD
+AP
+Pre-ChatGPT
+12
+−2.83
+7.85
+AP
+Peak Hype
+119
+−0.51
+10.39
+AP
+Normalization
+259
+1.46
+13.24
+Wired
+Pre-ChatGPT
+5
+−23.40
+35.78
+Wired
+Peak Hype
+123
+−0.60
+13.00
+Wired
+Normalization
+77
+3.53
+13.87
+A two-way ANOVA tested the effects of outlet and period on Bing sentiment scores (see Table 3). The main effect of outlet was not significant, indicating that AP and Wired did not differ in overall mean sentiment across the full study period. The main effect of period was significant, confirming that sentiment varied systematically across the three temporal phases. Critically, the outlet by period interaction was significant, indicating that the temporal trajectory of sentiment differed between the two outlets (also see section 4.1). Post-hoc inspection of cell means (see Table 2) reveals the source of this interaction. Both outlets registered negative or near-neutral sentiment during peak hype, but Wired’s mean sentiment rose more sharply during normalization (M = 3.53) than AP’s (M = 1.46), consistent with the prediction that the specialist publication would return more rapidly to a positive default evaluative orientation once the exogenous disruption of ChatGPT’s release receded in discursive salience. A preliminary Welch t-test confirmed that aggregate mean sentiment alone did not distinguish the two outlets, t(354.8) = 0.11, p = .912. Levene’s test indicated that the assumption of homogeneity of variance was tenable, F(5, 589) = 1.24, p = .289.
+Table 4. Two-Way ANOVA: Sentiment Score by Outlet and Period.
+Source
+df
+F
+p
+η²_p
+Outlet
+1
+0.09
+0.764
+&lt; .001
+Period
+2
+7.3
+&lt; .001
+0.024
+Outlet × Period
+2
+5.15
+0.006
+0.017
+Residuals
+589
+
+
+
+The AFINN lexicon, which captures sentiment intensity on a continuous scale (from −5 to +5), was analyzed in parallel to assess the robustness of the Bing-based findings to lexicon choice. The Pearson correlation between article-level Bing sentiment scores and normalized AFINN scores was r(594) = .567, p &lt; .001, indicating moderate convergent validity between the binary-direction and continuous-intensity measures of sentiment. Figure 3 displays the density distributions of normalized AFINN scores by outlet, revealing patterns consistent with the Bing analysis that both distributions were centered near zero, with Wired exhibiting a slightly heavier right tail, in accordance with the magazine’s marginally more positive sentiment profile during the normalization period.
+
+Fig. 3. Density Distributions of Normalized AFINN Scores.
+
+Fig. 4. Negative Emotion Ratio over Time.
+The NRC Emotion Lexicon enabled a more granular examination of the emotional texture of AI coverage. Across the full corpus, AP articles exhibited a slightly higher negative emotion ratio (M = 0.357, SD = 0.154) than Wired articles (M = 0.322, SD = 0.113). This difference, while modest in magnitude, is consistent with the interpretation that the wire service’s institutional orientation toward surveillance journalism and broad public accountability resulted in marginally greater attention to negative emotional dimensions of AI, particularly fear and anger, relative to the specialist publication’s more balanced emotion profile.
+Table 3. NRC Negative Emotion Ratio by Outlet and Period.
+Outlet
+Period
+M
+SD
+AP
+Pre-ChatGPT
+0.406
+0.206
+AP
+Peak Hype
+0.340
+0.154
+AP
+Normalization
+0.363
+0.152
+Wired
+Pre-ChatGPT
+0.360
+0.172
+Wired
+Peak Hype
+0.336
+0.110
+Wired
+Normalization
+0.299
+0.107
+Disaggregating by period (see Table 3), the negative emotion ratio showed a pattern that partially mirrored the Bing sentiment trajectory. For AP, the negative emotion ratio was highest during pre-ChatGPT (M = 0.406), slightly lower during peak hype (M = 0.340), and rose again during normalization (M = 0.363). For Wired, the ratio followed a similar but more compressed trajectory, ranging from 0.299 (normalization) to 0.360 (pre-ChatGPT). The absence of a pronounced peak-hype elevation in negative emotions, contrary to what the Bing sentiment scores might lead one to expect, suggests that the peak-hype sentiment decline was driven not by a proliferation of negative emotion words per se, but rather by a reduction in positive emotion words in which institutional discourse mutes enthusiasm without necessarily amplifying fear or anger. The full negative-emotion NRC profile is visualized in Figure 4.
+4.3 Topic Distribution and Sentiment Decomposition
+4.3.1 Topic Distribution
+The distribution of primary topics across the five-category classification scheme is presented in the cross-tabulation of primary topic by outlet (see Table 4). The Societal Transformation category was the modal topic for both outlets, accounting for 216 of AP’s 390 articles (55.4%) and 108 of Wired’s 206 articles (52.4%). Beyond this shared dominance, the outlets diverged markedly in their allocation of remaining coverage.
+Table 4. Primary Topic Distribution by Outlet.
+Primary Topic
+AP
+Wired
+Total
+Societal Transformation
+216
+108
+324
+Ethical Concerns
+63
+26
+89
+Regulatory Response
+67
+18
+85
+Economic/Business
+34
+15
+49
+Technical Progress
+10
+39
+49
+Total
+390
+206
+596
+A Pearson chi-square test of independence confirmed that the distribution of primary topics differed significantly between outlets, χ²(4, N = 596) = 52.34, p &lt; .001. Examination of the standardized residuals revealed three cells as the primary drivers of this association. AP devoted substantially greater coverage to the Regulatory Response category (67 articles, standardized residual = +2.7) and to the Ethical Concerns category (63 articles, standardized residual = +1.8), while Wired devoted disproportionately greater coverage to the Technical Progress category (39 articles, standardized residual = +5.2). These patterns shows that the wire service’s agenda network bundles AI with governance and accountability concerns, whereas the specialist publication’s agenda network bundles AI with innovation and technical capability. The outlet-level topic emphasis patterns are illustrated in Figure 8.Fig. 8. Topic Emphasis by Topic and Outlet.
+4.3.2 Sentiment by Topic
+Figure 6 displays the distribution of Bing sentiment scores by primary topic and outlet, and Table 5 reports the descriptive statistics. The five topics exhibited a clear sentiment gradient. Articles classified as Economic/Business (M = 5.10, SD = 11.10) and Technical Progress (M = 4.20, SD = 8.78) were, on average, the most positive in sentiment. Articles classified as Societal Transformation occupied an intermediate position (M = 2.18, SD = 14.06). Articles classified as Regulatory Response (M = −2.06, SD = 10.27) and Ethical Concerns (M = −6.51, SD = 13.09) were, on average, the most negative.
+
+Fig. 6. Sentiment Score by Topic and Outlet.
+Despite differences in outlet orientation, the two media organizations demonstrated remarkably similar topic-level sentiment patterns. Ethical Concerns was the most negative topic in both outlets, with mean sentiment scores of −6.4 for AP and −6.7 for Wired. Regulatory Response was also consistently negative across outlets (AP: −1.9; Wired: −2.5), suggesting that discussions of regulation, governance, and policy intervention were generally framed in more critical or problem-oriented terms. By contrast, Technical Progress received the most positive evaluations in both outlets (AP: 5.4; Wired: 3.9), indicating that reports emphasizing scientific breakthroughs, technological innovation, and product development tended to be associated with more favorable language.
+Table 5. Mean Bing Sentiment Score by Primary Topic.
+Primary Topic
+n
+M
+SD
+Economic/Business
+49
+5.10
+11.10
+Technical Progress
+49
+4.20
+8.78
+Societal Transformation
+324
+2.18
+14.06
+Regulatory Response
+85
+−2.06
+10.27
+Ethical Concerns
+89
+−6.51
+13.09
+The largest outlet-level difference emerged in the Economic/Business category. AP exhibited strongly positive sentiment (M = 7.7), whereas Wired’s sentiment was essentially neutral (M = −0.9). This disparity suggests that AP was more likely to frame economic developments in terms of growth, investment, and opportunity, while Wired adopted a more cautious or balanced stance toward the commercial implications of AI. The difference may also reflect Wired’s greater attention to issues such as market concentration, corporate power, and the sustainability of AI-driven business models.
+Table 6. Two-Way ANOVA: Sentiment Score by Primary Topic and Outlet.
+Source
+df
+SS
+MS
+F
+p
+η²_p0
+Primary Topic
+4
+7528
+1881.9
+11.42
+&lt; .001
+0.07
+Outlet
+1
+175
+174.8
+1.06
+0.303
+0.002
+Primary Topic by Outlet
+4
+633
+158.3
+0.96
+0.429
+0.006
+Residuals
+586
+96581
+164.8
+
+
+
+To formally test whether sentiment differences between outlets persisted within shared topics or were primarily attributable to differential topic selection, a two-way ANOVA tested the effects of primary topic, outlet, and their interaction on Bing sentiment scores, the result of which is shown in Table 6. The main effect of primary topic was significant, F(4, 586) = 11.42, p &lt; .001, confirming the substantial topic-level sentiment gradient documented above. The main effect of outlet was not significant, F(1, 586) = 1.06, p = .304. Critically, the primary topic × outlet interaction was not significant, F(4, 586) = 0.96, p = .429. The non-significance of the topic × outlet interaction constitutes one of the central empirical findings of this study. It indicates that, once topic is controlled, AP and Wired do not differ significantly in the sentiment with which they cover the same subject matter. An AP article about AI regulation and a Wired article about AI regulation carry statistically indistinguishable sentiment profiles. The same holds for articles about AI ethics, AI economics, AI’s societal impacts, and AI technical progress. The observed aggregate sentiment difference between outlets is therefore attributable not to differential sentiment expression within topics but to differential allocation of coverage across topics.
+4.4 Robustness Check
+4.4.1 Controlling for Article Length
+Because AP and Wired articles differed systematically in length (see Section 3.1.2), and because sentiment scores derived from word-count-based measures may be influenced by text length (Chan et al., 2020), an analysis of covariance (ANCOVA) was conducted with sentiment score as the dependent variable, outlet and period as between-subjects factors, and word count as a continuous covariate. The ANCOVA results are presented in Table 6.
+Table 6. ANCOVA Results: Sentiment Score by Outlet, Period, and Word Count
+Source
+df
+F
+p
+Outlet
+1
+0.09
+.764
+Period
+2
+7.29
+&lt; .001
+Word Count
+1
+1.23
+.267
+Outlet × Period
+2
+4.75
+.009
+Residuals
+588
+
+
+Word count was not a significant predictor of sentiment, F(1, 588) = 1.23, p = .267, indicating that, despite the substantial length differences between outlets, article length did not systematically bias sentiment measurement in the present corpus. The outlet × period interaction remained significant with the covariate included, F(2, 588) = 4.75, p = .009, confirming that the differential temporal trajectories documented in Section 4.1 are robust to the inclusion of article length as a statistical control.
+4.4.2 Cross-Lexicon Triangulation
+As an additional robustness check, the convergence between the three lexicons was examined. The three lexicons converged on a broadly ascending trajectory across the three periods, with Wired exhibiting a steeper positive recovery during normalization than AP across all three instruments. In the Bing panel, AP and Wired both registered near-zero or below zero z scores during pre ChatGPT and peak hype, then diverged during normalization with Wired rising more sharply. The AFINN panel replicated this pattern, confirming that the outlet divergence was not specific to Bing’s binary valence logic but extended to a continuous intensity measure. The NRC panel, based on the positive emotion ratio, showed the same ascending trend and the same Wired advantage in normalization, though the inter outlet gap was smaller in magnitude, consistent with the expectation that discrete emotion composition is a more conservative measure of affective shift than overall valence.
+
+Fig. 7. Standardized Sentiment Trajectories Across Three Lexicons.
+The convergence of findings across three measurement instruments with different theoretical constructs, construction methodologies, and validation histories strengthens the inference that the observed patterns are properties of the texts rather than artifacts of a particular lexicon’s design (van der Veen &amp; Bleich, 2025).
+Table 7. Cross-Lexicon Validation of the Topic × Outlet Interaction Effect on Sentiment.
+Lexicon
+Source
+df
+SS
+MS
+F
+p
+Bing
+Primary Topic
+4
+7528
+1881.9
+11.42
+&lt; .001
+
+Outlet
+1
+175
+174.8
+1.06
+0.303
+
+Primary Topic by Outlet
+4
+633
+158.3
+0.96
+0.429
+
+Residuals
+586
+96581
+164.8
+
+
+Lexicon
+Source
+df
+SS
+MS
+F
+p
+AFINN
+Primary Topic
+4
+29.93
+7.48
+15.44
+&lt; .001
+
+Outlet
+1
+0
+0
+0.01
+0.936
+
+Primary Topic by Outlet
+4
+3.12
+0.78
+1.61
+0.171
+
+Residuals
+583
+282.56
+0.49
+
+
+Lexicon
+Source
+df
+SS
+MS
+F
+p
+NRC
+Primary Topic
+4
+0.43
+0.11
+5.49
+&lt; .001
+
+Outlet
+1
+0.09
+0.09
+4.44
+0.036
+
+Primary Topic by Outlet
+4
+0.12
+0.03
+1.59
+0.175
+
+Residuals
+586
+11.39
+0.02
+
+
+Beyond the temporal dimension, the same cross lexicon validation was extended to the topic level to assess whether the agenda bundling mechanism identified with the Bing lexicon was robust to alternative sentiment instruments. Table 7 presents the primary topic by outlet ANOVA results for all three lexicons. The main effect of primary topic was significant across the board, with F values ranging from 5.49 (NRC) to 15.44 (AFINN), all at p &lt; .001, confirming that topic categories carry structurally different sentiment profiles regardless of the measurement instrument. The main effect of outlet was not significant in the Bing and AFINN models and only marginally significant in the NRC model. Critically, the primary topic by outlet interaction failed to reach significance in all three lexicons. For Bing, the interaction was F(4, 586) = 0.96, p = .429. For AFINN, F(4, 583) = 1.61, p = .171. For NRC, F(4, 586) = 1.59, p = .175. This three way convergence across instruments that differ fundamentally in how they operationalize sentiment, from binary valence classification to continuous intensity weighting to discrete emotion decomposition, constitutes strong evidence that AP and Wired do not evaluate the same topics differently. Their aggregate sentiment divergence is a composition effect, driven by differential topic selection rather than differential within topic sentiment expression.
+4.4.3 RoBERTa Deep-Learning Cross-Validation
+Article sentiment was independently scored using CardiffNLP’s “twitter-roberta-base-sentiment-latest” model (Loureiro et al., 2022). This analysis served as a cross-method validation. If the lexicon-based findings (transparent, rule-based, but insensitive to syntactic and pragmatic context) and the RoBERTa-based findings (contextually aware but opaque and potentially affected by Twitter-to-news domain shift) converged on the same directional conclusions, this convergence would constitute strong evidence that the observed patterns are robust to measurement method.
+
+Fig. 10. Bland-Altman Plot of Z-standardized Bing and RoBERTa Scores.
+All 596 articles were successfully scored by the RoBERTa model. The two methods showed moderate convergent validity at the aggregate level. The Pearson correlation between article-level Bing sentiment scores and RoBERTa compound scores was r = .53, p &lt; .001. Moreover, a Bland-Altman plot of z-standardized Bing and RoBERTa scores is plotted to calculate the mean of the two methods’ scores against their difference so as to characterize the limits of agreement and identify any systematic bias as a function of sentiment level. It revealed a mean bias close to zero after z-standardization, with approximately 95% of the differences falling within the 95% limits of agreement. This correlation indicates that, notwithstanding the fundamentally different measurement architectures, the two methods rank-ordered articles similarly on the sentiment continuum. 
+Table 7. Bing vs. RoBERTa Mean z-Scores by Outlet and Period
+Outlet
+Period
+n
+Bing (z)
+RoBERTa (z)
+AP
+Pre-ChatGPT
+12
+−0.265
+0.046
+AP
+Peak Hype
+119
+−0.090
+−0.144
+AP
+Normalization
+259
+0.059
+0.031
+Wired
+Pre-ChatGPT
+5
+−1.810
+−0.459
+Wired
+Peak Hype
+123
+−0.097
+−0.040
+Wired
+Normalization
+77
+0.214
+0.199
+Note. Scores are z-standardized within method to enable comparison on a common scale. Negative values indicate below-corpus-average sentiment while positive values indicate above-corpus-average sentiment.
+The convergence is most clearly demonstrated at the aggregate level of analysis that is most relevant to the study’s substantive claims. Table 7 reports the mean Bing sentiment z-scores and RoBERTa compound z-scores for each outlet × period cell. In all six cells, the two methods agreed on the direction of the mean sentiment relative to the corpus mean. The Bing- and RoBERTa-based cell means followed the same temporal trajectory, and both methods registered the positive sentiment recovery in the normalization period that underlies the significant outlet × period interaction.
+Table 8. Bing vs. RoBERTa ANOVA by Outlet and Topic.
+Lexicon
+Source
+df
+SS
+MS
+F
+p
+Bing
+Primary Topic
+4
+7528
+1881.9
+11.42
+&lt; .001
+
+Outlet
+1
+175
+174.8
+1.06
+0.303
+
+Primary Topic by Outlet
+4
+633
+158.3
+0.96
+0.429
+
+Residuals
+586
+96581
+164.8
+
+
+Lexicon
+Source
+df
+SS
+MS
+F
+p
+RoBERTa
+Primary Topic
+4
+4.41
+1.1
+17.36
+&lt; .001
+
+Outlet
+1
+0.04
+0.04
+0.57
+0.452
+
+Primary Topic by Outlet
+4
+0.11
+0.03
+0.43
+0.787
+
+Residuals
+586
+37.24
+0.06
+
+
+The cross lexicon validation was further extended to the topic level. Table 8 presents the primary topic by outlet ANOVA results for the two instruments. The main effect of primary topic was significant in both models, with F(4, 586) = 11.42, p &lt; .001 for Bing and F(4, 586) = 17.36, p &lt; .001 for RoBERTa. The main effect of outlet was not significant in either model, and critically, the primary topic by outlet interaction fell short of significance for both instruments. For Bing, the interaction was F(4, 586) = 0.96, p = .429. For RoBERTa, the interaction was F(4, 586) = 0.43, p = .787. The z score comparison (see Table 9) confirmed that the two instruments agreed on the direction of mean sentiment in nine of the ten outlet by topic cells, with the sole exception occurring in the Wired Economic category where both scores were near zero. This convergence between a transparent lexicon based method and an opaque deep learning model constitutes the strongest evidence in the study for the agenda bundling interpretation. AP and Wired do not evaluate the same topic differently. Their aggregate sentiment divergence originates upstream, in the differential allocation of coverage across topics that carry structurally different affective charges.
+Table 9. Bing vs. RoBERTa Z-score by Outlet and Topic.
+Outlet
+Topic
+n
+Bing_z
+Roberta_z
+AP
+Economic
+34
+0.53
+0.15
+AP
+Ethical
+63
+-0.53
+-0.52
+AP
+Regulatory
+67
+-0.2
+-0.47
+AP
+Societal
+213
+0.13
+0.2
+AP
+Technical
+10
+0.35
+0.82
+Wired
+Economic
+15
+-0.12
+0.12
+Wired
+Ethical
+26
+-0.56
+-0.52
+Wired
+Regulatory
+18
+-0.24
+-0.45
+Wired
+Societal
+108
+0.09
+0.14
+Wired
+Technical
+39
+0.24
+0.34
+4.4.4  Cross-method Sentiment Correlation
+While the primary cross-method validation focuses on the convergence between Bing and RoBERTa, Figure 11 presents the Pearson full correlation matrix across all four instruments as a complementary overview. The three valence-based measures converged moderately, with Bing and AFINN producing the strongest agreement (r = .57), followed by Bing-RoBERTa (r = .53) and AFINN-RoBERTa (r = .57). The NRC negative emotion ratio, by contrast, correlated negatively with all three valence-based measures (Bing: r = − .39; AFINN: r = − .36; RoBERTa: r = − .36), which is expected given that NRC captures the proportion of negative discrete emotions rather than overall valence direction. The consistent sign and comparable magnitude of correlations across all instrument pairs indicate that the four methods converge on broadly similar rank orderings of article sentiment, supporting the robustness of the study’s conclusions to measurement instrument choice.
+
+Fig. 11. Cross-method Sentiment Correlation Matrix.
+4.4.5 Sensitivity to Chunk Weighting
+A final sensitivity analysis assessed whether the RoBERTa chunk-averaging strategy influenced the results. RoBERTa scores computed using equally weighted chunk averaging were compared against scores computed using a weighted scheme in which the first chunk (typically containing the journalistic lead paragraph) received double weight. The two sets of scores were near-perfectly correlated (r &gt; .99), indicating that the chunk-weighting assumption does not materially affect the study’s conclusions. These results are reported in full in Appendix C.
+
+Discussion
+5.1 Divergent Sentiment Trajectories as Institutional Reflexes
+Sentiment toward AI in news media shifted systematically across the three temporal periods, a pattern confirmed by the significant main effect of period in the two-way ANOVA (F(2, 589) = 7.3, p &lt; .001, η²p = .024). Moreover, The significant outlet-by-period interaction (F(2, 589) = 5.15, p = .006, η²p = .017) shows that AP and Wired did not differ in their overall evaluative disposition toward AI. A Welch t-test confirmed virtually identical aggregate means (t(354.8) = 0.11, p = .912). Nevertheless, the two outlets responded differently to each successive phase of AI’s public career. Two patterns in the data are theoretically revealing.
+First, both outlets registered near-neutral or negative sentiment during the peak hype period, suggesting that the discursive disruption of ChatGPT’s release exerted a homogenising, dampening effect on evaluative expression across institutional types. Neither outlet maintained its characteristic evaluative baseline under the pressure of the post-ChatGPT coverage explosion. AP’s institutional commitment to neutrality and Wired's innovation-oriented positivity were both overridden by the volume and affective intensity of the emerging AI discourse. Second, the outlets’ recovery trajectories diverged sharply during normalization, with Wired rebounding more steeply (M = 3.53) than AP (M = 1.46). This asymmetry reflects what Benson (2004) terms the differential field logics of the two institutions. AP operates within the general journalistic field, where newsworthiness is anchored to accountability, disruption, and broad public consequence. Its default affective register is institutionally enforced neutrality, punctuated by negative excursions when governance crises, regulatory contests, or corporate accountability failures command salience. Wired operates within the specialist technology field, where newsworthiness is calibrated to the innovation horizon. Its evaluative baseline is positively oriented toward capability, novelty, and practical application and negative excursions occur when that horizon is obscured, as it was by copyright litigation and election-period deepfake concerns in late 2024, but recovery toward positivity follows as soon as the innovation narrative reasserts itself.
+The result is a maturation asymmetry. As AI moved beyond the hype peak and into institutionalised use, AP continued to find negative angles like regulation, antitrust, energy consumption because its surveillance-journalism mandate identifies disruption and contest as the raw material of news. Wired, by contrast, pivoted to document expanding practical applications and scientific breakthroughs, as its audience’s professional horizon shifted from speculation to implementation. The two outlets narrated the same technological maturation from structurally different institutional vantage points, generating divergent sentiment trajectories from a shared empirical reality.
+5.2 Topic Selection as the Mechanism of Outlet Divergence
+The two-way ANOVA in Table 6 resolves the question of why AP and Wired produced different aggregate sentiment profiles. The primary topic main effect was highly significant (F(4, 586) = 11.42, p &lt; .001, η²p = .07), confirming that topic category is a powerful predictor of article-level sentiment. By contrast, the outlet main effect was non-significant (F(1, 586) = 1.06, p = .303, η²p = .002), and, critically, the primary topic × outlet interaction was also non-significant (F(4, 586) = 0.96, p = .429, η²p = .006). The practical meaning of these three results in combination is direct. AP and Wired apply statistically indistinguishable evaluative frameworks to the same AI topics. An AP article about AI regulation and a Wired article about AI regulation carry equivalent sentiment profiles. The aggregate sentiment divergence documented in Section 4.1 is not a product of differential evaluation. Rather, it is a product of differential agenda allocation, the systematic bundling of AI with distinct topical networks across institutional types. AP’s coverage network couples AI with regulation and ethics, while Wired’s couples AI with technical progress and innovation, constructing divergent cognitive maps of the technology for their respective audiences. This pattern aligns with the Network Agenda Setting framework (Vu et al., 2014), which holds that media shape public understanding not merely by conferring salience on individual issues but by establishing the associative linkages among them.
+The topic distribution data substantiate this mechanism. AP overallocated coverage to Regulatory Response (standardised residual = +2.7) and Ethical Concerns (+1.8), the two topic categories with the most negative mean sentiment in the corpus (M = −2.06 and M = −6.51, respectively). Wired overallocated to Technical Progress (+5.2), the second-most positive category (M = +4.20). Both outlets devoted the plurality of their coverage to Societal Transformation, the intermediate-sentiment category, but AP’s agenda was skewed toward the governance end of the topical spectrum, Wired’s toward the innovation end.
+This finding reframes the conventional “tone gap” between mainstream and specialist technology journalism as an agenda gap. Divergent public understandings of AI do not primarily arise because journalists characterise identical events in different evaluative terms, however, they arise because different institutional types select systematically different topical configurations as worthy of coverage. AP readers are exposed to an AI discourse environment dominated by regulation, ethics, and societal risk while Wired readers encounter one dominated by technical capability, product innovation, and scientific application. The technology’s aggregate affective valence in each readership’s media diet is therefore an emergent property of editorial agenda decisions, not a direct expression of evaluative intent.
+This reframing connects to but extends the agenda-setting tradition (McCombs &amp; Shaw, 1972; Scheufele &amp; Tewksbury, 2007; Vu et al., 2014). Classical agenda-setting proposes that media shape public priorities by determining issue salience and second-level framing theory proposes that media shape attribute evaluation. The present finding identifies a third pathway. Media shape the affective valence of a technology’s public image through first-level agenda allocation, namely, by channeling attention toward topical clusters that each carry a characteristic sentiment signature within a shared cultural grammar of AI evaluation.
+5.3 Within-Method and Cross-Method Triangulation as Evidential Standard
+The convergence of findings across three methodologically independent sentiment instruments, including Bing (binary valence), AFINN (continuous intensity), and NRC (discrete emotion), substantially strengthens the evidential basis for the study’s claims. All three instruments agreed on the temporal trajectory of sentiment across periods, on the cross-topic sentiment gradient, and on the direction of the outlet-by-period interaction. This triple convergence supports the inference that observed patterns are properties of the texts rather than artefacts of any particular lexicon’s construction logic (van der Veen &amp; Bleich, 2025).
+Crucially, however, the three instruments contributed non-redundant inferential value. The NRC analysis revealed that the peak-hype sentiment decline was driven not by a proliferation of fear or anger vocabulary but by a reduction in positive emotion words, a finding invisible to both valence-based measures. Journalistic tone during peak hype was characterised by suspended enthusiasm rather than affective alarm, as institutional discourse muted positivity without amplifying negativity. This distinction has substantive consequences for how we understand the evaluative dynamics of disruptive media events more broadly.
+The RoBERTa cross-validation provides convergent support for the lexicon-based findings. Despite the fundamental differences in measurement architecture, the Bing-RoBERTa correlation (r = .53, p &lt; .001) and directional agreement across all six outlet-by-period cells confirm that the observed sentiment patterns are robust to method choice. The Bland-Altman analysis further demonstrated near-zero mean bias after z-standardisation, indicating that the two methods disagree in random scatter rather than in any systematic directional way. This form of between-method convergence, which Denzin (1978) termed triangulation, provides stronger evidential grounding than either method could supply in isolation.
+
+Conclusion
+This study examined how two institutionally distinct U.S. news outlets, the AP and Wired magazine, constructed evaluative narratives of artificial intelligence across three temporal phases from 2020 to 2025. Drawing on a corpus of 596 articles and integrating three lexicon-based sentiment instruments (Bing, AFINN, NRC) with a transformer-based deep-learning validator (RoBERTa), the analysis produced three principal findings.
+First, sentiment trajectories differed significantly across temporal phases, with a shared negativity trough during the peak hype period from November 2022 to December 2023 giving way to a divergent recovery. Wired rebounded more steeply toward positivity during normalization than AP, reflecting the differential institutional logics of specialist technology journalism versus mainstream wire reporting. Second, and most consequentially, the observed aggregate sentiment divergence between outlets was attributable not to differential evaluative expression within shared topics, but to systematic differences in topic agenda bundling. Once topic category was controlled, AP and Wired applied statistically indistinguishable affective frameworks to identical subject matter. The apparent tone gap between outlets is, in essence, an agenda gap, a structural consequence of AP’s institutional orientation toward governance and accountability and Wired’s toward innovation and technical capability. Third, the convergence of findings across four methodologically independent sentiment instruments provides strong evidential grounding for these conclusions. Notably, the NRC analysis revealed that peak-hype negativity reflected suspended enthusiasm rather than heightened alarm, a finding invisible to valence-only measures.
+On the methodological level, this study demonstrates the value of integrating lexicon-based and transformer-based sentiment measurement within a unified analytical framework. The between-method triangulation strategy adopted here, in which Bing, AFINN, NRC, and RoBERTa serve as mutually independent instruments, offers a replicable template for establishing construct validity in computational discourse analysis without recourse to manual annotation as a gold standard. The NRC emotion decomposition further illustrates that discrete emotion profiling captures dimensions of evaluative texture that valence-only measures systematically obscure, and should be more routinely incorporated into computational studies of media sentiment.
+These findings carry implications for both media scholarship and AI governance. They suggest that audiences consuming mainstream versus specialist technology journalism inhabit fundamentally different AI discourse environments, not because journalists evaluate the same realities differently, but because they systematically select different realities to cover. Future research should examine whether and how such institutionally differentiated AI narratives shape public risk perception, policy attitudes, and regulatory receptivity. The computational pipeline developed here, fully reproducible in open-source R and Python, offers a replicable template for cross-outlet sentiment analysis in emerging technology domains.

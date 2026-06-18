@@ -1,0 +1,96 @@
+
+========== 统计检验 ==========
+
+AP vs Wired sentiment (t-test): t=0.11, p=0.9124
+
+ANOVA (sentiment ~ outlet × period):
+               Df Sum Sq Mean Sq F value   Pr(>F)    
+outlet          1     15    15.1   0.090 0.764211    
+period          2   2452  1226.2   7.295 0.000742 ***
+outlet:period   2   1732   865.8   5.151 0.006058 ** 
+Residuals     589  99008   168.1                     
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+--- Robustness: ANCOVA controlling for word_count ---
+               Df Sum Sq Mean Sq F value   Pr(>F)    
+outlet          1     15    15.1   0.090 0.764318    
+period          2   2452  1226.2   7.288 0.000747 ***
+word_count      1    208   207.6   1.234 0.267063    
+outlet:period   2   1600   799.9   4.754 0.008948 ** 
+Residuals     588  98932   168.3                     
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+Interpretation: if outlet:period interaction remains significant,
+  the effect is robust to article length differences.
+
+========== 描述统计 ==========
+# A tibble: 6 × 6
+  outlet period            n mean_sent sd_sent mean_afinn
+  <chr>  <chr>         <int>     <dbl>   <dbl>      <dbl>
+1 AP     normalization   259     1.46    13.2      0.275 
+2 AP     peak_hype       119    -0.504   10.4      0.0838
+3 AP     pre_chatgpt      12    -2.83     7.85     0.0260
+4 Wired  normalization    77     3.53    13.9      0.501 
+5 Wired  peak_hype       123    -0.602   13.0      0.170 
+6 Wired  pre_chatgpt       5   -23.4     35.8     -0.149 
+
+All figures saved to: e:/储存Claude code文件/论文8：不同新闻媒体对生成式人工智能情感分析/figures
+
+========== 话题分类 ==========
+Topic distribution:
+
+  economic    ethical regulatory   societal  technical 
+        49         89         85        324         49 
+绘制 Fig9: 话题分布...
+绘制 Fig10: 话题×情绪交互...
+绘制 Fig11: AP vs Wired 话题侧重...
+绘制 Fig12: 话题×时期情绪变化...
+
+========== 话题分类统计 ==========
+
+AP 话题分布 (%):
+# A tibble: 5 × 3
+  primary_topic     n   pct
+  <chr>         <int> <dbl>
+1 economic         34   8.7
+2 ethical          63  16.2
+3 regulatory       67  17.2
+4 societal        216  55.4
+5 technical        10   2.6
+
+Wired 话题分布 (%):
+# A tibble: 5 × 3
+  primary_topic     n   pct
+  <chr>         <int> <dbl>
+1 economic         15   7.3
+2 ethical          26  12.6
+3 regulatory       18   8.7
+4 societal        108  52.4
+5 technical        39  18.9
+
+Chi-square test (outlet × topic):
+
+	Pearson's Chi-squared test
+
+data:  topic_table
+X-squared = 52.343, df = 4, p-value = 1.169e-10
+
+
+ANOVA (sentiment ~ topic × outlet):
+                      Df Sum Sq Mean Sq F value   Pr(>F)    
+primary_topic          4   7528  1881.9  11.418 6.25e-09 ***
+outlet                 1    175   174.8   1.061    0.303    
+primary_topic:outlet   4    633   158.3   0.961    0.429    
+Residuals            586  96581   164.8                     
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+========== 生成表格 ==========
+wrote 2.15GB in  0s, 2.15GB/s                                                                                                                Table 1: table1_descriptive.csv
+wrote 2.15GB in  0s, 2.15GB/s                                                                                                                Table 2: table2_anova.csv
+wrote 2.15GB in  0s, 2.15GB/s                                                                                                                Table 3: table3_ancova_robustness.csv
+wrote 2.15GB in  0s, 2.15GB/s                                                                                                                Table 4: table4_topic_distribution.csv
+wrote 2.15GB in  0s, 2.15GB/s                                                                                                                Table 5: table5_chisquare.csv
+
+All tables saved to: e:/储存Claude code文件/论文8：不同新闻媒体对生成式人工智能情感分析/figures 

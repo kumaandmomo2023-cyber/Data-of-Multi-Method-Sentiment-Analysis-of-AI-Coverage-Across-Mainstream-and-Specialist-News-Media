@@ -1,0 +1,5 @@
+Source,df_Bing,df_AFINN,df_NRC,df_RoBERTa,F_Bing,F_AFINN,F_NRC,F_RoBERTa,p_Bing,p_AFINN,p_NRC,p_RoBERTa
+Primary Topic,4,4,4,4,11.42,15.44,5.49,17.36,< .001,< .001,< .001,< .001
+Outlet,1,1,1,1,1.06,0.01,4.44,0.57,.303,.936,.036,.452
+Primary Topic by Outlet,4,4,4,4,0.96,1.61,1.59,0.43,.429,.171,.175,.787
+Residuals,586,583,586,586,,,,,,,
